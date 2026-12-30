@@ -249,12 +249,13 @@ final class Story {
 
     /// one line at the top of the screen: what to do now, or that one may try again
     var objective: String {
+        func clock(_ s: Int) -> String { String(format: " · %d:%02d", s / 60, s % 60) }
         if now != nil {
             guard M.active, M.step < M.steps.count else { return "" }
             let s = M.steps[M.step].text()
-            return M.clock.map { s + String(format: " · %d:%02d", Int($0) / 60, Int($0) % 60) } ?? s
+            return M.clock.map { s + clock(Int($0)) } ?? s
         }
-        if again != nil { return L("\(more) Recommencer la mission", "\(more) Try the mission again") }
+        if again != nil { return L("\(more) Recommencer la mission", "\(more) Try the mission again") + clock(Int(againT.rounded(.up))) }
         return ""
     }
     private var more: String { g.input.controller ? "↑" : "J" }
