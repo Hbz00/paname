@@ -1,0 +1,204 @@
+# Rue Jacques Callot. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Pale plaster café return with small service windows and a glazed terrace behind trees, ground partly guessed.
+front 1346.213 93.583
+wall plaster eae4d9
+ground 4.75
+floors 5 2.37 2.88 2.57 2.49 2.78
+row * at 8.42 width 0.65 height 0.93 sill 0.68 frame flat joinery e7e2d8 balcony none
+row 1 empty
+row 2 at 7.27 12.05 width 0.72 height 1.12 sill 0.59
+row 3 height 0.96 sill 0.95
+row 4 height 0.94 sill 0.96
+row 5 height 0.81 sill 1.15
+courses none
+course 7.17 0.15
+course 10.19 0.15
+course 12.88 0.15
+course 15.49 0.15
+cornice yes
+corners no
+clear
+dormers none
+shop 1.70 3.30 39342d awning e8e2ce kind cafe
+shop 4.95 2.69 39342d awning e8e2ce kind cafe
+shop 9.49 6.27 39342d awning e8e2ce kind cafe
+roof zinc
+
+# White plaster house with three arched upper windows and two unequal shops. Foliage obscures parts of the right-hand bays.
+front 1358.059 93.774
+eaves 4.93
+wall plaster ece8df
+ground 4.43
+floors 1 4.07
+row * at 1.85 5.50 9.15 width 1.48 height 3.06 sill 0.53 head round frame flat joinery e4e1d5 panes yes balcony single pattern bars
+courses none
+course 4.43 0.15
+cornice yes
+corners yes
+pilaster 3.67 0.48 4.45 8.65
+pilaster 7.33 0.48 4.45 8.65
+clear
+dormers none
+shop 1.73 3.38 b7aa91 kind boutique
+shop 7.23 7.50 626661 kind gallery
+roof zinc
+
+# White classical plaster house with a shallow gable and staggered left stair windows. Trees obscure the right axes.
+front 1370.168 93.969
+eaves 3.20
+wall plaster e9e5db
+ground 4.20
+floors 5 2.59 3.03 2.77 2.61 2.40
+row * at 2.22 4.98 8.16 11.32 width 0.99 height 1.85 sill 0.18 frame flat joinery e6e3da shutters none balcony rail pattern bars
+row 1 at 4.98 8.16 11.32 height 2.05 sill 0.14
+row 2 height 2.10 sill 0.65 above flat
+row 3 height 2.00 sill 0.36
+row 4 height 1.65 sill 0.25 pattern geometric
+row 5 height 1.25 sill 0.68 frame none balcony none
+courses none
+cornice yes
+corners no
+course 4.18 0.18 d4cdbf
+course 6.63 0.12 d9d3c7
+course 7.78 0.14 d8d2c7
+course 9.85 0.20 d5cebf
+course 10.76 0.13 d8d2c7
+course 16.10 0.25 d8d1c4
+clear
+crown gable at 6.60 width 12.10
+dormers none
+shop 3.89 5.55 87917c kind gallery
+shop 9.73 5.93 8b8076 kind gallery
+roof zinc 1.55
+
+# Narrow pale plaster return with glazing behind trees, ground partly guessed.
+front 1377.522 94.085
+eaves 2.25
+wall plaster e8e2d7
+ground 4.65
+row * grid 1 width 0.9 height 1.85 sill 0.65 joinery e8e5da frame none balcony rail pattern bars
+row 3 height 1.5 sill 0.55
+row 4 height 1.15 sill 0.3
+courses thin
+corners no
+clear
+dormers none
+shop 0.76 1.43 656661 kind gallery
+roof zinc 2.5
+
+# Low glazed gallery and café beneath a terrace, with the right side obscured by trees and café screens, ground partly guessed.
+front 1385.520 94.182
+wall curtain c5c9c1
+ground 4.24
+floors 0
+cornice no
+courses none
+clear
+dormers none
+shop 4.19 8.32 b5b4aa kind gallery
+door 9.43 1.58 3.55 straight 895337
+shop 12.34 4.22 625246 awning d9c7a5 kind cafe
+roof flat 0.25
+
+# Brasserie gable end with narrow central lights and a mostly blank right half, ground partly guessed.
+front 1397.793 94.334
+eaves 2.25
+wall plaster e8e2d7
+ground 4.65
+row * at 1.85 3.15x0.4 4.42 width 0.76 height 1.58 sill 0.55 frame none joinery ece9df panes yes balcony none
+row 1 at 0.75x1.2 3.15x0.4 height 1.55 sill 0.35
+row 2 height 1.58 sill 0.05
+row 3 height 1.45 sill 0.1
+row 4 height 1.12 sill 0.1
+courses none
+course 7.55 0.17 d6cdbd
+course 10.7 0.16 d6cdbd
+course 13.05 0.2 d6cdbd
+cornice yes
+corners no
+clear
+crown gable at 3.15 width 6.2
+dormers square
+shop 2.53 4.98 65402b awning d3bda0 kind brasserie
+shop 7.73 4.58 65402b awning d3bda0 kind brasserie
+roof zinc 2.5
+
+# White rendered flank with a narrow recessed lightwell and three shops, ground partly guessed behind cars.
+front 1352.255 108.316
+wall plaster e9e8e1
+ground 4.35
+floors 4 3.79 3.55 4.27 2.87
+row * empty
+courses none
+cornice no
+corners no
+panel 13.52 14.58 4.35 14.55 plaster b8b4a9
+course 4.35 0.13 c9c6b9
+clear
+dormers none
+shop 2.90 5.51 49463f kind gallery
+door 7.53 1.27 3.35 straight 393632
+shop 10.85 3.98 252525 kind boutique
+shop 16.92 7.81 c9c6bc kind boutique
+roof zinc
+
+# White courtyard house with seven tiers of recessed windows between tall blind wings and galleries at street level.
+front 1372.408 108.519
+wall plaster ebeae4
+ground 3.95
+floors 7 2.00 2.10 2.35 2.40 2.40 2.50 2.96
+row * at 9.29 10.23 11.86 width 0.76 height 1.52 sill 0.10 frame none joinery e9e7de balcony rail pattern bars
+row 1 height 0.84 sill 0.18 balcony running 8.85 12.85 pattern bars
+row 2 height 1.40 sill 0.05
+row 3 height 1.53 sill 0.04
+row 4 height 1.56 sill 0.05
+row 5 height 1.55 sill 0.06
+row 6 height 1.39 sill 0.04
+row 7 height 1.52 sill 0.08 balcony none
+courses none
+corners no
+cornice no
+course 4.10 0.12
+course 10.44 0.09
+course 13.69 0.10
+course 17.54 0.12
+clear
+base 0.78 b5a99b
+dormers none
+shop 2.99 4.88 d3c6ac kind gallery
+door 7.10 1.48 2.85 straight 39332c
+shop 10.93 5.42 242321 awning 292622 kind gallery
+shop 16.40 3.54 484540 kind gallery
+roof zinc 1.35
+
+# Interwar concrete building with broad steel window ribbons, a recessed top floor and a tall glazed stair tower. Bicycles obscure the basement lights.
+front 1390.957 109.236
+wall concrete cfc3b4
+ground 5.25
+floors 5 4.18 4.2 4.21 2.75 2.26
+setback 1.15
+courses none
+cornice no
+corners no
+row * at 7.05x13.8 15.25x0.5 18.42x1.39 width 1.39 height 2.73 sill 1.43 window ribbon frame none joinery 687778 shutters none balcony none
+row 2 height 2.95 sill 0.33
+row 3 height 2.96 sill 0.33
+row 4 at 6.98x13.4 14.93x0.48 18.42x1.39 height 1.83 sill 0.52
+row 5 at 7.75x12.1 18.42x1.39 height 1.61 sill 0.28
+panel 17.68 19.16 4.15 22.85 concrete 918b81
+course 5.15 0.25 b6ad9f
+course 6.68 0.09 958e82
+course 10.95 0.09 958e82
+course 15.15 0.09 958e82
+course 19.15 0.18 b5aea2
+base 0.46 a99f91
+clear
+row 0 at 3.05x3.2 6.9x1.27 8.78x1.27 14.93x1.2 width 1.27 height 2.38 sill 1.88 window studio frame none joinery 515953
+vents
+pilaster 13.98 0.65 0.55 5.05
+pilaster 16.02 0.78 0.55 5.05
+door 12.55 2.12 4.58 straight 525957
+door 18.46 1.07 2.72 straight 555853
+roof flat 0.32
+row 1 height 2.94 sill 0.33

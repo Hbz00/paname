@@ -1,0 +1,183 @@
+--- a/Sources/Crowd.swift
++++ b/Sources/Crowd.swift
+@@ -667,4 +667,12 @@
+         return p
+     }()
++    static let ninon: Persona = {
++        let fit = Fit(body: "f08", top: cream, legs: navy, shoes: brown, on: [w(.jacket, rust, 1, open: 0.5)], ages: 35...38)
++        var p = person(91, fit, 2, true)
++        p.name = "ninon"
++        p.style = .bob
++        p.hair = V3(0.09, 0.035, 0.018)
++        return p
++    }()
+     static let vesper: Persona = {
+         var p = Persona()
+--- a/Sources/CutPaper.swift
++++ b/Sources/CutPaper.swift
+@@ -352,6 +352,6 @@
+     static let police = rgb(0), dimBar = rgb(0x8C8C8C), emptyBar = rgb(0xD9D9D9), patrol = rgb(0xC0C0C0)
+     static let quiet = mix(ink, white, 0.32), faint = mix(ink, white, 0.83)
+-    // Zélie, Gustave, Vesper, the Baron and the narrator.
+-    static let people = [rose, mix(rose, white, 0.6), fold, mix(ink, white, 0.76), white]
++    // Zélie, Gustave, Vesper, the Baron, the narrator and Ninon.
++    static let people = [rose, mix(rose, white, 0.6), fold, mix(ink, white, 0.76), white, mix(rose, white, 0.25)]
+     static let street = mix(ink, white, 0.53), avenue = mix(ink, white, 0.35)
+     static let lane = mix(ink, white, 0.67), path = mix(ink, white, 0.76)
+--- a/Sources/Game.swift
++++ b/Sources/Game.swift
+@@ -276,5 +276,5 @@
+         }
+         let cast =
+-            looks + life.waiters + counterStaff + [.cop, .goon, .baron, Missions.gustave, Missions.vesper, .zelie]
++            looks + life.waiters + counterStaff + [.cop, .goon, .baron, Missions.gustave, Missions.vesper, .zelie, Missions.ninon]
+             + Crowd.bus.map { Look(person: $0.body, who: $0) }
+         let plain = cast.filter { !$0.scanned }
+--- a/Sources/LookTest.swift
++++ b/Sources/LookTest.swift
+@@ -213,5 +213,6 @@
+             check(k >= 4.5, String(format: "%@: %.2f to 1", name, k))
+         }
+-        for (name, colour) in zip(["Zélie", "Gustave", "Vesper", "the Baron", "narrator"], Paper.people) {
++        check(Missions.names.count == Paper.people.count, "Every speaker has a colour")
++        for (name, colour) in zip(Missions.names, Paper.people) {
+             pair(name, colour, Paper.ink)
+         }
+--- a/Sources/Missions.swift
++++ b/Sources/Missions.swift
+@@ -25,5 +25,8 @@
+     }
+     static let bistro = V2(-95, 135)
+-    static let names = ["Zélie", "Tonton Gustave", "Madame Vesper", "Le Baron", "…"]
++    static let names = ["Zélie", "Tonton Gustave", "Madame Vesper", "Le Baron", "…", "Ninon"]
++    static let ninon = Look(
++        hair: Crowd.ninon.hair, top: V3(0.165, 0.080, 0.050), legs: V3(0.020, 0.024, 0.038),
++        longHair: true, person: Crowd.ninon.body, who: Crowd.ninon)
+     static let gustave: Look = {
+         var l = Look()
+--- a/Sources/PeopleTest.swift
++++ b/Sources/PeopleTest.swift
+@@ -383,4 +383,5 @@
+             case "gustave": return Missions.gustave
+             case "vesper": return Missions.vesper
++            case "ninon": return Missions.ninon
+             case "code", "codebald":
+                 var l = Look.zelie
+--- a/Sources/Sketch.swift
++++ b/Sources/Sketch.swift
+@@ -114,5 +114,5 @@
+         let named: [String: Persona] = [
+             "zelie": Crowd.zelie, "cop": Crowd.cop, "goon": Crowd.goon, "baron": Crowd.baron, "gustave": Crowd.gustave,
+-            "vesper": Crowd.vesper
++            "vesper": Crowd.vesper, "ninon": Crowd.ninon
+         ]
+         if s != "all" {
+--- a/Sources/Story.swift
++++ b/Sources/Story.swift
+@@ -4,5 +4,5 @@
+ /// The chapters of "The Bill", in the order in which they are written down. Which ones are open: see `needs`.
+ enum Chapter: String, Codable, CaseIterable {
+-    case service, payer, race, parked, debt, closing, bill
++    case service, payer, race, parked, debt, closing, bill, ink
+ 
+     /// what has to be done before somebody offers this one
+@@ -10,5 +10,5 @@
+         switch self {
+         case .service: return []
+-        case .payer, .parked: return [.service]
++        case .payer, .parked, .ink: return [.service]
+         case .race: return [.payer]
+         case .debt: return [.payer, .race, .parked]
+@@ -59,5 +59,5 @@
+ /// Runs the story in the real town. The steps of a mission are played by `Missions`; this knows who offers what where, who stands there, and what is saved.
+ final class Story {
+-    enum Who: Int { case zelie, gustave, vesper, baron, stranger }
++    enum Who: Int { case zelie, gustave, vesper, baron, stranger, ninon }
+     unowned let g: Game, town: Town, jobs: TownJobs
+     let places: Places
+@@ -99,4 +99,5 @@
+     func giver(_ c: Chapter) -> (Who, TownDoor) {
+         switch c {
++        case .ink: return (.ninon, places.first)
+         case .service, .debt: return (.gustave, places.bistro)
+         case .payer, .race: return (.baron, places.baron)
+@@ -117,4 +118,5 @@
+     static func talk(_ w: Who) -> String {
+         switch w {
++        case .ninon: return L("Parler à Ninon", "Talk to Ninon")
+         case .gustave: return L("Parler à Tonton Gustave", "Talk to Uncle Gustave")
+         case .vesper: return L("Parler à Madame Vesper", "Talk to Madame Vesper")
+@@ -196,8 +198,9 @@
+-    /// one of the four, waiting at a place
++    /// a character waiting at a place
+     @discardableResult func bring(_ w: Who, _ at: V2) -> Ped {
+         if let q = people[w], !q.removed, dist(q.pos, at) < 5 { return q }
+         if let q = people[w], !q.removed { g.removePed(q) }
+         let q: Ped
+         switch w {
++        case .ninon: q = g.spawnPed(.friend, at, headingOf(g.player.pos - at), look: Missions.ninon)
+         case .baron: q = g.spawnPed(.boss, at, headingOf(g.player.pos - at))
+         case .vesper: q = g.spawnPed(.friend, at, headingOf(g.player.pos - at), look: Missions.vesper)
+--- a/Sources/StoryBill.swift
++++ b/Sources/StoryBill.swift
+@@ -13,4 +13,42 @@
+         }
+         switch c {
++        case .ink:
++            let printer = who.rawValue, gallery = places.gallery
++            var cat = false
++            return make(
++                L("TACHE D’ENCRE", "INK BLOT"), L("Une affiche à sauver", "Save the poster"), 25,
++                [
++                    (printer, L("Une goutte d’encre sur mon affiche !", "I spilled ink on my poster!")),
++                    (0, L("On peut en faire un dessin.", "We could turn it into a drawing.")),
++                    (printer, L("Va voir l’épreuve à la galerie.", "Go look at the proof at the gallery."))
++                ],
++                { [unowned self] in
++                    [
++                        hand(
++                            L("Examinez l’affiche · ", "Inspect the poster · ") + gallery.address,
++                            L("Regarder la tache", "Look at the blot"), { gallery.stand }
++                        ) { [unowned self] in
++                            say([(0, L("Une boule noire sur un toit…", "A black ball on a rooftop…"))])
++                        },
++                        choose(
++                            L("Que dessiner ?", "What will you draw?"),
++                            L("Deux oreilles", "Two ears"), L("Un bec", "A beak")
++                        ) { cat = $0 },
++                        hand(
++                            L("Retournez voir Ninon · ", "Go back to Ninon · ") + d.address,
++                            Story.talk(.ninon), { [unowned self] in meet(.ninon, post(d)) })
++                    ]
++                },
++                {
++                    cat
++                        ? [
++                            (0, L("Un chat sur le toit.", "A cat on the roof.")),
++                            (printer, L("Je lui ajoute des moustaches.", "I’ll give it whiskers."))
++                        ]
++                        : [
++                            (0, L("Un corbeau sur le toit.", "A crow on the roof.")),
++                            (printer, L("Il lui manque un fromage.", "All it needs is a piece of cheese."))
++                        ]
++                })
+         case .service:
+             return make(
+--- a/Sources/StoryTest.swift
++++ b/Sources/StoryTest.swift
+@@ -166,4 +166,5 @@
+         guard s.now == c else { return check(false, "J begins it again") }
+         check(dist(p.pos, s.giver(c).1.stand) < 3, "and brings her back to the beginning")
++        let startMoney = p.money
+         var last = -1, pictures = 0, since: Float = 0, rest = V2(0, 0), lost = 0
+         let began = g.time, wall = Town.clock
+@@ -322,4 +323,9 @@
+         g.autopilot = nil
+         check(s.state.done.contains(c), "\(c) is done, debt \(s.state.debt)\(s.state.ending.map { ", ending \($0)" } ?? "")")
++        if c == .ink {
++            let answer = second ? (french ? "Un corbeau" : "A crow") : (french ? "Un chat" : "A cat")
++            check(M.lines.first?.1.hasPrefix(answer) == true && M.lines.last?.0 == Story.Who.ninon.rawValue, "Ninon answers the choice")
++            check(p.money == startMoney + 25 && s.state.debt == StoryState.owed, "The poster earns €25 without changing the debt")
++        }
+         check(M.actors.isEmpty && M.cars.isEmpty && !M.active && s.load == nil, "nothing of it is left behind")
+         sim(1)

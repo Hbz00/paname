@@ -1,0 +1,176 @@
+# Rue de Harlay. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Interwar stone apartment block with alternating arched openings, brick spandrels and two projecting bays.
+front 1765.177 25.768
+wall ashlar d4c4ac
+ground 2.8
+floors 7 3.05 3.1 3.1 3.1 3.1 3.1 3.1
+courses none
+cornice yes
+corners no
+row * at 0.64x1.16 3.77x2.13 9.18x2.48 13.67x1.25 16.92x2.24 20.24x1.25 24.01x1.48 width 2.2 height 2.15 sill 0.65 frame none above flat joinery ece7dc shutters folding e9e3d7 balcony rail only 1 2 3 5 7 pattern geometric
+row 1 at 2.31x1.63 6.04x3.15 9.68x1.55 13.29x3.1 16.9x1.55 20.54x3.1 24.01x1.48 width 3.1 height 1.8 sill 0.42 head round frame stone above none shutters none balcony none
+row 2 height 2.13 sill 0.66
+row 3 height 2.16 sill 0.68
+row 4 height 2.16 sill 0.68
+row 5 height 2.24 sill 0.62 balcony none
+row 6 height 2.24 sill 0.62
+row 7 height 2.05 sill 0.62 balcony none
+bay 9.18 width 6.25 depth 1.12 rows 2 5 stone
+bay 23.4 width 2.82 depth 1.12 rows 2 5 stone
+panel 0 24.8 0 2.78 plaster e2d8c6
+panel 2.59 4.98 5.85 19.14 brick b47f69
+panel 7.86 10.51 6.05 21.65 brick b47f69
+panel 15.74 18.1 5.85 21.95 brick b47f69
+panel 23.05 24.8 6.05 21.65 brick b47f69
+course 2.76 0.16 e7ddca
+course 5.78 0.13 d9cbb5
+clear
+dormers square width 1.65 at 3.77 9.18 13.67 16.92 20.24
+shop 2.33 1.44 666b68 kind atelier
+shop 6.05 3.09 666b68 kind atelier
+door 9.69 1.42 2.49 straight 656963
+shop 13.29 3.02 626762 kind atelier
+door 16.92 1.42 2.49 straight 444742
+shop 20.55 3.04 717975 kind vacant
+door 24.02 1.43 2.48 straight 5e625e
+roof mansard 4.1
+
+# Narrow limestone return with a tall window beside a broad pier. The oblique views obscure the right edge.
+front 1839.908 -32.010
+eaves 3.20
+wall ashlar d2c6b2
+ground 4.65
+floors 3 7.04 5.36 4.75
+row * empty
+row 1 at 2.25 width 1.35 height 4.55 sill 0.85 head low frame stone joinery b8aa94 balcony rail pattern stone
+clear
+row 0 at 2.15 width 0.52 height 1.02 sill 1.55 bars yes
+base 1.05 bbb3a5
+courses none
+course 4.52 0.30
+course 17.65 0.24
+pilaster 0.78 1.20 4.75 17.65
+cornice yes
+corners no
+dormers none
+roof flat 0.45
+
+# Seven-bay classical stone frontage with tall shop arches, three narrow doors and a projecting balcony at the right.
+front 1810.046 -57.221
+wall ashlar d8c5a7
+ground 6.42
+floors 3 4.15 4.03 4.77
+row * at 2.46 6.08 10.00 13.95 17.90 21.82 25.44 width 1.43 height 2.78 sill 0.42 frame stone above key joinery e9e5db panes yes balcony rail pattern bars
+row 1 height 2.81 sill 0.43 balcony running 19.55 27.78 pattern rings
+row 2 height 2.55 sill 0.18
+row 3 width 1.19 height 2.12 sill 0.08 balcony none
+cornice yes
+corners yes
+courses bands
+grooves rows 0 0
+panel 0 27.90 0 6.42 ashlar dfceb2
+course 3.63 0.22 e4d2b6
+course 6.34 0.23 e4d2b6
+course 10.70 0.22 e4d2b6
+course 14.94 0.35 e4d2b6
+pilaster 11.96 0.47 6.42 14.70
+pilaster 19.94 0.47 6.42 14.70
+clear
+row 0 at 2.24 5.50 10.18 13.68 18.06 21.41 25.87 width 2.20 height 5.05 sill 0.31 head round frame stone joinery 49443b
+dormers round width 1.55 at 2.46 6.08 10.00 13.95 17.90 21.82 25.44
+door 7.84 0.94 3.04 straight 49443b
+door 15.88 0.96 3.04 straight 49443b
+door 23.55 0.97 3.04 straight 49443b
+roof mansard 2.75
+
+# Monumental buff stone frontage with tall pedimented windows and a low intermediate row. Advertising and construction hoardings hide much of it, ground partly guessed.
+front 1804.668 37.115
+eaves 3.20
+wall ashlar d8c6ad
+ground 4.15
+floors 4 4.85 3.65 4.85 4.31
+courses bands
+cornice yes
+corners no
+grooves rows 0 2
+row * at 3.0 8.65 14.25 19.4 24.35 29.3 34.25 width 1.35 height 2.23 sill 0.76 frame stone joinery a69c91 panes yes balcony rail pattern bars
+row 1 width 1.62 height 2.65 sill 0.85 frame moulded above flat
+row 2 width 1.32 height 1.45 sill 0.73 balcony none above none
+row 3 height 2.25 sill 0.7 frame moulded above key
+row 4 height 2.05 sill 0.68
+clear
+row 0 at 3.0 14.25 19.4 24.35 29.3 34.25 width 2.45 height 3.12 sill 0.48 frame stone joinery 66584b panes yes
+course 4.12 0.22 c8b59c
+course 8.24 0.18 d2bea5
+course 11.29 0.31 c9b499
+course 15.31 0.25 cdb99e
+pilaster 0.48 0.65 4.15 18.65
+pilaster 5.98 0.72 4.15 18.65
+pilaster 11.56 0.72 4.15 18.65
+relief garland at 6.03 10.84 width 1.35
+relief garland at 11.65 10.84 width 1.35
+gate 8.65 3.65 3.85 straight 57483d
+roof flat 0.45
+
+# Narrow limestone cut corner with a single axis of divided windows. A high temporary barrier hides the lower frontage, ground partly guessed.
+front 1812.001 20.099
+eaves 3.20
+wall ashlar d8ccb7
+ground 4.35
+floors 4 4.14 4.26 4.62 4.44
+row * at 1.41 width 1.17 height 1.92 sill 0.83 frame stone joinery 77736a panes yes
+row 1 height 1.75 sill 0.97
+row 2 height 1.55 sill 0.92
+row 3 height 2.32 sill 0.65
+row 4 height 2.16 sill 0.75
+courses bands
+course 7.78 0.16 c8bba6
+course 11.24 0.21 c9bba5
+course 15.12 0.19 c9bba5
+clear
+row 0 at 1.41 width 1.22 height 2.15 sill 1.12 frame stone joinery 77736a panes yes bars yes
+roof flat 0.45
+
+# Monumental limestone colonnade with nine giant glazed bays, sculpted frieze and raised entrances, stairs partly conceal the base.
+front 1824.671 -6.628
+eaves 3.20
+wall ashlar d8cbb5
+ground 4.5
+floors 3 4.1 7.4 6.1
+base 4.5 c4bba9
+row * empty
+row 2 at 7.5 13 18.45 23.85 29.55x3.95 35.25 40.65 46.1 51.6 width 2.85 height 6.25 sill 0.25 window studio head low frame stone joinery bbb5a5 panes yes shutters none balcony none
+clear
+row 0 at 12.35 13.65 17.8 19.1 23.2 24.5 34.6 35.9 40 41.3 45.45 46.75 width 0.95 height 1.4 sill 1.75 frame flat joinery 494b47 bars yes
+courses none
+corners no
+course 4.35 0.3 bbae98
+course 8.55 0.22
+course 16.2 0.3
+course 17.1 0.35
+course 19.1 0.22
+course 20.65 0.46
+pilaster 3.55 1.85 4.5 17.35
+column 10.25 1.6 4.5 17.35 corinthian fluted
+column 15.7 1.6 4.5 17.35 corinthian fluted
+column 21.15 1.6 4.5 17.35 corinthian fluted
+column 26.35 1.6 4.5 17.35 corinthian fluted
+column 32.75 1.6 4.5 17.35 corinthian fluted
+column 37.95 1.6 4.5 17.35 corinthian fluted
+column 43.4 1.6 4.5 17.35 corinthian fluted
+column 48.85 1.6 4.5 17.35 corinthian fluted
+pilaster 55.55 1.85 4.5 17.35
+panel 28.2 30.9 4.5 8.85 plaster 303c36
+panel 6.6 8.4 4.5 8.8 plaster 343d38
+panel 50.7 52.5 4.5 8.8 plaster 343d38
+relief garland at 13 7.8 width 2.75
+relief garland at 18.45 7.8 width 2.75
+relief garland at 23.85 7.8 width 2.75
+relief garland at 35.25 7.8 width 2.75
+relief garland at 40.65 7.8 width 2.75
+relief garland at 46.1 7.8 width 2.75
+relief frieze along 3.55 55.55 19.6 width 3.4
+cornice yes
+dormers none
+roof flat 0.45

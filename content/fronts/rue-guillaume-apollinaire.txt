@@ -1,0 +1,138 @@
+# Rue Guillaume Apollinaire. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cream plaster corner house with three pairs of shallow-arched windows and a continuous dark restaurant front.
+front 1067.818 168.077
+eaves 1.55
+wall plaster e5ded1
+ground 4.16
+floors 3 3.03 3.05 4.07
+row * at 2.08 3.40 5.94 7.26 9.81 11.14 width 1.08 height 1.93 sill 0.64 head low frame flat joinery e9e6da panes no balcony none
+row 1 height 2.12 sill 0.55
+row 2 height 1.94 sill 0.78
+row 3 height 1.89 sill 0.77
+courses none
+cornice yes
+corners no
+course 4.16 0.16
+course 14.14 0.15
+clear
+dormers gable
+shop 3.31 6.54 222c35 kind restaurant
+shop 9.87 6.54 222c35 kind restaurant
+roof zinc
+
+# Plain white plaster house with four bays and a dark restaurant frontage. Planters obscure the lower glazing.
+front 1080.259 172.732
+eaves 2.54
+wall plaster e9e5db
+ground 4.82
+floors 3 2.49 2.98 3.23
+row * at 2.19 5.11 8.64 11.34 width 1.12 height 1.94 sill 0.06 frame none joinery e7e5dc panes yes balcony rail pattern bars
+row 1 height 1.47 sill 0.06 balcony none
+row 2 height 1.94 sill 0.04
+row 3 height 1.64 sill 0.04
+courses none
+course 4.81 0.12
+course 7.37 0.14
+course 10.46 0.14
+cornice yes
+corners no
+pipe 13.19
+clear
+dormers square width 1.27 at 2.67 5.25 8.42 10.81
+shop 3.36 6.64 293137 awning 202b36 kind restaurant
+shop 10.02 6.64 293137 awning 202b36 kind restaurant
+roof zinc
+
+# Six-bay limestone café frontage with paired middle windows and a broad projecting cornice. Diners hide the shop base.
+front 1093.854 177.820
+wall ashlar e4d7c0
+ground 3.94
+floors 4 2.98 3.02 2.99 4.21
+row * at 1.02 4.12 5.83 8.88 11.13 14.07 width 1.18 height 2.15 sill 0.18 head low frame stone above key joinery eae6db shutters open ece9df balcony rail pattern scrolls
+row 1 height 1.98 sill 0.1
+row 2 height 2.24 sill 0.15
+row 3 height 2.04 sill 0.26
+row 4 height 1.91 sill 0.3 above none
+cornice yes
+courses none
+course 6.99 0.1
+course 10.08 0.12
+course 13.14 0.12
+course 15.74 0.35
+relief garland along 1.02 14.07 10.26 width 0.8
+relief garland along 1.02 14.07 13.34 width 0.8
+pipe 0.12
+clear
+dormers none
+shop 3.92 7.78 503024 awning eae5d8 kind brasserie
+shop 11.72 7.78 503024 awning eae5d8 kind brasserie
+roof zinc
+
+# Formal limestone elevation with five axes and monumental arched glazing on either side of the entrance.
+front 1071.210 179.807
+wall ashlar dccdb7
+ground 3.35
+floors 3 2.86 3.39 3.19
+row * at 2.72 7.69 12.69 17.69 22.66 width 1.42 height 1.99 sill 0.33 frame moulded joinery bbb6a9 balcony none
+row 1 at 2.72x1.12 7.69x2.26 12.69x1.12 17.69x2.26 22.66x1.12 height 1.91 sill 0.12 head round frame stone panes yes
+row 2 above flat
+row 3 width 1.13 height 1.55 sill 0.52
+base 0.60 bcb3a4
+courses none
+course 1.51 0.12
+course 3.30 0.10
+course 6.16 0.33
+cornice yes
+corners no
+grooves rows 0 1
+clear
+row 0 at 2.72x1.07 7.69x2.26 17.69x2.26 22.66x1.07 height 2.22 sill 1.08 head straight frame stone joinery a8a397 panes yes
+pilaster 5.30 0.58 0.58 6.04
+pilaster 9.93 0.58 0.58 6.04
+pilaster 15.45 0.58 0.58 6.04
+pilaster 20.08 0.58 0.58 6.04
+relief cartouche at 5.99 4.72 width 0.65
+relief cartouche at 9.25 4.72 width 0.65
+relief cartouche at 16.13 4.72 width 0.65
+relief cartouche at 19.39 4.72 width 0.65
+pipe 0.24
+dormers none
+door 12.69 2.43 2.94 straight 958e81 carved
+roof mansard 2.7
+
+# Ornate civic frontage with a pediment, arched carriage entrance and round dormers, largely screened by trees.
+front 1079.282 197.333
+wall ashlar dccdb7
+ground 3.35
+floors 3 2.86 3.39 3.19
+row * at 3.02 6.04 9.06 13.65 18.24 21.26 24.28 width 1.15 height 1.86 sill 0.64 frame moulded joinery b9b3a6
+row 1 at 3.02 6.04 9.06 18.24 21.26 24.28 height 1.60 sill 0.35 balcony none
+row 2 at 3.02 6.04 9.06 13.65x2.65 18.24 21.26 24.28 height 1.94 sill 0.79 above arch balcony rail pattern stone
+row 3 at 3.02 6.04 9.06 18.24 21.26 24.28 width 1.10 height 1.64 sill 0.53 above flat balcony rail pattern bars
+base 0.62 b9ae9b
+courses none
+course 1.03 0.12
+course 6.16 0.32
+course 7.10 0.14
+course 12.49 0.18
+cornice yes
+corners yes
+grooves rows 0 1
+clear
+row 0 at 3.02 6.04 9.06 18.24 21.26 24.28 width 1.13 height 1.60 sill 1.20 frame moulded joinery b8b1a2
+pilaster 10.99 0.64 6.29 12.46
+pilaster 16.31 0.64 6.29 12.46
+pilaster 4.53 0.51 7.12 12.46
+pilaster 7.55 0.51 7.12 12.46
+pilaster 19.75 0.51 7.12 12.46
+pilaster 22.77 0.51 7.12 12.46
+relief frieze along 0.45 26.85 12.65 width 0.31
+relief garland at 4.53 11.72 width 0.78
+relief garland at 7.55 11.72 width 0.78
+relief garland at 19.75 11.72 width 0.78
+relief garland at 22.77 11.72 width 0.78
+dormers round width 1.65 at 6.04 21.26
+crown pediment at 13.65 width 6.10
+gate 13.65 3.00 3.30 arch 302e2a carved
+roof mansard 2.7

@@ -1,0 +1,186 @@
+# Rue de Bourbon-le-Château. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow cut corner with paired lower windows, a scrollwork guard and a small arched upper window.
+front 1278.800 242.534
+wall plaster d6cbbb
+ground 3.85
+floors 3 2.31 2.48 3.42
+courses none
+cornice yes
+corners no
+row * width 1.24 height 1.65 sill 0.15 joinery e6e1d7 frame none balcony rail pattern bars
+row 1 at 0.93 2.49 height 1.52 sill 0.12
+row 2 at 1.58 height 2.28 sill 0.10 pattern scrolls
+row 3 at 0.82 width 1.18 height 1.58 sill 0.34 head low frame moulded above arch balcony none
+panel 0 3.65 0 5.6 ashlar c9bba7
+pilaster 3.43 0.48 0 5.57
+course 9.02 0.21 d9cbb7
+clear
+dormers gable width 1.15 at 1.66
+shop 1.71 2.91 292626 surround timber kind hair
+roof mansard 3.6
+
+# Cream plaster corner house with four bays, ornate second-floor balconies, green entrance and dark perfumery.
+front 1290.445 250.936
+wall plaster ded5c6
+ground 4.13
+floors 5 4.15 3.92 3.39 2.52 2.72
+row * at 1.89 4.48 7.07 9.66 width 1.15 height 2.66 sill 0.32 frame flat joinery e8e3d9 balcony rail pattern bars
+row 1 height 2.82 sill 0.25
+row 2 height 2.62 sill 0.25 balcony single pattern scrolls
+row 3 height 1.96 sill 0.21 frame none
+row 4 height 1.55 sill 0.15 frame none
+row 5 height 1.95 sill 0.16 frame none balcony rail pattern geometric
+courses none
+course 4.05 0.22 bfb5a4
+course 8.22 0.14
+course 12.15 0.23
+course 15.48 0.42
+course 18.04 0.32
+cornice yes
+corners yes
+grooves rows 0 0
+clear
+pipe 11.25
+dormers none
+shop 1.49 2.91 a57b43 kind grocery
+door 4.36 1.58 3.48 straight 203b35
+shop 8.27 6.14 332f2c kind perfume
+roof zinc
+
+# Warm limestone house with three recessed bays, geometric iron guards, a green carriage gate and dark shops.
+front 1297.700 258.731
+wall ashlar d9cdbb
+ground 4.15
+floors 3 4.40 4.35 4.01
+row * at 1.48 5.06 8.47 width 1.36 height 2.95 sill 0.22 frame none joinery c9c9bb panes yes balcony rail pattern geometric
+row 2 height 2.60 sill 0.20
+row 3 height 2.12 sill 0.15 balcony none
+cornice yes
+corners yes
+courses none
+course 4.15 0.13
+course 8.65 0.23
+course 13.10 0.28
+clear
+dormers square width 1.35 at 1.48 5.06 8.47
+shop 1.87 3.66 302e2c kind fashion
+gate 5.06 2.45 3.80 arch 202e29
+shop 8.31 3.12 293d48 kind cafe
+roof zinc
+
+# Narrow pale stone café return with two grilled oval openings and blank masonry above.
+front 1302.042 261.469
+wall ashlar d4cdc0
+ground 4.55
+floors 3 3.17 4.03 5.15
+row * at 1.85 width 0.74 height 1.05 sill 1.16 head round frame stone bars yes joinery 77776b
+row 2 sill 1.96
+row 3 empty
+courses none
+course 4.55 0.14
+course 7.30 0.07
+course 11.45 0.07
+cornice yes
+corners no
+clear
+dormers none
+shop 1.31 2.55 243c4b kind cafe
+roof zinc
+
+# Long cream plaster return with six shuttered bays, a dark boutique, red entrance and brasserie. Ground partly guessed behind the terrace.
+front 1309.239 267.357
+eaves 3.65
+wall plaster e9e2d5
+ground 5.06
+floors 5 1.98 3.48 2.81 2.75 4.24
+row * at 1.34 4.49 7.61 10.79 13.98 17.11 width 1.21 height 2.06 sill 0.24 frame moulded above flat joinery ece8dc shutters open e6e2d4 balcony rail pattern scrolls
+row 1 at 1.30 4.52 7.72 10.99 14.20 17.36 width 1.04 height 1.27 sill 0.14 frame flat above none shutters none pattern bars
+row 2 width 1.29 height 2.29 sill 0.47
+row 3 height 1.89 sill 0.85 balcony none
+row 4 height 1.94 sill 0.22 pattern geometric
+row 5 height 1.98 sill 1.36 balcony none
+clear
+courses none
+panel 0.03 3.22 3.82 4.93 plaster 302d2e
+panel 5.76 18.40 3.71 5.06 plaster 49352d
+course 7.02 0.22
+course 7.31 0.10
+course 10.72 0.36
+course 13.96 0.14
+course 17.34 0.12
+cornice yes
+corners no
+pipe 5.82
+dormers none
+shop 1.62 3.16 29282b kind boutique
+door 4.84 1.78 3.14 straight 802332 carved
+shop 8.92 6.30 38302b awning e3d8c2 kind brasserie
+shop 15.24 6.30 38302b awning e3d8c2 kind brasserie
+roof zinc
+
+# Narrow cut corner with a spiral shell sculpture, one upper shuttered window and two barred ground openings.
+front 1276.240 249.742
+wall plaster d8c9ba
+ground 3.65
+floors 2 2.77 2.61
+row 1 empty
+row 2 at 3.13 width 0.82 height 1.31 sill 0.16 shutters none joinery b6b5a6 frame none balcony none
+courses none
+cornice yes
+corners no
+course 3.55 0.32 e6ddd0
+course 6.85 0.15 e6d8c8
+clear
+row 0 at 1.30x0.40 3.13x0.81 width 0.81 height 1.78 sill 0.45 bars yes joinery d6d3c5 frame none
+dormers none
+roof tile 1.8
+
+# Cream plaster return with a broad angled entrance bay and dark green timber shopfront. Upper storeys partly cropped.
+front 1287.524 257.329
+wall plaster e3dbce
+ground 4.20
+floors 4 3.65 4.65 4.05 2.66
+row * at 1.70 8.35 width 2.35 height 2.65 sill 0.25 frame moulded joinery e8e3d8 panes yes balcony rail only 2 pattern bars
+row 2 height 3.42 sill 0.32
+row 3 height 2.65 sill 0.38
+row 4 height 1.55 sill 0.34 balcony none
+courses none
+course 4.20 0.18
+course 12.50 0.20
+course 16.55 0.24
+cornice yes
+corners no
+pipe 6.45
+clear
+dormers none
+shop 3.33 6.58 2b3932 kind wine
+door 7.70 1.85 3.19 straight 79533c carved
+shop 10.06 2.82 2b3932 kind wine
+roof zinc
+
+# Pale limestone frontage with broad recessed windows, individual iron balconies and a tall carriage entrance.
+front 1300.283 269.853
+wall ashlar e3dac8
+ground 4.8
+floors 4 3.15 4.02 4.04 4.43
+row * at 4.17 9.15 15.35 21.3 width 2.55 height 3.02 sill 0.12 head low frame none joinery ece8df balcony single pattern scrolls
+row 1 at 4.17 9.15 21.3 width 2.35 height 2.53 sill 0.1 balcony rail pattern bars
+row 2 height 3.1
+row 3 height 3.08
+row 4 height 2.62 balcony rail pattern bars
+courses bands
+cornice yes
+grooves rows 0 1
+course 7.8 0.27
+course 11.8 0.32
+course 15.85 0.24
+relief console at 15.35 7.86 width 1.15
+clear
+pipe 18.97
+dormers square width 1.45 at 4.17 9.15 15.35 21.3
+shop 0.86 1.64 e6e1d5 kind fashion
+shop 6.53 8.51 e8e3d7 kind fashion
+gate 15.35 5.05 4.7 round 292826 carved
+shop 21.73 5.24 493b35 kind boutique
+roof mansard

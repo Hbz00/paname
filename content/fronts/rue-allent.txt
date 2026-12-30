@@ -1,0 +1,42 @@
+# Rue Allent. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Stone return with a projecting upper section, broad flower-box window and barred ground openings. Upper part cropped.
+front 889.630 -163.465
+wall ashlar e1d9ca
+ground 4.12
+floors 5 3.31 3.05 2.79 2.55 2.47
+base 0.56 bbb3a5
+courses none
+cornice yes
+corners no
+row * at 1.52 4.25 7.15 9.55 12.33 width 1.4 height 2.4 sill 0.42 joinery e8e4da panes yes balcony rail pattern bars
+row 1 at 7.83x3.55 12.33 width 1.4 height 2.42 sill 0.48
+row 2 at 7.15 9.55 12.33 height 2.52 sill 0.3 balcony running 5.98 10.68 11.50 13.51 pattern bars
+row 3 height 2.25 sill 0.38
+row 4 height 2.05 sill 0.38
+row 5 height 1.65 sill 0.35
+clear
+row 0 at 7.35x2.65 11.45x1.45 12.92x0.65 width 1.45 height 2.45 sill 0.43 frame flat bars yes joinery d6d0c3
+course 4.04 0.18
+pipe 3.18
+dormers none
+roof zinc
+
+# Cream rendered old house with a recessed dark doorway and high barred ground windows. Upper storeys seen very obliquely, ground partly guessed.
+front 911.231 -209.268
+wall plaster e1d7c5
+ground 4.18
+floors 4 3.24 3.05 2.87 2.63
+row * at 2.1 5.39 10.79 width 1.68 height 2.17 sill 0.47 frame flat joinery e4dfd3 balcony rail pattern rings
+row 1 at 2.1x1.18 5.39x1.24 10.79x1.78 height 2.36 sill 0.39
+row 4 height 1.77 sill 0.52
+grooves rows 0 0
+base 0.65 cbc1ad
+courses thin
+course 4.08 0.17 d3c6b0
+cornice yes
+clear
+row 0 at 5.39x1.32 10.79x2.65 height 1.72 sill 2.14 frame stone bars yes joinery e6dfcf
+vents
+door 2.09 1.14 3.83 straight 352b25
+roof zinc

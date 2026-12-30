@@ -1,0 +1,243 @@
+name,files,loudness,distance,loop,pitch,author,licence,page,note
+*,,,,,,,Made for PANAME,,what stands here counts for every row that leaves it out
+step.0,step.0_*.wav,,,,,,,,step of a passer-by in trainers on stone slabs
+step.1,step.1_*.wav,,,,,,,,step of a passer-by in leather soles on stone slabs
+step.2,step.2_*.wav,,,,,,,,step of a passer-by in heels on stone slabs
+step.3,step.3_*.wav,,,,,,,,step of a passer-by in trainers on asphalt
+step.4,step.4_*.wav,,,,,,,,step of a passer-by in leather soles on asphalt
+step.5,step.5_*.wav,,,,,,,,step of a passer-by in heels on asphalt
+step.6,step.6_*.wav,,,,,,,,step of a passer-by in trainers on cobbles
+step.7,step.7_*.wav,,,,,,,,step of a passer-by in leather soles on cobbles
+step.8,step.8_*.wav,,,,,,,,step of a passer-by in heels on cobbles
+step.9,step.9_*.wav,,,,,,,,step of a passer-by in trainers on iron grating
+step.10,step.10_*.wav,,,,,,,,step of a passer-by in leather soles on iron grating
+step.11,step.11_*.wav,,,,,,,,step of a passer-by in heels on iron grating
+step.12,step.12_*.wav,,,,,,,,step of a passer-by in trainers on gravel
+step.13,step.13_*.wav,,,,,,,,step of a passer-by in leather soles on gravel
+step.14,step.14_*.wav,,,,,,,,step of a passer-by in heels on gravel
+step.15,step.15_*.wav,,,,,,,,step of a passer-by in trainers on grass
+step.16,step.16_*.wav,,,,,,,,step of a passer-by in leather soles on grass
+step.17,step.17_*.wav,,,,,,,,step of a passer-by in heels on grass
+step.18,step.18_*.wav,,,,,,,,step of a passer-by in trainers on wooden boards
+step.19,step.19_*.wav,,,,,,,,step of a passer-by in leather soles on wooden boards
+step.20,step.20_*.wav,,,,,,,,step of a passer-by in heels on wooden boards
+step.21,step.21_*.wav,,,,,,,,step of a passer-by in trainers on floor of a shop
+step.22,step.22_*.wav,,,,,,,,step of a passer-by in leather soles on floor of a shop
+step.23,step.23_*.wav,,,,,,,,step of a passer-by in heels on floor of a shop
+walk.0,walk.0_*.wav,,,,,,,,"own step, walking, on stone slabs"
+walk.1,walk.1_*.wav,,,,,,,,"own step, walking, on asphalt"
+walk.2,walk.2_*.wav,,,,,,,,"own step, walking, on cobbles"
+walk.3,walk.3_*.wav,,,,,,,,"own step, walking, on iron grating"
+walk.4,walk.4_*.wav,,,,,,,,"own step, walking, on gravel"
+walk.5,walk.5_*.wav,,,,,,,,"own step, walking, on grass"
+walk.6,walk.6_*.wav,,,,,,,,"own step, walking, on wooden boards"
+walk.7,walk.7_*.wav,,,,,,,,"own step, walking, on floor of a shop"
+run.0,run.0_*.wav,,,,,,,,"own step, running, on stone slabs"
+run.1,run.1_*.wav,,,,,,,,"own step, running, on asphalt"
+run.2,run.2_*.wav,,,,,,,,"own step, running, on cobbles"
+run.3,run.3_*.wav,,,,,,,,"own step, running, on iron grating"
+run.4,run.4_*.wav,,,,,,,,"own step, running, on gravel"
+run.5,run.5_*.wav,,,,,,,,"own step, running, on grass"
+run.6,run.6_*.wav,,,,,,,,"own step, running, on wooden boards"
+run.7,run.7_*.wav,,,,,,,,"own step, running, on floor of a shop"
+splash.0,splash.0_*.wav,,,,,,,,"a foot in a wet street, on top of the step"
+scuff.0,scuff.0_*.wav,,,,,,,,own jump: the soles leave the ground
+cloth.0,cloth.0_*.wav,,,,,,,,own clothes with every own step
+land.0,land.0_*.wav,,,,,,,,own landing after a jump
+man.0,man.0_*.wav,,,,,,,,"a man, voice 1 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.1,man.1_*.wav,,,,,,,,"a man, voice 2 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.2,man.2_*.wav,,,,,,,,"a man, voice 3 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.3,man.3_*.wav,,,,,,,,"a man, voice 4 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.4,man.4_*.wav,,,,,,,,"a man, voice 5 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.5,man.5_*.wav,,,,,,,,"a man, voice 6 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.6,man.6_*.wav,,,,,,,,"a man, voice 7 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.7,man.7_*.wav,,,,,,,,"a man, voice 8 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+man.8,man.8_*.wav,,,,,,,,"a man, voice 9 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.0,woman.0_*.wav,,,,,,,,"a woman, voice 1 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.1,woman.1_*.wav,,,,,,,,"a woman, voice 2 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.2,woman.2_*.wav,,,,,,,,"a woman, voice 3 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.3,woman.3_*.wav,,,,,,,,"a woman, voice 4 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.4,woman.4_*.wav,,,,,,,,"a woman, voice 5 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.5,woman.5_*.wav,,,,,,,,"a woman, voice 6 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.6,woman.6_*.wav,,,,,,,,"a woman, voice 7 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.7,woman.7_*.wav,,,,,,,,"a woman, voice 8 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+woman.8,woman.8_*.wav,,,,,,,,"a woman, voice 9 of 9: one phrase of talk between passers-by, at the table, on the telephone, or a grumble after a bump"
+laugh.0,laugh.0_*.wav,,,,,,,,a man laughs at a cafe table
+laugh.1,laugh.1_*.wav,,,,,,,,a woman laughs at a cafe table
+cup.0,cup.0_*.wav,,,,,,,,"terrace, at a table where somebody sits: a cup is put on its saucer"
+spoon.0,spoon.0_*.wav,,,,,,,,"terrace, at a table where somebody sits: a spoon stirs in a cup"
+glass.0,glass.0_*.wav,,,,,,,,"terrace, at a table where somebody sits: a glass is put down, two glasses touch"
+cutlery.0,cutlery.0_*.wav,,,,,,,,"terrace, at a table where somebody sits: knife and fork on a plate"
+chair.0,chair.0_*.wav,,,,,,,,"terrace, at a table where somebody sits: a chair is moved on the pavement"
+steam.0,steam.0_*.wav,,,,,,,,"cafe by day, every 35 to 90 s from inside: the machine froths milk"
+coo.0,coo.0_*.wav,,,,,,,,"every 9 to 24 s by day, 8 to 20 m away: a pigeon"
+wings.0,wings.0_*.wav,,,,,,,,a pigeon takes off close by
+chirp.0,chirp.0_*.wav,,,,,,,,single sparrows; only without birds.sparrows
+note.0,note.0_*.wav,,,,,,,,a blackbird sings from a tree at dawn and dusk; one whole verse
+note.1,note.1_*.wav,,,,,,,,the thin end of a verse; only while note.0 is made in code
+bell.0,bell.0_*.wav,,,,,,,,"a light church bell, one stroke; as many as the hour, 8 to 21 h, 1.9 s apart, up to 1.1 km away"
+bell.1,bell.1_*.wav,,,,,,,,"a heavy church bell (Saint-Sulpice), one stroke, 2.1 s apart"
+airbrake.0,airbrake.0_*.wav,,,,,,,,a bus stops or pulls away
+busdoor.0,busdoor.0_*.wav,,,,,,,,the doors of a bus open or close
+thump.0,thump.0_*.wav,,,,,,,,a load shifts
+squeal.0,squeal.0_*.wav,,,,,,,,"brakes of a bus, a van or an old car just before it stands"
+horn.0,horn.0_*.wav,,,,,,,,car horn 1 of 7 (each car always has the same one): a short tap of the horn
+horn.1,horn.1_*.wav,,,,,,,,car horn 1 of 7 (each car always has the same one): a long blast; the own horn always
+horn.2,horn.2_*.wav,,,,,,,,car horn 2 of 7 (each car always has the same one): a short tap of the horn
+horn.3,horn.3_*.wav,,,,,,,,car horn 2 of 7 (each car always has the same one): a long blast; the own horn always
+horn.4,horn.4_*.wav,,,,,,,,car horn 3 of 7 (each car always has the same one): a short tap of the horn
+horn.5,horn.5_*.wav,,,,,,,,car horn 3 of 7 (each car always has the same one): a long blast; the own horn always
+horn.6,horn.6_*.wav,,,,,,,,car horn 4 of 7 (each car always has the same one): a short tap of the horn
+horn.7,horn.7_*.wav,,,,,,,,car horn 4 of 7 (each car always has the same one): a long blast; the own horn always
+horn.8,horn.8_*.wav,,,,,,,,car horn 5 of 7 (each car always has the same one): a short tap of the horn
+horn.9,horn.9_*.wav,,,,,,,,car horn 5 of 7 (each car always has the same one): a long blast; the own horn always
+horn.10,horn.10_*.wav,,,,,,,,car horn 6 of 7 (each car always has the same one): a short tap of the horn
+horn.11,horn.11_*.wav,,,,,,,,car horn 6 of 7 (each car always has the same one): a long blast; the own horn always
+horn.12,horn.12_*.wav,,,,,,,,car horn 7 of 7 (each car always has the same one): a short tap of the horn
+horn.13,horn.13_*.wav,,,,,,,,car horn 7 of 7 (each car always has the same one): a long blast; the own horn always
+horn.14,horn.14_*.wav,,,,,,,,bus: a short tap of the horn
+horn.15,horn.15_*.wav,,,,,,,,bus: a long blast; the own horn always
+horn.16,horn.16_*.wav,,,,,,,,scooter: a short tap of the horn
+horn.17,horn.17_*.wav,,,,,,,,scooter: a long blast; the own horn always
+shopdoor.0,shopdoor.0_*.wav,,,,,,,,"a shop door, also every 45 to 140 s by day in the street"
+chime.0,chime.0_*.wav,,,,,,,,the little bell over some shop doors
+shutter.0,shutter.0_*.wav,,,,,,,,a shop shutter at 8:30 to 10 and 19 to 20:30
+relay.0,relay.0_*.wav,,,,,,,,the box of a traffic light clicks as the light changes
+knock.0,knock.0_*.wav,,,,,,,,"signal for the blind at a green crossing, twice a second"
+door.0,door.0_*.wav,,,,,,,,"car: a door closes, right after the door on the picture"
+door.1,door.1_*.wav,,,,,,,,car: a door opens
+door.2,door.2_*.wav,,,,,,,,"van: a door closes, right after the door on the picture"
+door.3,door.3_*.wav,,,,,,,,van: a door opens
+door.4,door.4_*.wav,,,,,,,,"sports car: a door closes, right after the door on the picture"
+door.5,door.5_*.wav,,,,,,,,sports car: a door opens
+starter.0,starter.0_*.wav,,,,,,,,"a cold engine is started, own car or a parked one"
+tick.0,tick.0_*.wav,,,,,,,,"indicator on, in the own car"
+tock.0,tock.0_*.wav,,,,,,,,indicator off
+kerb.0,kerb.0_*.wav,,,,,,,,front wheels over a kerb; landing after a jump
+kerb.1,kerb.1_*.wav,,,,,,,,rear wheels over a kerb
+hole.0,hole.0_*.wav,,,,,,,,a wheel over a manhole cover
+crash.0,crash.0_*.wav,,,,,,,,"two cars, or a car and a post: a touch, about 3 m/s"
+crash.1,crash.1_*.wav,,,,,,,,"two cars, or a car and a post: a bump, about 6 m/s"
+crash.2,crash.2_*.wav,,,,,,,,"two cars, or a car and a post: a crash, about 12 m/s"
+crash.2,crash.2.far_*.wav,,far,,,,,,the same from more than 40 m away
+crash.3,crash.3_*.wav,,,,,,,,"two cars, or a car and a post: a heavy crash, about 24 m/s and more"
+crash.3,crash.3.far_*.wav,,far,,,,,,the same from more than 40 m away
+shards.0,shards.0_*.wav,,,,,,,,"a pane breaks: above 9 m/s, an explosion"
+debris.0,debris.0_*.wav,,,,,,,,parts rain down after a crash
+scrape.0,scrape.0_*.wav,,,,,,,,sheet metal along sheet metal
+crunch.0,crunch.0_*.wav,,,,,,,,a car into a house wall
+body.0,body.0_*.wav,,,,,,,,a car hits somebody
+prop.0,prop.0_*.wav,,,,,,,,iron cafe table: run over or pushed
+prop.1,prop.1_*.wav,,,,,,,,cane chair: run over or pushed
+prop.2,prop.2_*.wav,,,,,,,,bin: run over or pushed
+prop.3,prop.3_*.wav,,,,,,,,parasol: run over or pushed
+prop.4,prop.4_*.wav,,,,,,,,flower pot: run over or pushed
+prop.5,prop.5_*.wav,,,,,,,,stone planter: run over or pushed
+prop.6,prop.6_*.wav,,,,,,,,crates: run over or pushed
+prop.7,prop.7_*.wav,,,,,,,,cardboard: run over or pushed
+prop.8,prop.8_*.wav,,,,,,,,bin with a bag: run over or pushed
+fall.0,fall.0_*.wav,,,,,,,,iron cafe table: falls to the ground
+fall.1,fall.1_*.wav,,,,,,,,cane chair: falls to the ground
+fall.2,fall.2_*.wav,,,,,,,,bin: falls to the ground
+fall.3,fall.3_*.wav,,,,,,,,parasol: falls to the ground
+fall.4,fall.4_*.wav,,,,,,,,flower pot: falls to the ground
+fall.5,fall.5_*.wav,,,,,,,,stone planter: falls to the ground
+fall.6,fall.6_*.wav,,,,,,,,crates: falls to the ground
+fall.7,fall.7_*.wav,,,,,,,,cardboard: falls to the ground
+fall.8,fall.8_*.wav,,,,,,,,bin with a bag: falls to the ground
+shot.0,shot.0_*.wav,,,,,,,,a pistol nearer than 60 m
+shot.1,shot.1_*.wav,,,,,,,,a pistol further than 60 m
+boom.0,boom.0_*.wav,,,,,,,,a car explodes
+boom.0,boom.0.far_*.wav,,far,,,,,,the same from more than 40 m away
+punch.0,punch.0_*.wav,,,,,,,,"a blow lands, also when a cyclist is hit"
+whoosh.0,whoosh.0_*.wav,,,,,,,,a blow misses
+shout.0,shout.0_*.wav,,,,,,,,"a man cries out: pulled out of a car, hit; used while there is no pain"
+shout.1,shout.1_*.wav,,,,,,,,"a woman cries out: pulled out of a car, hit; used while there is no pain"
+drip.0,drip.0_*.wav,,,,,,,,a drop falls from an awning
+murmur.0,murmur.0_*.wav,,,,,,,,many voices behind a cafe window; only while there is no cafe.inside
+murmur.1,murmur.1_*.wav,,,,,,,,many voices behind a cafe window; only while there is no cafe.inside
+empty.0,empty.0_*.wav,,,,,,,,the trigger of an empty pistol
+impact.0,impact.0_*.wav,,,,,,,,a bullet hits stone
+impact.1,impact.1_*.wav,,,,,,,,a bullet hits glass
+impact.2,impact.2_*.wav,,,,,,,,a bullet hits sheet metal
+impact.3,impact.3_*.wav,,,,,,,,a bullet hits earth or wood
+water.0,water.0_*.wav,,,,,,,,a jet of a small fountain; only without water.jet
+water.1,water.1_*.wav,,,,,,,,a large fountain; only without water.fountain
+fire.0,fire.0_*.wav,,,,,,,,a car burns
+alarm.0,alarm.0_*.wav,,,,,,,,a car alarm for 28 s after a break-in
+freewheel.0,freewheel.0_*.wav,,,,,,,,a bicycle that rolls without pedalling
+signal.0,signal.0_*.wav,,,,,,,,"interface: step of a job reached, something found"
+signal.1,signal.1_*.wav,,,,,,,,interface: money comes in or goes out
+signal.2,signal.2_*.wav,,,,,,,,"interface: failed, arrested, in hospital; only without sting.failed"
+signal.3,signal.3_*.wav,,,,,,,,"interface: job done, a shop bought; only without sting.done"
+signal.4,signal.4_*.wav,,,,,,,,"interface: menu: another line, a page, a countdown"
+gasp.0,gasp.0_*.wav,,,,,,,,"a man is startled: shots, a car on the pavement; at most one every 0.1 to 0.5 s"
+gasp.1,gasp.1_*.wav,,,,,,,,"a woman is startled: shots, a car on the pavement; at most one every 0.1 to 0.5 s"
+scream.0,scream.0_*.wav,,,,,,,,a man in great fear close to shots or a crash
+scream.1,scream.1_*.wav,,,,,,,,a woman in great fear close to shots or a crash
+pain.0,pain.0_*.wav,,,,,,,,a man is hit or thrown out of a car
+pain.1,pain.1_*.wav,,,,,,,,a woman is hit or thrown out of a car
+effort.0,effort.0_*.wav,,,,,,,,a man: a blow or a jump
+effort.1,effort.1_*.wav,,,,,,,,a woman: a blow or a jump
+breath.0,breath.0_*.wav,,,,,,,,a man out of breath after running
+breath.1,breath.1_*.wav,,,,,,,,a woman out of breath after running
+order.0,order.0_*.wav,,,,,,,,"police, a man: calls to somebody who flees"
+order.1,order.1_*.wav,,,,,,,,"police, a woman: calls to somebody who flees"
+casing.0,casing.0_*.wav,,,,,,,,"the case of a shot falls to the ground, half a second later"
+flyby.0,flyby.0_*.wav,,,,,,,,a bullet passes close by
+draw.0,draw.0_*.wav,,,,,,,,the pistol is drawn
+bikebell.0,bikebell.0_*.wav,,,,,,,,a cyclist rings
+bikebrake.0,bikebrake.0_*.wav,,,,,,,,a bicycle brakes
+cooling.0,cooling.0_*.wav,,,,,,,,a hot engine ticks after it stops
+thud.0,thud.0_*.wav,,,,,,,,somebody falls to the ground
+city.boulevard.day,city.boulevard.day_*.wav,,,,,,,,"the hum of Boulevard Saint-Germain, 7 to 19:30, all round, all the time"
+city.boulevard.noon,city.boulevard.noon_*.wav,,,,,,,,"the hum of Boulevard Saint-Germain, 12 to 13:30, with bells, all round, all the time"
+city.boulevard.evening,city.boulevard.evening_*.wav,,,,,,,,"the hum of Boulevard Saint-Germain, 19:30 to 23, all round, all the time"
+city.boulevard.night,city.boulevard.night_*.wav,,,,,,,,"the hum of Boulevard Saint-Germain, 23 to 7, all round, all the time"
+city.street.day,city.street.day_*.wav,,,,,,,,"the hum of a side street, 7 to 19:30, all round, all the time"
+city.street.noon,city.street.noon_*.wav,,,,,,,,"the hum of a side street, 12 to 13:30, with bells, all round, all the time"
+city.street.evening,city.street.evening_*.wav,,,,,,,,"the hum of a side street, 19:30 to 23, all round, all the time"
+city.street.night,city.street.night_*.wav,,,,,,,,"the hum of a side street, 23 to 7, all round, all the time"
+city.square.day,city.square.day_*.wav,,,,,,,,"the hum of Place Saint-Sulpice, 7 to 19:30, all round, all the time"
+city.square.noon,city.square.noon_*.wav,,,,,,,,"the hum of Place Saint-Sulpice, 12 to 13:30, with bells, all round, all the time"
+city.square.evening,city.square.evening_*.wav,,,,,,,,"the hum of Place Saint-Sulpice, 19:30 to 23, all round, all the time"
+city.square.night,city.square.night_*.wav,,,,,,,,"the hum of Place Saint-Sulpice, 23 to 7, all round, all the time"
+city.quay.day,city.quay.day_*.wav,,,,,,,,"the hum of the quays of the Seine, 7 to 19:30, all round, all the time"
+city.quay.noon,city.quay.noon_*.wav,,,,,,,,"the hum of the quays of the Seine, 12 to 13:30, with bells, all round, all the time"
+city.quay.evening,city.quay.evening_*.wav,,,,,,,,"the hum of the quays of the Seine, 19:30 to 23, all round, all the time"
+city.quay.night,city.quay.night_*.wav,,,,,,,,"the hum of the quays of the Seine, 23 to 7, all round, all the time"
+city.garden.day,city.garden.day_*.wav,,,,,,,,"the hum of the Jardin du Luxembourg, 7 to 19:30, all round, all the time"
+city.garden.noon,city.garden.noon_*.wav,,,,,,,,"the hum of the Jardin du Luxembourg, 12 to 13:30, with bells, all round, all the time"
+city.garden.evening,city.garden.evening_*.wav,,,,,,,,"the hum of the Jardin du Luxembourg, 19:30 to 23, all round, all the time"
+city.garden.night,city.garden.night_*.wav,,,,,,,,"the hum of the Jardin du Luxembourg, 23 to 7, all round, all the time"
+city.courtyard.day,city.courtyard.day_*.wav,,,,,,,,"the hum of a courtyard, 7 to 19:30, all round, all the time"
+city.courtyard.noon,city.courtyard.noon_*.wav,,,,,,,,"the hum of a courtyard, 12 to 13:30, with bells, all round, all the time"
+city.courtyard.evening,city.courtyard.evening_*.wav,,,,,,,,"the hum of a courtyard, 19:30 to 23, all round, all the time"
+city.courtyard.night,city.courtyard.night_*.wav,,,,,,,,"the hum of a courtyard, 23 to 7, all round, all the time"
+rain.street,rain.street_*.wav,,,,,,,,"rain on the street, all round"
+rain.awning,rain.awning_*.wav,,,,,,,,"rain on the cloth of a cafe, for whoever stands under it"
+thunder,thunder_*.wav,,,,,,,,now and then while it pours
+birds.sparrows,birds.sparrows_*.wav,,,,,,,,"a flock quarrels in a tree, now and then by day"
+water.jet,water.jet_*.wav,,,,,,,,a small fountain
+water.fountain,water.fountain_*.wav,,,,,,,,"a large basin, Saint-Sulpice or the Luxembourg"
+water.river,water.river_*.wav,,,,,,,,the Seine at the edge of the quay
+metro.entrance,metro.entrance_*.wav,,,,,,,,"at the stairs of a metro station, 5:30 to 1:18: people, a train far below"
+metro.grating,metro.grating_*.wav,,,,,,,,the same at night: only the air of the tunnels
+cafe.terrace,cafe.terrace_*.wav,,,,,,,,a terrace with more than three guests: many voices
+cafe.terrace.evening,cafe.terrace.evening_*.wav,,,,,,,,the same after 18 h
+cafe.inside,cafe.inside_*.wav,,,,,,,,"inside a cafe, and through its window"
+bells.light,bells.light_*.wav,,,,,,,,"a light peal before mass, 8:50 and 18:20"
+bells.heavy,bells.heavy_*.wav,,,,,,,,"the heavy peal, 8:50 and 18:20"
+radio.0,radio.0_*.wav,,,,,,,,"car radio, station 1 of 3: its music, for as long as one listens"
+radio.0.jingle,radio.0.jingle_*.wav,,,,,,,,"station 1: 50 s after it is tuned in, then every 130 s"
+radio.0.speaker,radio.0.speaker_*.wav,,,,,,,,"station 1: right after the jingle, between two songs"
+radio.1,radio.1_*.wav,,,,,,,,"car radio, station 2 of 3: its music, for as long as one listens"
+radio.1.jingle,radio.1.jingle_*.wav,,,,,,,,"station 2: 50 s after it is tuned in, then every 130 s"
+radio.1.speaker,radio.1.speaker_*.wav,,,,,,,,"station 2: right after the jingle, between two songs"
+radio.2,radio.2_*.wav,,,,,,,,"car radio, station 3 of 3: its music, for as long as one listens"
+radio.2.jingle,radio.2.jingle_*.wav,,,,,,,,"station 3: 50 s after it is tuned in, then every 130 s"
+radio.2.speaker,radio.2.speaker_*.wav,,,,,,,,"station 3: right after the jingle, between two songs"
+sting.opening,sting.opening_*.wav,,,,,,,,"the studio opening: once, when the first page shows after the start"
+sting.mission,sting.mission_*.wav,,,,,,,,"a job starts, with its title"
+sting.done,sting.done_*.wav,,,,,,,,a job is done; else signal.3
+sting.failed,sting.failed_*.wav,,,,,,,,"a job failed, arrested or in hospital; else signal.2"

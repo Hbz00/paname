@@ -1,0 +1,106 @@
+# Rue du Pré aux Clercs. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Golden limestone corner house with five bays, a continuous upper balcony and a dark restaurant frontage.
+front 866.350 -55.223
+eaves -1.15
+wall ashlar dfceaa
+ground 3.65
+floors 4 3.48 3.29 3.58 2.14
+row * at 1.53 4.01 6.83 9.61 12.08 width 1.22 height 2.14 sill 0.21 frame moulded above flat joinery e9e3d5 balcony rail pattern scrolls
+row 1 height 2.37 sill 0.13
+row 3 height 2.01 sill 0.24 frame flat above none
+row 4 at 1.38 3.86 6.48 9.21 11.63 width 1.08 height 1.43 sill 0.05 frame flat above none balcony running pattern bars
+courses thin
+cornice yes
+corners yes
+course 3.61 0.13 cdbb99
+course 7.10 0.14 d3c09c
+course 10.40 0.12 d8c6a3
+course 13.65 0.27 d9c6a0
+relief frieze along 0.15 13.55 13.65 width 0.36
+clear
+dormers square width 1.17 at 2.01 4.31 9.03
+shop 3.86 6.51 202822 awning e4d8c0 kind restaurant
+shop 10.38 6.50 202822 awning e4d8c0 kind restaurant
+roof zinc
+
+# Narrow chamfered corner of the limestone mansion, with one tall window on each principal floor and carved stone guards.
+front 858.747 -69.034
+eaves -1.50
+wall ashlar dfcfb4
+ground 3.55
+floors 3 2.29 4.05 5.45
+base 1.15 c4b9a6
+courses none
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 1.51 width 1.4 height 2.35 sill 1.33 frame moulded above flat joinery ece6da balcony rail pattern stone
+row 1 width 1.02 height 1.42 sill 0.68 frame stone above none balcony none
+row 2 height 2.37 sill 1.5
+row 3 height 2.23 sill 1.49
+clear
+row 0 at 1.51 width 1.74 height 1.9 sill 1.25 frame stone joinery ddd8cc panes yes
+course 1.17 0.11
+course 6.46 0.2
+course 7.36 0.1
+course 11.25 0.2
+course 11.68 0.12
+pilaster 0.17 0.34 6.46 11.27
+pilaster 2.84 0.34 6.46 11.27
+dormers none
+roof zinc
+
+# Three-bay limestone return with a broad ground window, shuttered smaller openings and carved guards. Strong sunlight washes out the right bay.
+front 857.568 -60.779
+eaves -1.50
+wall ashlar dfcfb4
+ground 3.55
+floors 3 2.29 4.05 5.45
+base 1.17 c4b9a6
+courses none
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 2.96 7.43 10.35 width 1.36 height 2.35 sill 1.5 frame moulded above flat joinery ece6da balcony rail pattern stone
+row 1 width 0.98 height 1.38 sill 0.79 frame stone above none balcony none
+row 2 height 2.38 sill 1.46
+row 3 height 2.2 sill 1.65
+clear
+row 0 at 2.96x2.48 7.43 10.35 width 1.22 height 1.85 sill 1.33 frame stone joinery ddd8cc panes yes shutters folding d9d1c2
+course 1.21 0.11
+course 6.48 0.19
+course 7.43 0.1
+course 11.23 0.15
+course 11.71 0.1
+pilaster 0.5 0.62 6.48 11.25
+pilaster 5.35 0.62 6.48 11.25
+pilaster 12.35 0.68 6.48 11.25
+pipe 0.08
+dormers none
+chimney left 2.4
+roof zinc
+
+# Narrow cut corner of a limestone restaurant house with a recessed terrace storey.
+front 869.461 -62.443
+eaves -1.15
+wall ashlar dcc9ab
+ground 3.76
+floors 4 3.30 3.16 3.13 2.62
+row * at 1.53 width 1.18 height 2.39 sill 0.14 frame moulded above flat joinery e7e1d5 panes yes balcony rail pattern bars
+row 2 height 2.18 sill 0.17
+row 3 height 2.08 sill 0.13 above none
+row 4 width 1.10 height 1.87 sill 0.10 frame flat above none balcony running
+courses none
+course 3.76 0.15
+course 7.22 0.14
+course 10.54 0.14
+course 13.83 0.33
+relief console along 0.13 2.93 13.64 width 0.18
+corners yes
+cornice yes
+clear
+setback 0.72
+dormers none
+shop 1.53 2.02 25231f kind restaurant
+roof zinc

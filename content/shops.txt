@@ -1,0 +1,142 @@
+# Save as UTF-8. Blank lines and lines starting with # are ignored.
+# Keep each key on the left exactly once. Leave the | separators in place.
+# Edit the words on the right. Keep accents, case and spaces inside the text.
+# Use short French text (up to 48 characters). No logos or real brands.
+# Numbers are Paris trades. Each | after the first adds another choice (up to 8).
+# Changing one choice changes all signs using it. Width can change which word fits.
+# Reordering choices or changing their count can give neighbours different signs.
+# Moving whole lines is safe. The game uses the keys, not the line numbers.
+# Named keys are fixed shop fronts and window details on the small map.
+# paint keys are painted signs. kiosk and menu keys label stalls and boards.
+0 | BOUTIQUE | DÉCORATION
+3 | ATELIER
+4 | CABINET MÉDICAL
+5 | THÉÂTRE
+6 | BUREAUX
+8 | TRAITEUR | CHARCUTERIE
+9 | BOULANGERIE
+10 | PÂTISSERIE | CHOCOLATS | CONFISERIE
+11 | CAFÉS ET THÉS
+12 | ÉPICERIE | ALIMENTATION
+13 | FRUITS ET LÉGUMES | PRIMEURS
+14 | BOUCHERIE
+15 | POISSONNERIE
+16 | CAVE À VINS | VINS FINS
+17 | FROMAGERIE
+18 | GLACIER
+19 | GRAND MAGASIN
+20 | ALIMENTATION
+21 | MODE | PRÊT-À-PORTER | ROBES
+22 | CHEMISES | MODE HOMME | TAILLEUR
+23 | MODE ENFANTS
+24 | VÊTEMENTS | MODE
+25 | LINGERIE
+26 | COUTURE | RETOUCHES
+27 | FRIPERIE | DÉPÔT-VENTE
+28 | CHAUSSURES | BOTTIER
+29 | MAROQUINERIE | SACS
+30 | BIJOUX | JOAILLIER | HORLOGER
+31 | PHARMACIE
+32 | PARFUMS
+33 | OPTICIEN | LUNETTES
+34 | MOBILIER | MEUBLES
+35 | LINGE DE MAISON | TISSUS | ARTS DE LA TABLE
+36 | LUMINAIRES
+37 | ANTIQUITÉS
+38 | LIBRAIRIE
+39 | PAPETERIE
+40 | PRESSE | JOURNAUX
+41 | CYCLES | SPORTS
+42 | GALERIE | GALERIE D'ART | TABLEAUX
+43 | LIVRES ANCIENS | ESTAMPES
+44 | TÉLÉPHONIE
+45 | TABAC
+46 | JOUETS
+47 | SOUVENIRS | CADEAUX
+48 | QUINCAILLERIE
+49 | FLEURISTE | FLEURS
+50 | RESTAURANT | BISTROT
+51 | CUISINE D'ASIE | RESTAURANT
+52 | BRASSERIE
+53 | CRÊPERIE | SANDWICHS
+54 | CAFÉ | BAR | CAFÉ-BAR
+55 | SALON DE THÉ
+56 | CABARET | CLUB
+57 | HÔTEL
+58 | PRESSING | CORDONNERIE
+59 | COIFFEUR | COIFFURE
+60 | INSTITUT DE BEAUTÉ | BEAUTÉ
+61 | ENCADREMENT
+62 | CINÉMA
+63 | GYMNASE
+64 | COPIES
+65 | VOYAGES
+66 | ÉCOLE
+67 | IMMOBILIER
+68 | CHANGE | BANQUE
+69 | POSTE
+70 | PEINTURES | PARQUETS
+71 | ANIMAUX
+72 | BOUTIQUE | ARTISANAT
+tabac | LE NARVAL GRIS
+tabac-detail | TABAC  ·  PRESSE  ·  TIMBRES
+tabac-glass | TABAC  ·  PRESSE  ·  TIMBRES
+tabac-extra | TABAC
+disquaire | DISQUES RARES
+disquaire-detail | disques vinyles, achat & vente
+antiquaire | ANTIQUITÉS
+primeur | LE JARDIN D'ÉMILE
+primeur-detail | FRUITS  ·  LÉGUMES  ·  PRIMEURS
+tailleur | AU FIL DROIT
+tailleur-detail | TAILLEUR  ·  CHEMISIER
+vaisselle | VAISSELLE & CUIVRES
+bistrot | BISTROT DES LUNES
+chocolatier | CACAO PERDRIX
+chocolatier-detail | CHOCOLATIER
+ferme | MERCERIE
+pharmacie | PHARMACIE
+pharmacie-detail | orthopédie  ·  homéopathie  ·  ordonnances
+cave | CAVE DES BUTTES
+mode | robes & cie
+boulangerie | AU BLÉ BLOND
+boulangerie-detail | BOULANGERIE   PÂTISSERIE
+boulangerie-glass | Pain cuit au feu de bois
+librairie | LIBRAIRIE DE L'ENCRIER
+librairie-detail | 1 €
+fromagerie | LES TROIS CHÈVRES
+cordonnier | CORDONNERIE
+cordonnier-detail | TALONS  ·  CLÉS  ·  CUIRS
+fleuriste | LES PIVOINES
+opticien | optique lunaire
+cafe | AU CHAT GRIS
+cafe-detail | CAFÉ  ·  BRASSERIE  ·  GLACIER
+cafe-glass | Café
+cafe-extra | Vins · Bières · Glaces
+paint0 | BOULANGERIE
+paint1 | CAFÉ DU COIN
+paint2 | FROMAGERIE
+paint3 | LIBRAIRIE
+paint4 | PHARMACIE
+paint5 | TABAC
+paint6 | FLEURISTE
+paint7 | BISTROT
+paint8 | CAVE À VINS
+paint9 | COIFFEUR
+paint10 | CRÊPERIE
+paint11 | ANTIQUITÉS
+paint12 | ÉPICERIE
+paint13 | MODE
+paint14 | DISQUES
+paint15 | CINÉMA
+kiosk | JOURNAUX
+kiosk-side | PRESSE
+menu0 | PLAT DU JOUR
+menu1 | poulet rôti
+menu2 | gratin
+menu3 | tarte aux pommes
+menu4 | 12 €
+menu5 | CE MIDI
+menu6 | soupe à l'oignon
+menu7 | croque-monsieur
+menu8 | verre de rouge
+menu9 | 9 €

@@ -1,0 +1,798 @@
+# Rue Mayet. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cut corner with a single projecting iron balcony and a glazed bank entrance.
+front -24.469 971.348
+wall plaster e5dece
+ground 3.38
+floors 4 2.84 3.11 3.05 3.66
+row * at 1.53 width 1.10 height 2.08 sill 0.17 frame moulded joinery eae6dc shutters folding e3ded3 balcony rail pattern rings
+row 1 width 0.91 height 1.53 sill 0.43 balcony none
+row 2 height 2.15 sill 0.12 above flat balcony single pattern scrolls
+row 3 height 2.04 sill 0.16
+row 4 height 1.91 sill 0.15
+courses none
+cornice yes
+corners no
+course 3.35 0.09
+course 6.26 0.18
+course 9.44 0.22
+course 12.56 0.23
+course 15.86 0.29
+clear
+dormers gable width 1.28 at 1.53
+shop 1.52 2.97 e4dfd6 surround stone kind bank
+roof mansard
+
+# Long cream plaster frontage with nine axes, iron guards, six dormers and two dark shopfronts.
+front -18.665 982.260
+wall plaster e5dece
+ground 3.38
+floors 4 2.84 3.11 3.05 3.66
+row * at 1.79 4.30 6.67 8.89 11.09 13.51 16.20 18.78 21.29 width 1.10 height 2.11 sill 0.17 frame flat joinery eae6dc shutters folding e3ded3 balcony rail pattern rings
+row 1 width 0.97 height 1.53 sill 0.43 balcony rail only 5 6 7 8 9 pattern bars
+row 2 height 2.15 sill 0.16
+row 3 height 2.04 sill 0.16
+row 4 height 1.91 sill 0.15
+courses none
+cornice yes
+corners no
+course 3.35 0.09
+course 6.26 0.18
+course 9.44 0.22
+course 12.56 0.23
+course 15.86 0.29
+pipe 3.19
+pipe 17.29
+clear
+row 0 at 1.65 4.29 8.02 width 1.67 height 2.35 sill 0.20 frame none joinery 242927
+dormers gable width 1.25 at 2.18 5.47 8.43 11.44 15.98 19.28
+door 11.10 1.34 2.65 straight 19332a
+shop 14.96 4.91 242b2b kind atelier
+shop 19.96 4.97 15382f awning 174439 kind grocery
+roof mansard
+
+# Cream hotel frontage with a recessed entrance, iron window guards and two gabled dormers. A white section rises above a blue cleaning shop.
+front -9.243 996.674
+wall plaster d9cebb
+ground 3.35
+floors 4 2.68 2.87 2.83 3.11
+row * at 1.82 4.49 6.54 9.35 width 1.12 height 1.94 sill 0.12 frame flat joinery eae7df balcony rail pattern scrolls
+row 1 height 1.88 sill 0.11
+row 2 height 2.08 above flat
+row 3 height 2.08 above flat
+row 4 height 1.78 sill 0.12 above key
+panel 7.81 11.89 0 15.12 plaster e9e5db
+courses bands
+cornice yes
+corners no
+course 3.35 0.15
+course 6.1 0.16
+course 9.05 0.15
+course 11.95 0.18
+relief console along 0.15 7.68 14.66 width 0.24
+clear
+row 0 at 4.64 6.4 width 1.44 height 1.89 sill 0.78 frame flat joinery ece7dc panes yes
+pipe 7.8
+dormers gable width 1.42 at 2.03 5.48
+chimney left 3.7
+door 1.79 1.72 2.58 straight 44372d
+shop 9.92 3.88 25376b kind atelier
+roof mansard 3.4
+
+# White moulded plaster and golden ashlar frontage with two dark shop bays and a narrow entrance. Cars obscure the shop bases.
+front -2.791 1006.543
+wall plaster e6e2d8
+ground 3.45
+floors 4 2.56 2.76 2.80 4.00
+row * at 2.17 4.98 8.41 10.61 width 1.09 height 1.94 sill 0.12 frame moulded joinery e7e5df shutters folding e6e3da balcony rail pattern scrolls
+row 1 height 1.79 sill 0.13
+row 2 height 1.98
+row 3 height 1.93
+row 4 height 1.89 sill 0.22
+panel 6.68 11.66 3.45 15.85 ashlar decba8
+courses bands
+cornice yes
+corners no
+course 3.45 0.13
+course 6.13 0.16
+course 9.03 0.16
+course 11.97 0.17
+relief frieze along 0.1 6.6 14.91 width 0.2
+clear
+pipe 0.74
+dormers none
+door 1.88 1.27 2.53 straight 263532
+shop 4.67 4.03 252729 kind vacant
+shop 9.19 4.90 252b2c kind boutique
+roof zinc 1.8
+
+# Golden ashlar with a blind axis and black shopfront beside pale plaster with louvred shutters. Parked cars obscure the base, ground partly guessed.
+front 3.630 1016.367
+wall ashlar dcc9a7
+ground 3.56
+floors 4 3.25 3.32 3.14 4.01
+row * at 0.76 2.73 4.82 8.04 10.68 width 1.08 height 2.16 sill 0.12 blind 1 frame flat joinery e9e6dc shutters folding e7e3d9 balcony rail only 2 3 4 5 pattern scrolls
+row 1 height 2.24
+row 2 height 2.23
+row 3 height 2.04
+row 4 height 1.86 sill 0.14
+panel 6.75 11.77 0 17.56 plaster ece5dc
+courses none
+cornice yes
+corners no
+course 6.95 0.17
+course 10.41 0.19
+course 13.69 0.21
+relief console along 6.87 11.66 16.89 width 0.25
+clear
+row 0 at 8.04 10.68 width 1.15 height 2.23 sill 0.64 frame flat shutters folding e6e1d7 joinery e6e1d7
+pipe 1.47
+dormers none
+door 1.61 1.22 2.94 straight 1d2628
+shop 4.46 4.25 252b2c kind boutique
+roof zinc 1.65
+
+# Pale plaster house with five shuttered axes and a darker right section. Van hides the shop bases, ground partly guessed.
+front 10.771 1027.290
+wall plaster e3d9cd
+ground 3.42
+floors 4 3.11 3.05 3.01 4.45
+courses none
+cornice yes
+corners no
+row * at 1.57 4.77 7.50 10.35 12.72 width 1.08 height 1.96 sill 0.65 shutters open deded6 joinery ece9e2 frame flat balcony rail pattern scrolls
+row 1 sill 0.71 balcony rail only 3
+row 2 sill 0.66 balcony rail only 1 2 3 4
+row 3 height 1.84 sill 0.41 balcony rail only 1 3 4
+row 4 height 1.78 sill 0.27 balcony rail only 1 3 4
+panel 9.18 14.29 0 15.55 plaster cfc5b5
+course 15.70 0.32
+relief console along 0.15 9.00 15.70 width 0.30
+pipe 0.08
+pipe 9.17
+clear
+dormers none
+gate 1.57 2.53 2.85 straight 182425
+shop 6.15 6.19 99978a kind atelier
+shop 11.81 4.87 554537 kind boutique
+roof zinc
+
+# Cream plaster house with four shuttered bays and a recessed attic. Parked cars hide the thresholds.
+front 17.408 1037.441
+wall plaster d8cdbd
+ground 3.8
+floors 4 3.10 3.00 3.26 1.96
+row * at 1.03 3.40 5.80 8.20 width 1.24 height 2.18 sill 0.12 frame moulded above flat shutters open e5e3dc joinery e8e5dd balcony rail pattern scrolls
+row 2 height 2.02 sill 0.1
+row 3 height 1.83 sill 0.1 above none
+row 4 height 1.38 sill 0.16 frame flat above none shutters none balcony running pattern bars
+setback 1.15
+courses bands
+cornice yes
+corners no
+course 3.8 0.17 c8baa5
+course 6.98 0.16 d2c5b0
+course 10.06 0.18 d2c5b0
+course 13.41 0.35 d5c8b4
+relief console along 0.2 9.76 13.41 width 0.18
+clear
+dormers none
+chimney right 2.4
+shop 0.78 1.50 292b29 kind boutique
+gate 2.94 2.16 2.88 straight 771e1e
+gate 5.72 2.12 2.88 low 392821 carved
+shop 8.51 2.84 b9b6a0 kind boutique
+roof zinc
+
+# Pale plaster house with four shuttered bays, a carved carriage entrance and two shops. Cars obscure the thresholds.
+front 22.875 1045.805
+wall plaster e0d8c8
+ground 3.3
+floors 4 2.99 2.78 2.95 1.96
+row * at 1.94 4.4 6.78 9.04 width 1.15 height 2.18 sill 0.08 frame flat shutters open ecebe5 joinery ece9e1 balcony rail pattern scrolls
+row 2 height 1.96 sill 0.08
+row 3 height 1.7 sill 0.08
+row 4 height 1.25 sill 0.14 shutters none frame none balcony running pattern bars
+setback 1.20
+courses bands
+cornice yes
+corners no
+course 3.3 0.14 cbc1b0
+course 6.37 0.15 d2c8b8
+course 9.23 0.17 d6ccbc
+course 12.26 0.34 d7cebe
+relief console along 0.17 9.86 12.26 width 0.17
+clear
+relief mask at 2.15 3.18 width 0.42
+pipe 9.9
+dormers none
+chimney left 2.5
+gate 2.15 2.12 2.65 low 392821 carved
+shop 4.65 2.54 b9b6a0 kind boutique
+shop 7.93 3.84 252523 kind hair
+roof zinc
+
+# Pale stone house with six shuttered bays, projecting lintels, a green door, grey shopfront and recessed garage. Cars hide the lower shopfront.
+front 29.833 1056.512
+wall ashlar d8d0c4
+ground 3.48
+floors 3 3.20 3.07 4.09
+row * at 1.78 3.61 6.08 8.23 10.46 13.55 width 1.1 height 2.08 sill 0.09 frame moulded above flat joinery e9e6df shutters open ecebe6 balcony rail pattern scrolls
+row 2 height 2.02 sill 0.09
+row 3 height 1.83 sill 0.08 above none frame flat
+courses bands
+cornice yes
+corners no
+grooves rows 0 0
+course 3.48 0.18 bfb5a5
+course 6.77 0.16 cbc1b2
+course 9.93 0.17 cfc5b5
+course 12.83 0.32 d5cabb
+relief console along 0.25 15.26 12.83 width 0.18
+clear
+pipe 0.13
+pipe 15.32
+dormers none
+door 1.82 0.94 2.57 straight 163d37
+shop 7.83 5.86 828d96 kind boutique
+gate 12.35 3.05 2.57 straight 252625
+roof zinc
+
+# Cream postwar apartments with continuous white railings and a recessed top floor, ground partly guessed behind cars.
+front 42.630 1074.994
+wall concrete e5dfd3
+ground 3.55
+floors 5 3.2 3.18 3.18 3.18 3.62
+courses none
+cornice no
+corners no
+row * at 3.05x2.72 5.45x1.15 7.3x1.2 9.6x2.65 12.95x2.7 15.25x1.18 17.25x1.2 19.6x2.72 23.15x2.75 25.48x1.2 27.55x1.18 29.45x2.05 width 2.65 height 2.28 sill 0.12 window ribbon joinery e7e5df frame none shutters none balcony running pattern bars
+row 2 height 2.22
+row 3 height 2.22
+row 4 height 2.22
+row 5 height 2.15 sill 0.1
+setback 1.35
+course 3.48 0.17 d4d0c7
+course 6.68 0.16 d9d5ca
+course 9.86 0.16 d9d5ca
+course 13.04 0.16 d9d5ca
+course 16.22 0.16 d9d5ca
+clear
+row 0 at 5.54x1.16 8.1x1.85 10.2x1.8 13.55x1.85 width 1.8 height 1.4 sill 1.05 window ribbon frame flat joinery c9c7ba
+base 0.55 bbb7aa
+dormers none
+gate 1.68 1.85 2.32 straight 47463f
+door 18.65 1.35 2.5 straight 353631
+shop 22.45 4.53 424440 kind hair
+door 25.98 1.30 2.53 straight 785442
+gate 28.90 2.10 2.65 straight c5c9c5
+roof flat 0.65
+
+# Pale stone house with four bays, open white shutters, recessed balconies at left and a blue carriage door.
+front 53.390 1092.374
+wall ashlar e1dbd0
+ground 3.85
+floors 4 2.77 2.91 2.97 4.24
+row * at 1.50 4.04 6.69 9.38 width 1.15 height 2.10 sill 0.12 shutters open e7e5df joinery eae8e2 balcony rail pattern scrolls frame flat
+row 1 height 2.02 balcony running 0.55 4.90 pattern bars
+row 2 height 2.15 balcony running 0.55 4.90 pattern bars
+row 3 height 2.12 balcony running 0.55 4.90 pattern bars
+row 4 height 2.00 sill 0.20 shutters none balcony running pattern bars
+courses thin
+cornice yes
+corners no
+course 3.85 0.18
+course 6.68 0.16
+course 9.66 0.16
+course 12.70 0.22
+pipe 0.15
+clear
+relief cartouche at 6.64 3.35 width 0.88
+dormers none
+shop 2.89 4.49 777d79 kind vacant
+gate 6.64 2.28 2.91 low 192e57 carved
+shop 9.57 3.28 222827 kind vacant
+roof zinc
+
+# Warm limestone with four bays, projecting window hoods and a red double door between shopfronts. Right edge cropped.
+front 59.820 1102.094
+wall ashlar dfcfb1
+ground 3.80
+floors 4 3.14 3.21 3.08 4.32
+row * at 2.30 4.98 7.66 10.34 width 1.15 height 2.10 sill 0.10 frame moulded above flat shutters folding e1ded4 joinery e9e6dd balcony rail pattern scrolls
+row 2 height 2.03
+row 3 height 1.94
+row 4 height 1.95 above none frame flat shutters none
+courses thin
+cornice yes
+corners no
+course 3.80 0.18
+course 7.01 0.20
+course 10.29 0.20
+course 13.44 0.22
+pipe 0.10
+clear
+dormers none
+shop 3.22 6.30 777c78 kind vacant
+door 7.66 1.48 2.91 straight 642822
+shop 10.44 3.08 29312e kind boutique
+roof zinc
+
+# Warm limestone with four axes, a full iron balcony and two stacked central balconies. Cars hide the thresholds.
+front 65.993 1111.438
+wall ashlar dccdb5
+ground 3.8
+floors 4 3.39 3.30 3.25 3.35
+row * at 2.05 4.55 6.23 8.74 width 1.12 height 2.12 sill 0.25 frame moulded joinery e6e1d8 shutters folding ddd8cd balcony rail pattern scrolls
+row 1 height 1.98 sill 0.25 frame flat
+row 2 height 2.05 sill 0.12 balcony running pattern scrolls
+row 3 height 2.12 sill 0.18 balcony running 2.95 7.63 pattern scrolls
+row 4 height 1.98 sill 0.16 balcony running 2.95 7.63 pattern scrolls above key
+courses bands
+cornice yes
+corners yes
+grooves rows 1 1
+course 3.72 0.18 cbbba3
+course 9.68 0.18 d3c2a8
+course 16.65 0.24 d6c5aa
+pilaster 0.54 0.48 9.65 16.75
+pilaster 9.83 0.48 9.65 16.75
+relief frieze along 0.25 10.11 16.52 width 0.36
+clear
+row 0 at 3.59 width 1.87 height 1.76 sill 0.81 frame flat shutters folding d5cdbd joinery e4ded3
+relief cartouche at 6.21 3.19 width 0.85
+pipe 0.17
+dormers none
+door 1.20 0.98 2.79 straight 777874
+door 6.21 1.47 2.8 straight 174f50 carved
+shop 8.82 2.92 202630 awning 202635 kind boutique
+roof zinc
+
+# Five-bay pale stone house with ornate window guards and a broad pharmacy beside a separate entrance.
+front 72.225 1120.950
+eaves 3.40
+wall ashlar ddd5c7
+ground 4.15
+floors 5 2.69 3.13 3.08 2.40 2.25
+row * at 1.15 3.65 6.08 8.56 11.05 width 1.22 height 2.18 sill 0.12 frame moulded joinery e8e5dc balcony rail pattern scrolls
+row 1 height 1.65 sill 0.1
+row 2 height 2.28
+row 3 height 2.12
+row 4 at 1.22 3.68 6.08 8.52 10.97 width 1.02 height 1.48 sill 0.35 balcony none frame flat
+row 5 at 1.3 3.72 6.08 8.48 10.89 width 0.96 height 1.32 sill 0.32 balcony none frame flat
+courses thin
+cornice yes
+corners no
+course 4.12 0.16
+course 6.85 0.19
+course 10.05 0.22
+course 13.15 0.48
+course 15.65 0.18
+relief frieze along 0.25 12.20 13.15 width 0.42
+pipe 0.12
+clear
+dormers none
+door 1.17 1.26 3.12 straight 494a46
+shop 4.54 5.19 153d40 awning 343639 kind pharmacy
+shop 9.74 5.19 153d40 awning 343639 kind pharmacy
+roof zinc
+
+# Narrow cut corner with one window per floor and the dark green pharmacy entrance.
+front 77.118 1126.314
+eaves 3.40
+wall ashlar ddd5c7
+ground 4.15
+floors 5 2.69 3.13 3.08 2.40 2.25
+row * at 1.52 width 1.2 height 2.18 sill 0.12 frame moulded joinery e8e5dc balcony rail pattern scrolls
+row 1 height 1.65 sill 0.1
+row 2 height 2.28
+row 3 height 2.12
+row 4 width 1.05 height 1.48 sill 0.35 balcony none frame flat
+row 5 width 0.98 height 1.32 sill 0.32 balcony none frame flat
+courses thin
+cornice yes
+corners no
+course 4.12 0.16
+course 6.85 0.19
+course 10.05 0.22
+course 13.15 0.48
+course 15.65 0.18
+clear
+dormers none
+shop 1.52 2.96 164448 kind pharmacy
+roof zinc
+
+# Three decorated bays above a dark pastry shop, with filled openings on the upper storeys.
+front -32.854 981.176
+eaves 1.25
+wall plaster d9cbb5
+ground 3.75
+floors 3 3.02 2.98 3.00
+row * at 1.56 5.81 9.26 width 1.04 height 1.92 sill 0.42 frame moulded joinery e9e3d7 balcony rail pattern bars
+row 1 blind 2 3 shutters open e1dace balcony none
+row 2 blind 3 height 1.65 sill 0.55 balcony none
+row 3 blind 2 3 height 1.78 sill 0.32 shutters open e4ded2 frame flat balcony rail only 1
+courses none
+course 3.70 0.17
+course 9.88 0.23
+cornice yes
+corners no
+clear
+dormers none
+shop 2.74 5.38 302120 awning e5d5b9 kind pastry
+shop 8.14 5.38 302120 awning e5d5b9 kind pastry
+roof zinc
+
+# Cream limestone frontage with closely spaced windows at the right, a recessed terrace storey and a dark carriage entrance.
+front -23.621 994.924
+wall ashlar d9cfbc
+ground 3.9
+floors 4 3.09 3.14 3.52 2.22
+row * at 2.3 5.9 8.67 11.23 14.1 16.78 18.63 21.13 width 1.2 height 2.18 sill 0.2 frame moulded above flat joinery ece9e0 shutters folding e6e2d8 balcony rail pattern scrolls
+row 1 height 2.15 sill 0.15
+row 2 height 2.15 sill 0.18
+row 3 height 1.78 sill 0.22 above none frame stone
+row 4 height 1.68 sill 0.08 frame flat above none balcony running pattern bars
+setback 1.25
+courses bands
+course 3.9 0.2
+course 7.15 0.14
+course 10.45 0.2
+course 13.9 0.34
+cornice yes
+corners yes
+clear
+dormers gable width 1.15 at 6.52 10.47 13.32 15.85 20.42
+shop 1.96 3.84 e5e3de kind vacant
+shop 6.34 4.81 702c31 kind boutique
+gate 10.77 2.70 3.08 low 15191e
+shop 15.45 4.47 202421 awning 343b38 kind jeweller
+shop 18.47 1.38 202421 awning 343b38 kind jeweller
+shop 20.79 2.82 202421 awning 343b38 kind jeweller
+roof mansard 2.7
+
+# Grey limestone with four axes, sculpted garlands and a continuous iron balcony. The photograph is displaced to the right, ground partly guessed.
+front -13.878 1009.572
+wall ashlar c6beaf
+ground 3.4
+floors 4 2.71 3.05 2.48 4.06
+row * at 1.98 5.43 7.93 11.38 width 1.17 height 1.98 sill 0.25 frame moulded above flat joinery e4e2da shutters folding dcd8ce balcony rail pattern scrolls
+row 1 height 1.93 sill 0.22 above key frame stone
+row 2 height 1.96 sill 0.32
+row 3 height 1.62 sill 0.08 balcony running pattern scrolls
+row 4 width 1.12 height 1.62 sill 0.98 above none balcony rail pattern bars
+grooves rows 1 1
+courses bands
+course 3.4 0.17
+course 6.25 0.18
+course 9.45 0.27
+course 12.15 0.14
+cornice yes
+corners no
+relief garland at 1.98 11.72 width 1.22
+relief garland at 5.43 11.72 width 1.22
+relief garland at 7.93 11.72 width 1.22
+relief garland at 11.38 11.72 width 1.22
+clear
+pipe 0.1
+dormers none
+shop 2.80 5.52 394347 awning 354044 kind vacant
+door 6.47 1.30 2.65 straight 292a24 carved
+shop 10.18 5.46 342e32 kind boutique
+roof zinc 1.4
+
+# Two adjoining plaster fronts, the left one a storey taller, ground partly guessed behind cars.
+front -6.555 1020.760
+eaves 1.38
+wall plaster d8d5cb
+ground 3.62
+floors 3 2.86 2.98 3.05
+row * at 1.86 4.02 6.94 9.17 11.40 width 1.02 height 1.83 sill 0.31 shutters open e5e1d8 joinery eae7df balcony rail pattern scrolls frame flat
+row 1 at 1.86x1.18 4.02x1.15 6.94 9.17 11.40 height 1.80 sill 0.27
+row 2 height 1.88 sill 0.31
+row 3 height 1.72 sill 0.32
+panel 0.01 5.21 3.62 12.78 plaster e2dacf
+courses none
+course 3.60 0.20 c4bcaf
+course 6.73 0.14 cbc4b7
+course 9.82 0.16 cbc4b7
+cornice yes
+corners no
+pipe 5.24
+pipe 13.63
+clear
+dormers none
+shop 2.99 4.39 e3dfd8 kind boutique
+shop 9.45 8.27 d1d2cf kind atelier
+roof zinc
+
+# Pale plaster frontage with a laundry, shuttered shop and dark double door. Ground partly guessed behind the van.
+front 1.118 1032.496
+wall plaster e2ddd3
+ground 3.85
+floors 4 3.18 2.98 3.18 3.94
+row * at 2.96 7.3 9.47 11.18 13.38 width 1.06 height 2.17 sill 0.18 frame flat joinery ece9e1 shutters open dedbd3 balcony rail pattern scrolls
+row 1 height 2.38 sill 0.12 shutters folding e5dfd5 balcony rail only 2 3 4 5
+row 2 height 2.2 sill 0.26 shutters folding dedbd3
+row 3 height 2.04 sill 0.48 balcony rail only 2 4
+row 4 at 7.3 9.47 11.18 13.38 height 1.98 sill 0.48 balcony rail only 2 4
+courses none
+cornice yes
+course 3.8 0.2 d2cabb
+course 7.08 0.16 d1c9bc
+course 13.38 0.16 d6cec1
+panel 0 5.5 3.85 17.42 plaster d9d2c6
+pipe 5.52
+clear
+dormers square
+shop 2.46 4.84 628681 kind atelier
+shop 8.52 7.18 b4ad9d kind vacant
+door 13.32 1.80 3.02 low 242322 carved
+roof zinc
+
+# Five-bay white plaster house between ornate stone and plain shuttered fronts, with dark shopfronts. Ground partly guessed behind cars.
+front 10.692 1047.041
+wall plaster e3dfd5
+ground 3.61
+floors 4 2.81 2.89 3.05 4.29
+row * at 3.42 6.64 8.21 9.94 11.71 13.38 16.97 19.94x0.92 width 1.04 height 2.03 sill 0.13 frame flat joinery e8e5df shutters folding e5e2da balcony rail pattern scrolls
+row 1 height 2.08 sill 0.08 balcony rail only 1 2 3 4 5 6
+row 2 height 2.12 sill 0.1
+row 3 height 2.04 sill 0.17
+row 4 at 3.42 6.64 8.21 9.94 11.71 13.38 height 1.96 sill 0.24
+panel 0 5.42 0 16.94 ashlar cfc5b4
+panel 14.4 20.57 3.61 16.94 plaster ddd7ca
+courses thin
+course 3.58 0.19 cfc8bb
+course 6.54 0.15 d6cfc2
+course 9.57 0.15 d6cfc2
+course 12.76 0.16 d6cfc2
+cornice yes
+pipe 5.45
+pipe 14.39
+clear
+row 0 at 2.94 4.27 width 0.94 height 2.05 sill 1.04 bars yes frame stone joinery d8d0be
+dormers gable width 1.27 at 0.9 3.42 16.3 19.24
+door 0.58 1.12 3.18 low 183452 carved
+shop 8.97 6.95 303735 kind boutique
+door 13.38 1.34 2.78 straight 171d1b
+shop 17.63 5.82 222421 kind vacant
+roof zinc
+
+# Three-bay carved limestone house with triangular and curved window hoods, a blue entrance and a continuous top balcony. Ground partly guessed behind vehicles.
+front 19.576 1060.535
+wall ashlar d4cbbb
+ground 3.62
+floors 5 2.81 2.62 2.80 2.80 3.13
+row * at 1.98 5.84 9.69 width 1.16 height 2.13 sill 0.12 frame moulded joinery e5e1d9 shutters folding dcd7cc balcony rail pattern scrolls
+row 1 height 1.94 sill 0.1 frame stone above key
+row 2 height 2.12 sill 0.12 above triangle
+row 3 height 2.04 sill 0.1 balcony single
+row 4 height 1.78 sill 0.13 balcony single
+row 5 height 1.52 sill 0.08 frame flat balcony running pattern scrolls
+setback 0.42
+grooves rows 0 1
+courses none
+course 3.6 0.19 bfb5a4
+course 6.53 0.23 c8bead
+course 12.91 0.22 c8bead
+course 16.22 0.25 c6bcaa
+cornice yes
+pilaster 3.96 0.47 6.56 12.91
+pilaster 7.76 0.47 6.56 12.91
+relief console along 0.36 11.4 15.93 width 0.42
+relief garland at 6.48 3.13 width 1.31
+pipe 0.08
+pipe 11.63
+clear
+row 0 at 9.04 10.47 width 0.96 height 2.01 sill 0.62 frame stone bars yes joinery c8bfaf
+dormers gable width 1.29 at 1.98 5.84 9.69
+shop 2.43 4.40 d1cdc2 kind vacant
+door 6.48 1.49 2.73 low 142e55 carved
+roof zinc
+
+# Carved limestone with a projecting left bay, paired middle windows and a grey shuttered shopfront.
+front 25.984 1070.319
+eaves -1.25
+wall ashlar d3c6b3
+ground 4.2
+floors 4 3.01 2.96 3.30 4.15
+row * at 1.63x1.55 4.87 6.54 9.53 width 1.12 height 2.15 sill 0.18 frame moulded joinery e4e0d9 shutters folding d9d4ca balcony rail pattern scrolls
+row 1 height 1.98 sill 0.1 head low above key frame stone
+row 2 height 2.05 sill 0.12
+row 3 height 2.22 sill 0.15 above flat balcony single pattern scrolls
+row 4 at 4.87 6.54 9.53 height 1.65 sill 0.32 above flat
+bay 1.63 width 3.05 depth 0.83 rows 2 3 stone
+grooves rows 0 1
+courses none
+course 4.18 0.18
+course 7.33 0.32
+course 13.87 0.27
+cornice yes
+corners no
+relief console along 3.1 11.25 17.1 width 0.36
+clear
+pipe 11.47
+dormers square width 1.35 at 1.63 5.7 9.53
+gate 1.78 2.38 3.2 low 62402c carved
+shop 7.22 8.31 55575a awning b6bec9 kind atelier
+roof zinc
+
+# White plaster house with five shuttered axes and a dark restaurant frontage. Left end cropped, ground partly guessed.
+front 32.768 1080.672
+wall plaster e8e5de
+ground 3.45
+floors 3 2.59 3.03 4.10
+row * grid 5 2.64 width 1.07 height 1.93 sill 0.19 frame flat joinery e9e7df shutters open e5e3dc balcony rail pattern bars
+row 1 height 1.7 sill 0.12
+row 2 height 2.02 sill 0.14
+row 3 height 1.85 sill 0.22
+courses none
+course 3.43 0.14
+course 6.16 0.13
+course 9.39 0.15
+cornice yes
+corners no
+clear
+pipe 12.94
+dormers none
+shop 2.62 5.13 98ada2 kind boutique
+door 6.53 2.25 2.72 straight 809b91
+shop 10.35 5.31 303435 awning 34383a kind restaurant
+roof zinc
+
+# Warm beige plaster with white louvred shutters and a red entrance between two shopfronts. Cars hide the thresholds.
+front 39.504 1090.914
+wall plaster d8cebd
+ground 3.44
+floors 4 2.61 2.79 2.89 3.44
+row * at 1.43 4.28 7.13 9.98 width 1.1 height 1.97 sill 0.2 shutters open eae6dc joinery e9e6df frame none balcony rail pattern geometric
+row 1 height 1.46 sill 0.69 balcony rail pattern bars
+row 2 height 1.98 sill 0.08
+row 3 height 1.79 sill 0.08
+row 4 height 1.53 sill 0.12 balcony rail pattern bars
+courses none
+course 3.44 0.16 b6ac98
+course 6.19 0.14 c3b8a4
+course 9.12 0.13 c3b8a4
+course 12.16 0.16 c9beaa
+cornice yes
+corners no
+clear
+dormers square width 1.18 at 1.43 4.28 7.13 9.98
+shop 2.74 5.16 92918c kind boutique
+door 6.45 1.34 2.73 straight 812d25
+shop 9.39 3.60 273a31 kind atelier
+roof mansard 2.3
+
+# Light buff plaster with regular iron guards, moulded lower lintels and a dentilled cornice. Left end cropped, ground partly guessed.
+front 46.886 1102.197
+eaves -4.10
+wall plaster ded4c1
+ground 3.36
+floors 4 2.50 2.51 2.50 3.57
+row * at 1.11 3.33 5.55 7.77 9.99 12.21 14.43 width 1.01 height 1.67 sill 0.25 frame flat joinery e9e6dc balcony rail pattern bars
+row 1 height 1.64 sill 0.24 above flat
+row 2 height 1.61 sill 0.1 above flat
+row 3 height 1.86 sill 0.08 frame none
+row 4 height 1.84 sill 0.09 frame none
+courses none
+course 3.36 0.19 c8baa4
+course 6 0.17 cfc3af
+course 8.65 0.13 c8bca9
+course 11.29 0.11 c8bca9
+course 13.35 0.21 d5c8b3
+cornice yes
+corners no
+relief frieze along 0.15 15.4 13.42 width 0.23
+clear
+dormers round width 1.19 at 1.45 4.58 7.71 10.84 13.97
+shop 2.54 5.00 344d32 awning 548b38 kind restaurant
+shop 7.03 3.86 555046 awning b4ad9e kind boutique
+gate 10.10 1.96 2.5 straight 283330
+shop 13.40 3.85 252725 kind boutique
+roof zinc 2.15
+
+# White rendered house with five axes, ornamental iron guards and two dark shops around a timber entrance. Van hides the lower right, ground partly guessed.
+front 55.125 1114.782
+wall plaster e8e5dd
+ground 4.02
+floors 3 3.02 3.06 3.17
+row * at 1.4 4.33 7.26 10.19 13.12 width 1.15 height 2.06 sill 0.12 frame none joinery e9e7df balcony rail pattern scrolls
+row 2 height 2.05
+row 3 height 1.96 sill 0.15
+clear
+courses none
+course 4.02 0.13
+course 7.14 0.23
+course 10.3 0.24
+course 12.93 0.18
+cornice yes
+corners no
+relief frieze along 0.15 14.38 12.86 width 0.24
+dormers none
+shop 3.02 5.96 202629 kind boutique
+door 7.26 1.46 3.09 low 604b3c
+shop 11.35 6.28 363a38 kind atelier
+roof flat 0.45
+
+# Ornate cream stone house with a projecting left bay, paired right balconies and three large dormers. Cars obscure the shop bases, ground partly guessed.
+front 61.731 1124.749
+wall ashlar dfcfb5
+ground 3.8
+floors 4 3.18 2.90 3.03 5.28
+row * at 1.86 4.99 7.24 width 1.18 height 2.25 sill 0.12 frame stone joinery e9e3d7 shutters folding e3dac8 balcony rail pattern scrolls
+row 1 height 2.28 sill 0.08 above flat
+row 2 at 1.86x1.9 4.99 7.24 height 2.12 sill 0.12 above triangle balcony running 4.10 8.92 pattern scrolls
+row 3 at 1.86x1.9 4.99 7.24 height 1.98 sill 0.12 balcony rail pattern scrolls
+row 4 at 1.86x1.9 4.99 7.24 height 2.25 sill 0.15 head low above key balcony running 4.02 8.95 pattern scrolls
+bay 1.86 width 3.28 depth 0.52 rows 1 4 stone
+clear
+grooves rows 1 2
+courses none
+course 7.02 0.22
+course 9.75 0.2
+course 16.97 0.32
+course 17.83 0.16
+cornice yes
+corners no
+pipe 0.08
+relief console at 4.99 15.42 width 0.4
+relief console at 7.24 15.42 width 0.4
+dormers square width 1.55 at 1.86 4.99 7.24
+shop 2.66 5.24 202324 kind atelier
+shop 7.33 4.02 1d2124 kind vacant
+roof mansard 3.1
+
+# Pale limestone grocery with two axes, ornamental guards and a recessed top floor. Bicycles obscure the second view.
+front 66.027 1131.239
+eaves 1.80
+wall ashlar ded2bc
+ground 4.3
+floors 4 2.73 3.12 3.36 2.14
+row * at 1.68 4.18 width 1.1 height 1.98 sill 0.12 frame flat joinery ece8df shutters folding e4dfd5 balcony rail pattern scrolls
+row 1 height 1.45 sill 0.1 above flat
+row 2 height 2.05 sill 0.08 above flat
+row 3 height 1.95 sill 0.06
+row 4 width 1.04 height 1.55 sill 0.05 frame none balcony running pattern bars
+setback 0.45
+courses none
+course 4.3 0.25
+course 7.1 0.19
+course 10.3 0.19
+course 13.45 0.32
+relief frieze along 0.1 6.08 13.45 width 0.22
+cornice yes
+corners no
+pipe 6.08
+clear
+base 0.22 bcb29e
+dormers square width 1.28 at 1.68 4.18
+shop 2.96 5.78 cbc1aa kind grocery
+roof mansard 2.35
+
+# Single-axis cut corner of the grocery with decorative iron guards. The roof is cropped and the ground partly guessed.
+front 67.563 1135.326
+eaves 1.80
+wall ashlar ded2bc
+ground 4.3
+floors 4 2.73 3.12 3.36 2.14
+row * at 1.48 width 1.14 height 1.98 sill 0.12 frame flat joinery ece8df shutters folding e4dfd5 balcony rail pattern scrolls
+row 1 height 1.45 sill 0.1 above flat
+row 2 height 2.05 sill 0.08 above flat
+row 3 height 1.95 sill 0.06
+row 4 width 1.04 height 1.55 sill 0.05 frame none balcony running pattern bars
+setback 0.45
+courses none
+course 4.3 0.25
+course 7.1 0.19
+course 10.3 0.19
+course 13.45 0.32
+relief frieze along 0.1 2.92 13.45 width 0.22
+cornice yes
+corners no
+clear
+base 0.22 bcb29e
+dormers square width 1.28 count 1
+shop 1.51 2.94 cbc1aa kind grocery
+roof mansard 2.35

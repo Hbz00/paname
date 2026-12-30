@@ -1,0 +1,123 @@
+# Rue de la Huchette. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Golden limestone with a low mezzanine and a broad perfume shop. Left end and upper floors cropped, ground partly guessed.
+front 1916.480 330.645
+wall ashlar dcccb2
+ground 3.85
+floors 5 2.30 3.85 3.65 3.45 3.20
+row * at 1.78 4.35 6.92 8.90 10.88 13.45 width 1.22 height 2.20 sill 0.48 joinery e6dfd2 balcony rail pattern scrolls
+row 1 height 1.48 sill 0.16 width 1.16 frame flat balcony rail pattern scrolls
+row 2 height 2.52 sill 0.22 balcony single only 1 6 pattern scrolls
+row 5 height 1.90 sill 0.45
+grooves rows 0 1
+courses thin
+course 3.85 0.17 cbbba2
+course 6.15 0.22 d2c2aa
+base 0.52 b8ab99
+clear
+shop 3.28 6.26 302b29 surround stone kind perfume
+shop 9.56 6.26 302b29 surround stone kind perfume
+door 14.05 1.55 2.95 straight 786552
+roof mansard 4.6
+
+# Monumental limestone restaurant with four arches and carved pilasters. Tree hides the right upper bays, ground partly guessed.
+front 1888.099 337.484
+wall ashlar d5cbb9
+ground 4.15
+floors 4 3.35 4.25 4.15 4.83
+row * at 2.55 6.55 10.55 14.55 width 1.32 height 2.15 sill 0.75 frame moulded joinery e4e1d8 balcony rail pattern scrolls
+row 1 width 2.85 height 2.05 sill 0.5 head round frame stone above key balcony none
+row 2 width 1.42 height 2.15 sill 0.85 balcony single pattern stone above flat
+row 3 height 2.1 sill 0.85
+row 4 height 1.95 sill 0.15 balcony running pattern scrolls shutters folding d9d7ce above arch
+clear
+grooves rows 0 1
+courses thin
+course 7.5 0.24
+course 15.9 0.34
+pilaster 0.6 0.72 7.5 15.9
+pilaster 4.55 0.72 7.5 15.9
+pilaster 8.55 0.72 7.5 15.9
+pilaster 12.55 0.72 7.5 15.9
+relief cartouche along 2.55 14.55 10.95 width 0.68
+cornice yes
+dormers square width 1.35 at 2.55 6.55 10.55 14.55
+shop 4.32 7.48 55594f awning 65685b kind restaurant
+shop 12.11 7.98 55594f awning 65685b kind restaurant
+roof mansard 3.5
+
+# Ornate limestone house with four upper storeys, continuous iron balconies and arched perfume shop fronts. Café furniture hides the foot.
+front 1904.093 314.589
+wall ashlar d5ccbc
+ground 7.48
+floors 4 3.73 3.40 2.88 2.51
+row * at 2.02 6.05 10.08 14.11 width 1.35 height 2.15 sill 0.28 frame moulded joinery e5e2d9 shutters folding d9d5ca balcony rail pattern scrolls
+row 1 width 1.48 height 2.53 sill 0.16 balcony running pattern scrolls above flat
+row 2 height 2.16 sill 0.27 above key
+row 3 height 1.92 sill 0.12 balcony running pattern scrolls above arch
+row 4 height 1.65 sill 0.25 balcony rail pattern scrolls
+courses none
+grooves rows 0 0
+course 7.32 0.24 c8beae
+course 14.70 0.26 d1c7b7
+course 17.62 0.20 cdc3b3
+cornice yes
+corners no
+pilaster 0.38 0.62 7.52 14.65
+pilaster 4.02 0.68 7.52 14.65
+pilaster 8.06 0.68 7.52 14.65
+pilaster 12.09 0.68 7.52 14.65
+pilaster 15.73 0.62 7.52 14.65
+relief cartouche along 2.02 14.11 11.46 width 0.63
+clear
+dormers square width 1.42 at 2.02 6.05 10.08 14.11
+gate 2.02 2.91 6.37 round 866344 carved
+shop 6.05 2.86 242628 surround stone kind perfume arch
+shop 10.08 2.88 242628 surround stone kind perfume arch
+shop 14.10 2.82 242628 surround stone kind perfume arch
+roof mansard 4.6
+
+# Narrow bakery corner with a single iron balcony. Upper storeys outside both photographs.
+front 1914.679 341.894
+wall ashlar dfcfb9
+ground 4.85
+floors 4 2.91 3.18 2.98 3.50
+row * grid 1 width 1.28 height 2.13 sill 0.12 frame moulded above flat joinery e5ded1 shutters folding ddd5c7 balcony rail pattern scrolls
+row 1 height 2.08 sill 0.1
+row 2 height 2.32 sill 0.13 balcony single
+row 3 height 2.12 sill 0.12 balcony single
+row 4 height 1.86 sill 0.1
+courses bands
+cornice yes
+corners no
+grooves rows 1 1
+course 4.79 0.18 c9b8a4
+course 7.87 0.21 cdbda8
+course 11.19 0.22 cdbda8
+course 14.32 0.16 d1c1ad
+clear
+shop 1.42 2.75 49332b awning b3a08a kind bakery
+roof mansard
+
+# Four-bay bakery frontage with a broad fabric awning and iron guards. Upper storeys cropped.
+front 1919.361 342.435
+wall ashlar dfcfb9
+ground 4.85
+floors 4 2.91 3.18 2.98 3.50
+row * at 1.04 2.76 4.67 6.59 width 1.05 height 2.13 sill 0.12 frame moulded above flat joinery e5ded1 shutters folding ddd5c7 balcony rail pattern scrolls
+row 1 height 1.98 sill 0.1
+row 2 height 2.32 sill 0.13
+row 3 height 2.12 sill 0.12 balcony single
+row 4 height 1.86 sill 0.1
+courses bands
+cornice yes
+corners no
+grooves rows 1 1
+course 4.79 0.18 c9b8a4
+course 7.87 0.21 cdbda8
+course 11.19 0.22 cdbda8
+course 14.32 0.16 d1c1ad
+clear
+pipe 0.16
+shop 3.79 7.49 49332b awning b3a08a kind bakery
+roof mansard

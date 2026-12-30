@@ -1,0 +1,17 @@
+name: Suggest an idea
+description: Tell us what would help a player.
+body:
+  - type: checkboxes
+    id: lists
+    attributes:
+      label: Look at the lists first
+      options:
+        - label: I checked FIRST-TASKS.md and the open and closed issues for similar ideas.
+          required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would the player notice?
+      description: Where would this help? Link any related task or issue. What is the smallest change worth trying?
+    validations:
+      required: true

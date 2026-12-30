@@ -1,0 +1,165 @@
+# Place Saint-Michel. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Ornate limestone frontage with two running balconies and a bookshop. Dense foliage hides the roof and several windows, ground partly guessed.
+front 1803.672 323.523
+wall ashlar dccfba
+ground 4.65
+floors 4 3.85 4.15 4.15 3.64
+row * at 2.12 5.07 7.52 9.94 12.35 14.75 width 1.22 height 2.55 sill 0.48 frame moulded above key joinery eae7dc shutters open e1dfcf balcony rail pattern scrolls
+row 1 width 1.43 height 1.98 sill 0.65 head low shutters none frame stone balcony rail pattern rings
+row 2 height 2.83 sill 0.16 balcony running pattern scrolls
+row 3 height 2.62 sill 0.53 above flat
+row 4 height 2.23 sill 0.48 balcony running pattern scrolls
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 4.47 0.22
+course 8.28 0.26
+course 12.42 0.22
+relief mask along 1.95 14.95 11.62 width 0.42
+clear
+dormers round width 1.15 at 2.12 5.07 7.52 9.94 12.35 14.75
+shop 4.15 8.02 756451 awning d9ab49 surround stone kind books
+shop 10.96 5.40 756451 awning d9ab49 surround stone kind books
+shop 15.11 2.45 756451 awning d9ab49 surround stone kind books
+roof mansard
+
+# Ornate three-bay limestone house with a café and long iron balconies. Trees conceal most of the upper storeys.
+front 1813.710 315.423
+wall ashlar dfcfb5
+ground 4.62
+floors 5 3.17 3.65 3.23 2.85 2.47
+row * at 1.39 4.29 7.19 width 1.14 height 2.29 sill 0.55 frame moulded joinery e7e1d4 shutters folding e5dece balcony rail pattern scrolls
+row 1 width 1.38 height 2.02 sill 0.25 head low frame stone above key
+row 2 height 2.84 sill 0.12 above key balcony running pattern scrolls
+row 3 height 2.27 sill 0.48 above flat balcony single pattern scrolls
+row 4 height 2.12 sill 0.15 balcony running pattern scrolls
+row 5 height 1.53 sill 0.35 frame flat balcony none
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 4.62 0.19 c8b99f
+course 7.78 0.22 d3c3aa
+course 11.42 0.18 d5c4a8
+course 14.67 0.22 d1bfa4
+relief mask at 1.39 10.93 width 0.49
+relief mask at 4.29 10.93 width 0.49
+relief mask at 7.19 10.93 width 0.49
+relief cartouche at 1.39 4.09 width 0.6
+clear
+pipe 0.12
+door 1.39 1.67 3.71 straight 918d7f carved
+shop 5.66 5.30 302b27 awning 302d29 kind cafe
+roof mansard
+
+# Grand limestone arcade with stone balustrades and a curved zinc roof. Trees obscure upper windows and a kiosk hides the central shops, ground partly guessed.
+front 1822.749 304.351
+wall ashlar d8cebb
+ground 7.55
+floors 3 4.23 4.05 3.62
+row * at 0.55x0.98 4.13 8.1 12.14 16.21 19.6x0.98 width 1.55 height 2.88 sill 0.42 frame moulded joinery e8e3d9 shutters folding ddd7cc balcony single pattern stone
+row 1 height 2.96 sill 0.35 above flat balcony rail
+row 2 height 2.78 sill 0.52 balcony rail pattern scrolls above flat
+row 3 width 1.33 height 2.08 sill 0.18 balcony running pattern scrolls above arch
+clear
+grooves rows 0 0
+courses bands
+course 7.54 0.26 d2c6b2
+course 12 0.17 d6cbb8
+course 16.24 0.24 d4c8b5
+pilaster 2.15 0.48 7.7 16.1
+pilaster 6.12 0.48 7.7 16.1
+pilaster 10.11 0.48 7.7 16.1
+pilaster 14.17 0.48 7.7 16.1
+pilaster 18.16 0.48 7.7 16.1
+relief mask along 0.55 19.6 11.28 width 0.46
+cornice yes
+dormers square width 1.35 at 4.13 8.1 12.14 16.21
+shop 1.40 1.67 34342e awning d8c9b5 surround stone kind brasserie arch
+gate 4.13 3.12 6.65 arch 403529
+shop 8.10 3.58 394446 surround stone kind boutique arch
+shop 12.14 3.61 394446 surround stone kind boutique arch
+shop 17.97 4.28 294653 awning 36596a surround stone kind fashion arch
+roof mansard 2.85
+
+# Five-bay limestone house with stone balconies, a long upper balcony and a carved carriage entrance. Trees obscure several windows and ground partly guessed.
+front 1834.050 288.115
+eaves -3.02
+wall ashlar d9cfbb
+ground 6.45
+floors 3 3.91 3.81 2.73
+row * at 2.12 5.85 9.48 13.08 16.86 width 1.34 height 2.20 sill 0.64 frame moulded joinery e8e5db shutters folding ddd9cc balcony rail pattern scrolls
+row 1 width 1.43 height 2.83 sill 0.20 above flat balcony single pattern stone
+row 2 height 1.95 sill 0.72 above key
+row 3 width 1.25 height 2.02 sill 0.12 balcony running pattern scrolls
+courses bands
+cornice yes
+grooves rows 0 0
+course 6.43 0.24
+course 10.48 0.17
+course 14.36 0.24
+pilaster 3.98 0.69 6.55 13.08
+pilaster 7.68 0.69 6.55 13.08
+pilaster 11.30 0.69 6.55 13.08
+pilaster 14.98 0.69 6.55 13.08
+pilaster 18.76 0.69 6.55 13.08
+clear
+dormers square width 1.48 at 2.15 5.87 9.46 13.01 16.82
+chimney left 1.2
+shop 2.00 3.91 202c38 awning 243c4c kind boutique arch
+shop 5.69 3.28 282726 awning 343435 kind boutique arch
+gate 9.42 2.73 5.72 round 354039 carved
+shop 15.66 7.30 dedbd0 awning 789887 kind grocery arch
+roof mansard 3.05
+
+# Three-bay limestone house with decorated iron balconies and a broad brasserie. Trees obscure the roof and parts of the windows.
+front 1827.431 342.777
+wall ashlar d7cbb8
+ground 5.35
+floors 4 2.83 4.22 4.07 3.37
+row * at 0.68 4.08 7.6 width 1.32 height 2.42 sill 0.22 frame moulded joinery e5e0d5 balcony rail pattern scrolls
+row 1 at 0.91x1.72 4.06x1.02 5.91x1.32 7.74x1.02 width 1.32 height 1.65 sill 0.42 frame flat balcony rail pattern bars
+row 2 height 3.13 sill 0.19 balcony rail pattern scrolls
+row 3 height 2.55 sill 0.34 balcony rail pattern scrolls
+row 4 height 2.15 sill 0.12 balcony running pattern scrolls
+courses bands
+cornice yes
+course 5.36 0.19
+course 7.53 0.13
+course 8.27 0.23
+course 12.76 0.22
+course 16.7 0.25
+relief mask at 0.68 12.12 width 0.46
+relief mask at 4.08 12.12 width 0.46
+relief mask at 7.6 12.12 width 0.46
+clear
+dormers square
+shop 2.44 4.76 51493c awning 71918c kind brasserie
+shop 7.22 4.76 51493c awning 71918c kind brasserie
+roof mansard 2.6
+
+# Monumental pale stone façade with tall blind panels and pink stone pilasters. Tree and lorry obscure the right end, ground partly guessed.
+front 1833.457 338.023
+wall ashlar e0d5c6
+ground 3.55
+floors 3 5.85 5.65 5.18
+row * empty
+clear
+base 0.42 c9bca9
+courses none
+corners no
+cornice yes
+grooves rows 0 1
+course 3.42 0.22
+course 4.45 0.14
+course 9.18 0.28
+pilaster 2.22 1.39 3.55 9.22
+panel 1.68 2.76 9.46 19.8 ashlar d8bcb2
+relief garland at 2.22 5.85 width 0.92
+relief frieze along 0 2.45 1.02 width 0.32
+relief frieze along 0 2.45 1.68 width 0.32
+relief frieze along 0 2.45 2.32 width 0.32
+dormers none
+door 3.35 1.62 3.4 straight 392c29

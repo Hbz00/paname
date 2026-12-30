@@ -1,0 +1,33 @@
+# Pont du Carrousel. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Five-bay limestone house with a central carriage arch, three-window balcony and two tiers of slate-roof dormers.
+front 1022.702 -246.239
+eaves -2.52
+wall ashlar e3dac8
+ground 4.12
+floors 4 2.78 4.35 3.47 3.80
+row * at 2.42 5.48 8.54 11.62 14.71 width 1.38 height 2.53 sill 0.08 frame moulded above flat joinery e8e5da panes yes balcony rail pattern geometric
+row 1 at 5.48 11.62 width 1.02 height 1.25 sill 0.43 frame stone above none balcony rail pattern bars joinery 323d3c
+row 2 height 3.16 sill 0.06 balcony running 4.36 13.08 pattern rings
+row 3 height 2.25 sill 0.03
+row 4 height 2.17 sill 0.07 above none
+grooves
+courses none
+course 4.07 0.15 cbbda6
+course 6.92 0.29 d6c9b4
+course 11.45 0.27 d7cbb8
+course 15.08 0.22 d9cdbb
+cornice yes
+corners no
+relief console along 0.25 16.65 18.36 width 0.23
+relief cartouche at 8.54 6.31 width 0.66
+pipe 0.08
+clear
+dormers square width 1.59 at 2.42 5.48 8.54 11.62 14.71
+chimney left 2.1
+chimney right 2.3
+shop 2.42 2.81 282e2c surround stone kind gallery arch
+door 5.48 1.23 3.31 straight 222724
+gate 8.54 2.79 4.08 arch 805336 carved
+shop 13.77 6.04 242a29 surround timber kind gallery
+roof mansard 3.8

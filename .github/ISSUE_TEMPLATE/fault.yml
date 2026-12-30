@@ -1,0 +1,42 @@
+name: Report a fault
+description: Tell us how to see a problem in the game.
+body:
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect and what did you see instead?
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where in town?
+      description: Give a street, landmark or map point. Say if it happened before play or on the small map.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version or Git revision
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model, chip, memory and macOS version
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Paname-report.txt (optional)
+      description: |
+        After an unexpected stop, choose Show report on the next title screen.
+        It lists the game and macOS versions, chip, memory, last loading step and up to 200 game log lines.
+        Nothing is sent automatically. Read it first and remove anything private before attaching it here.
+  - type: textarea
+    id: picture
+    attributes:
+      label: Picture (optional)
+      description: Drop in a picture of the fault or the map. Crop out personal details.

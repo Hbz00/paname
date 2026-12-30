@@ -1,0 +1,154 @@
+# Rue Recamier. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Rounded limestone corner with a slate dome, curved iron balconies and a glazed shop entrance.
+front 673.681 479.089
+wall ashlar e1d6c3
+ground 5.05
+floors 6 3.55 3.55 3.35 3.45 2.80 2.00
+row * at 1.13 width 1.34 height 2.44 sill 0.23 frame moulded shutters folding e1ded4 joinery e9e7df balcony single pattern scrolls
+row 1 height 2.28 sill 0.18 frame stone balcony rail pattern scrolls
+row 2 height 2.43 sill 0.18 balcony running pattern scrolls
+row 3 height 2.48 sill 0.15 balcony running pattern scrolls
+row 4 height 2.25 sill 0.18 head low above key balcony single pattern scrolls
+row 5 height 2.08 sill 0.15 frame stone balcony running pattern scrolls
+row 6 width 1.18 height 1.42 sill 0.12 balcony running pattern scrolls
+clear
+base 0.45 bdb6a8
+grooves rows 0 1
+courses thin
+course 5.02 0.23
+course 8.47 0.28
+course 12.05 0.19
+course 18.77 0.18
+course 19.43 0.36
+course 22.24 0.24
+cornice yes
+corners no
+relief frieze at 1.13 11.48 width 1.66
+relief garland at 1.13 14.95 width 1.05
+dormers round width 0.93 at 1.13
+shop 1.16 2.25 393833 surround stone kind shoes
+roof mansard 3.25
+
+# Ornate limestone apartment house with a pedimented stone bay. Trees and a signpost obscure the shop, ground partly guessed.
+front 676.007 467.413
+wall ashlar e1d6c3
+ground 5.05
+floors 6 3.55 3.55 3.35 3.45 2.80 2.00
+row * at 0.87 5.38 9.76 13.26 16.8 19.45 width 1.28 height 2.44 sill 0.23 frame moulded shutters folding e1ded4 joinery e9e7df balcony single pattern scrolls
+row 1 height 2.28 sill 0.18 frame stone balcony rail pattern scrolls
+row 2 height 2.43 sill 0.18 balcony running pattern scrolls
+row 3 height 2.48 sill 0.15 balcony single only 1 2 3 6 pattern scrolls
+row 4 height 2.25 sill 0.18 head low above key balcony single only 1 2 3 4 6 pattern scrolls
+row 5 height 2.08 sill 0.15 frame stone balcony running pattern scrolls
+row 6 at 0.87 4.86 9.76 12.86 16.44 18.27 width 1.15 height 1.42 sill 0.12 balcony running pattern scrolls
+bay 9.76 width 4.31 depth 0.87 rows 2 5 stone
+clear
+base 0.45 bdb6a8
+grooves rows 0 1
+courses thin
+course 5.02 0.23
+course 8.47 0.28
+course 12.05 0.19
+course 18.77 0.18
+course 19.43 0.36
+course 22.24 0.24
+cornice yes
+corners no
+pipe 7.23
+pipe 21.12
+relief cartouche at 3.23 17.81 width 0.83
+relief garland at 9.76 11.49 width 1.55
+relief frieze at 9.76 18.88 width 2.34
+dormers gable
+crown pediment at 9.76 width 3.62
+chimney right 2.1
+shop 4.48 8.76 393833 surround stone kind shoes
+shop 13.28 8.76 393833 surround stone kind shoes
+gate 19.43 2.14 4.05 arch 343a38 carved
+roof mansard 3.25
+
+# Recessed cream frontage with arched windows, ornamental iron balconies and a stone shop wing. Palms and a pole obscure the entrances, ground partly guessed.
+front 679.128 442.363
+wall plaster e6ded1
+ground 7.4
+floors 3 4.61 6.25 3.81
+row * at 4.32 9.4 14.43 width 2.08 height 3.3 sill 0.17 head round frame none joinery e3dfd6 pattern scrolls
+row 1 at 4.42x1.9 8.16x0.84 9.55x0.84 10.94x0.84 14.48x1.9 height 2.87 sill 0.27 balcony single only 1 5 pattern scrolls
+row 2 at 4.32 9.4 14.43 21.65x2.55 27.48x2.8 height 3.4 sill 0.14 balcony running 3.02 15.85 19.40 29.10 pattern scrolls
+row 3 at 2.58 5.6 8.62 11.64 14.66 19.22 23.47 27.62 width 1.75 height 1.28 sill 1.1 head straight frame flat balcony none joinery b4b2a9
+panel 17.05 29.10 0 22.34 ashlar e5d9c3
+courses none
+cornice yes
+course 12.1 0.24 dcd2c0
+course 18.48 0.32 e1d9ca
+course 19.48 0.2 e3dbce
+setback 1.70
+clear
+dormers none
+door 2.47 1.54 3.45 straight 827e73
+gate 9.48 4.28 6.16 round 665b48
+shop 24.62 8.92 393936 surround stone kind jeweller
+roof flat 0.42
+
+# Domed cut corner with one window per floor and a stone-framed jeweller's entrance.
+front 688.440 475.139
+wall ashlar e2d3bb
+ground 4.4
+floors 6 3.6 3.4 3.35 3.35 2.65 2.1
+row * grid 1 width 1.3 height 2.48 sill 0.24 frame moulded joinery e9e5d9 shutters folding e1dac9 balcony single pattern scrolls
+row 1 height 2.15 sill 0.35 head low above key balcony rail
+row 2 height 2.43 sill 0.2 head low above key balcony running
+row 3 above key
+row 4 height 2.35 above flat
+row 5 height 2.05 sill 0.18 balcony running
+row 6 height 1.65 sill 0.15 balcony running frame flat
+grooves rows 0 1
+courses none
+course 4.38 0.18
+course 7.96 0.26
+course 16.05 0.17
+course 18.05 0.32
+course 20.65 0.22
+cornice yes
+corners no
+relief console along 0.35 2.77 17.2 width 0.42
+clear
+dormers none
+crown dome at 1.56 width 3.1
+shop 1.56 2.81 493f34 surround stone kind jeweller
+roof mansard 4.2
+
+# Long carved limestone return with two projecting bays. Trees obscure much of the frontage, ground partly guessed.
+front 689.095 459.917
+wall ashlar e2d3bb
+ground 4.4
+floors 6 3.6 3.4 3.35 3.35 2.65 2.1
+row * at 2.05 4.85x1.55 7.5 10.3 12.95 15.55 19.35x1.65 22.45 25.35 width 1.25 height 2.48 sill 0.24 frame moulded joinery e9e5d9 shutters folding e1dac9 balcony single pattern scrolls
+row 1 height 2.15 sill 0.35 head low above key balcony rail
+row 2 height 2.43 sill 0.2 head low above key balcony running
+row 3 above key balcony single only 1 2 4 5 6 7 8
+row 4 height 2.35 above flat balcony single only 1 2 4 5 6 7 8
+row 5 height 2.05 sill 0.18 balcony running
+row 6 height 1.65 sill 0.15 balcony running frame flat
+bay 4.85 width 3.05 depth 0.8 rows 2 6 stone
+bay 19.35 width 3.65 depth 0.85 rows 2 6 stone
+grooves rows 0 1
+courses none
+course 4.38 0.18
+course 7.96 0.26
+course 16.05 0.17
+course 18.05 0.32
+course 20.65 0.22
+cornice yes
+corners no
+relief console along 0.45 28.1 17.2 width 0.42
+clear
+dormers gable width 1.55 at 2.05 7.5 10.3 12.95 15.55 22.45 25.35
+crown pediment at 4.85 width 3.3
+crown pediment at 19.35 width 3.8
+shop 4.45 8.31 49433b surround stone kind boutique
+shop 12.95 8.11 49433b surround stone kind boutique
+shop 20.15 5.38 443b32 awning f2eee3 surround stone kind jeweller
+shop 25.55 5.38 443b32 awning f2eee3 surround stone kind jeweller
+roof mansard 4.2

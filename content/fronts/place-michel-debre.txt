@@ -1,0 +1,35 @@
+# Place Michel Debré. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Nine-bay limestone facade with central three-window balconies and a red-awning brasserie, ground partly guessed behind vans and trees.
+front 817.726 438.416
+wall ashlar e3d9c6
+ground 4.85
+floors 5 3.70 3.35 3.50 3.60 2.59
+row * at 1.90 4.88 7.82 10.53 13.49 16.43 19.37 22.12 24.38 width 1.22 height 2.55 sill 0.13 frame moulded joinery eae5d9 shutters folding d9d4c5 balcony single pattern scrolls
+row 1 at 1.90 4.88 8.03 10.83 13.49 16.43 19.37 22.12 24.38 width 1.38 height 2.48 sill 0.26 frame flat shutters none balcony none
+row 2 height 2.45 balcony running pattern scrolls
+row 3 height 2.50 balcony running 0.93 2.87 3.75 5.91 6.88 8.77 9.43 17.65 18.42 20.32 21.10 23.12 23.43 25.08 pattern scrolls
+row 4 height 2.60 balcony running 0.93 2.87 3.75 5.91 6.88 8.77 9.43 17.65 18.42 20.32 21.10 23.12 23.43 25.08 pattern scrolls
+row 5 height 1.95 sill 0.12 frame flat balcony running pattern scrolls
+clear
+grooves rows 1 2
+courses bands
+cornice yes
+course 4.85 0.22
+course 11.90 0.20
+course 15.40 0.12
+relief garland at 1.90 14.86 width 1.35
+relief garland at 7.82 14.86 width 1.35
+relief garland at 19.37 14.86 width 1.35
+relief garland at 24.30 14.86 width 1.30
+relief garland at 1.90 11.43 width 1.35
+relief garland at 7.82 11.43 width 1.35
+pipe 6.20
+pipe 20.76
+dormers square width 1.28 at 2.15 5.08 7.98 10.62 13.52 16.31 19.12 21.87 24.05
+shop 1.69 3.30 242523 awning 292a27 kind perfume
+gate 4.92 1.96 4.05 straight 922035 carved
+shop 7.40 1.88 292725 kind fashion
+shop 12.53 8.32 532723 awning b81430 kind brasserie
+shop 20.87 8.32 532723 awning b81430 kind brasserie
+roof mansard 2.20

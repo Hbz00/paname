@@ -1,0 +1,48 @@
+# Rue Velpeau. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Long limestone commercial frontage with a glazed canopy and round dormers. Oblique views, ground partly guessed.
+front 470.125 571.558
+wall ashlar e2d5bc
+ground 5.4
+floors 3 2.46 3.38 2.46
+row * at 1.7 5.05 8.4 13.25 16.85 21.65 25.25 28.85 33.95 37.55 42.05 45.15 width 2.65 height 2.65 sill 0.35 frame stone joinery 696b62 panes yes
+row 1 height 1.95 sill 0.23 window ribbon frame flat
+row 3 width 2.15 height 1.85 sill 0.28 frame flat joinery bbb4a1
+grooves rows 1 2
+courses bands
+course 5.36 0.24 818675
+course 7.94 0.22 d4c4a9
+course 11.38 0.38 cbbda6
+relief frieze along 0.3 46.5 11.38 width 0.32
+cornice yes
+clear
+dormers round width 1.32 at 1.7 5.05 8.4 13.25 16.85 21.65 25.25 28.85 33.95 37.55 42.05 45.15
+shop 1.37 1.73 302e2b surround stone kind fashion
+shop 4.07 2.00 302e2b surround stone kind fashion
+shop 8.12 4.40 292b29 surround stone kind fashion
+shop 14.45 4.74 292b29 surround stone kind fashion
+shop 22.55 4.63 252725 surround stone kind fashion
+shop 35.22 7.83 302e29 surround stone kind fashion
+gate 42.62 4.12 4.4 straight 594838
+roof mansard
+
+# Rounded limestone department store corner with dark display glazing. Ground partly guessed behind cars.
+front 477.227 595.310
+wall ashlar e5dac7
+ground 4.65
+floors 3 3.05 3.44 2.56
+row * at 0.76 2.48 width 1.4 height 2.35 sill 0.32 frame flat joinery 89968a balcony none shutters none
+row 2 width 1.36 height 2.48 sill 0.45 frame moulded
+row 3 width 0.89 height 1.64 sill 0.33 frame stone
+courses bands
+grooves rows 1 2
+course 4.55 0.24 c9c1ab
+course 7.72 0.18
+course 11.25 0.31
+relief console along 0.12 3.18 11.25 width 0.2
+cornice yes
+corners no
+clear
+row 0 at 0.86 2.44 width 1.45 height 3.55 sill 0.28 window studio frame flat joinery 302b28
+dormers round width 1.05 at 0.76 2.48
+roof mansard

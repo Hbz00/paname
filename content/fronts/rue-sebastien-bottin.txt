@@ -1,0 +1,88 @@
+# Rue Sébastien Bottin. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Tall unpierced stone end wall with a heavy string course and a balustraded terrace.
+front 747.835 -122.777
+wall ashlar d6cdbd
+ground 5.35
+floors 3 4.05 3.95 3.57
+row * empty
+clear
+courses none
+cornice yes
+corners no
+base 0.65 bfb5a5
+course 5.27 0.22 c8beae
+course 5.04 0.08 cbc1b1
+course 15.45 0.25 cfc5b4
+dormers none
+roof flat 0.75
+
+# Ornate limestone apartment house with a crowned left pavilion and iron balconies. Cars obscure the base, ground partly guessed.
+front 728.325 -68.857
+wall ashlar d6c8b5
+ground 3.95
+floors 4 3.9 4.05 3.65 4.62
+row * at 0.95x1.72 4.55 7.1 10.05x1.9 12.24x1.12 width 1.32 height 2.65 sill 0.28 frame moulded joinery e4dfd6 balcony rail pattern scrolls
+row 1 height 2.75 sill 0.16 above flat
+row 2 height 2.95 sill 0.2 balcony running 3.65 12.85 pattern scrolls above flat
+row 3 height 2.75 sill 0.22 shutters folding d6ccba balcony rail pattern scrolls
+row 4 height 2.55 sill 0.2 head round above key balcony rail pattern scrolls
+clear
+row 0 at 0.95x1.65 4.55 7.1 width 1.4 height 2.6 sill 0.65 bars yes head low frame stone joinery b4aa9a
+grooves rows 0 0
+courses thin
+course 3.9 0.18
+course 7.8 0.22
+course 19.05 0.32
+cornice yes
+pipe 2.95
+relief console along 0.15 12.8 18.8 width 0.3
+dormers round width 1.48 at 4.55 7.1 10.05
+gate 10.05 2.15 3.35 straight 443731 carved
+roof mansard
+
+# Pale brick institutional frontage with two broad iron gates, green blinds and large divided windows. Roof hidden by the close viewpoint.
+front 756.680 -118.029
+wall pale d4cabc
+ground 5.05
+floors 2 4.78 4.87
+base 0.95 b4a58f
+row * at 2.68 11.72 width 5.02 height 3.88 sill 0.69 window studio head low joinery e2ddd1 panes yes frame stone above key balcony none
+row 2 width 4.78 height 2.65 sill 0.83 head straight frame stone above none
+courses none
+course 0.94 0.2 cbbda7
+course 4.61 0.18 bca98b
+course 5.72 0.16 d4c2a6
+course 10.14 0.18 d0bda1
+panel 0 16.18 9.12 10.93 ashlar e0d0b5
+panel 0 16.18 10.93 12.47 brick c69b82
+panel 0 16.18 12.47 14.99 ashlar e1d1b5
+relief frieze at 2.68 9.35 width 1.05
+relief frieze at 11.72 9.35 width 1.05
+relief frieze at 7.2 13.45 width 2.1
+cornice yes
+corners no
+clear
+dormers gable width 1.64 at 2.68 11.72
+gate 2.68 4.78 4.32 straight 242725
+gate 11.72 4.78 4.32 straight 242725
+roof zinc
+
+# Narrow blind pale brick return between the iron-gated bays, with a rusticated stone foot.
+front 762.152 -125.446
+wall pale d4cabc
+ground 5.05
+floors 2 4.78 4.87
+base 1.85 b4a58f
+row * empty
+clear
+courses none
+course 1.86 0.2 cbbda7
+panel 0 3 9.12 10.93 ashlar e0d0b5
+panel 0 3 10.93 12.47 brick c69b82
+panel 0 3 12.47 14.99 ashlar e1d1b5
+relief frieze at 1.5 13.45 width 1.72
+cornice yes
+corners no
+dormers none
+roof zinc

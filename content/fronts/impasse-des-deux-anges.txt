@@ -1,0 +1,72 @@
+# Impasse des Deux Anges. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Sparse plaster return with two shuttered first-floor windows, a narrow upper window and one dormer.
+front 1064.534 102.389
+wall plaster e2dbce
+ground 4.36
+floors 2 3.44 3.19
+row * at 4.35 8.73 width 1.38 height 2.36 sill 0.12 shutters open d1d8ce joinery e2dfd5 panes yes frame none balcony rail pattern scrolls
+row 2 at 4.52 width 0.86 height 1.91 sill 0.12 shutters none
+clear
+row 0 at 4.35 width 1.42 height 2.17 sill 1.15 frame none joinery d9d8ce bars yes
+base 0.56 bdb9af
+courses none
+course 4.36 0.15 d5cfc2
+course 7.96 0.16 d5cfc2
+corners yes
+cornice yes
+pipe 2.16
+dormers gable width 1.43 at 4.52
+roof mansard 2.1
+
+# Distant stone courtyard elevation with the lower floors concealed by neighbouring buildings.
+front 1048.483 94.877
+eaves 10.00
+wall ashlar d6cdbc
+ground 3.94
+floors 4 5.43 5.23 5.19 4.15
+courses none
+corners no
+cornice yes
+row * empty
+row 3 at 0.4 1.33 2.26 width 0.65 height 3.65 sill 0.41 frame none joinery 57534b balcony none
+row 4 at 0.4 1.33 2.26 width 0.28 height 1.94 sill 1.12 frame none joinery 514d46 balcony none
+clear
+row 0 empty
+dormers none
+roof flat
+
+# Pale rendered flank with a rusticated corner strip and a projecting string course. Both photographs show mostly blank masonry.
+front 1051.494 101.567
+wall plaster ddd4c5
+ground 4.05
+floors 3 3.21 3.02 2.83
+row * empty
+courses none
+corners no
+grooves rows 1 3
+course 4.01 0.18 bbb3a6
+clear
+dormers none
+
+# Limestone school with three tall window axes and a slate mansard. A traffic sign hides the lower right corner.
+front 1061.883 107.346
+eaves 1.77
+wall ashlar d6c8b7
+ground 5.65
+floors 2 4.24 5.61
+row * at 3.16 6.34 9.53 width 1.42 height 2.72 sill 1.08 joinery d3d5cc panes yes balcony none frame none
+row 2 height 2.78 sill 0.95
+clear
+row 0 at 3.16 6.34 9.53 width 1.44 height 2.88 sill 1.92 head low joinery b9bcb4 panes yes bars yes
+base 1.72 c7bbab
+grooves rows 0 0
+courses none
+course 5.55 0.24
+course 10.02 0.13
+course 14.65 0.18
+corners yes
+cornice yes
+pipe 12.95
+dormers square width 0.94 at 3.36 4.55 5.74 9.16
+roof mansard 2.65

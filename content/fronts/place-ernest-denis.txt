@@ -1,0 +1,57 @@
+# Place Ernest Denis. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Curving return of the carved limestone bank with tall glazed openings. The upper part is cropped and the ground partly guessed.
+front 1378.422 1593.751
+wall ashlar d8cebe
+ground 4.4
+floors 5 3.55 3.85 3.4 3.9 2.83
+row * at 1.07 3.73 width 1.14 height 2.48 sill 0.16 frame moulded joinery e8e6df shutters folding e5e2d9 pattern scrolls
+row 1 height 2.2 sill 0.12 balcony single above key
+row 2 height 2.65 sill 0.12 balcony running
+row 3 height 2.32 sill 0.12 balcony running
+row 4 height 2.45 sill 0.22 balcony running
+row 5 height 2.05 sill 0.14 balcony running frame stone
+courses bands
+cornice yes
+corners no
+grooves rows 0 1
+course 4.26 0.2
+course 7.76 0.23
+course 11.62 0.2
+course 15.05 0.19
+course 18.82 0.28
+relief mask at 2.4 11.27 width 0.38
+clear
+row 0 at 1.07 3.73 width 1.63 height 3.23 sill 0.08 frame stone joinery e7e5dc
+pilaster 2.4 0.55 0.2 3.88
+relief cartouche at 2.4 3.63 width 0.4
+dormers square width 1.07 at 1.07 3.73
+roof mansard 3.1
+
+# Rounded limestone corner with continuous iron balconies and pale glazed bank frontage. Foliage hides the left windows.
+front 1382.601 1594.983
+wall ashlar d8cebe
+ground 4.4
+floors 5 3.55 3.85 3.4 3.9 2.83
+row * at 0.85 3.23 width 1.12 height 2.48 sill 0.16 frame moulded joinery e8e6df shutters folding e5e2d9 pattern scrolls
+row 1 height 2.2 sill 0.12 balcony single above key
+row 2 height 2.65 sill 0.12 balcony running
+row 3 height 2.32 sill 0.12 balcony running
+row 4 height 2.45 sill 0.22 balcony running
+row 5 height 2.05 sill 0.14 balcony running frame stone
+courses bands
+cornice yes
+corners no
+grooves rows 0 1
+course 4.26 0.2
+course 7.76 0.23
+course 11.62 0.2
+course 15.05 0.19
+course 18.82 0.28
+relief mask at 2.04 11.27 width 0.38
+clear
+row 0 at 0.85 3.23 width 1.48 height 3.23 sill 0.08 frame stone joinery e7e5dc
+pilaster 2.04 0.52 0.2 3.88
+relief cartouche at 2.04 3.63 width 0.4
+dormers square width 1.07 at 0.85 3.23
+roof mansard 3.1

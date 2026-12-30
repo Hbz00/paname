@@ -1,0 +1,250 @@
+# Rue Cardinale. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# White plaster corner restaurant with eight uneven axes, first-floor shutters and a green striped awning. Ground partly guessed behind planting.
+front 1274.756 234.519
+wall plaster eae6dc
+ground 3.85
+floors 3 2.47 2.95 3.66
+row * at 3.35 5.72 7.65 9.52 11.69 14.45 16.7 18.92 width 1.04 height 1.81 sill 0.16 frame none joinery e9e6dd balcony rail pattern scrolls
+row 1 height 1.72 sill 0.08 shutters open e5e2d6
+row 2 height 1.84 sill 0.08
+row 3 height 1.46 sill 0.08 balcony none
+grooves rows 1 2
+courses thin
+course 3.85 0.14
+course 6.4 0.12
+course 9.45 0.12
+cornice yes
+corners no
+pipe 12.85
+clear
+dormers none
+shop 3.24 6.39 e0dac7 awning 38765a kind restaurant
+shop 9.65 6.39 e0dac7 awning 38765a kind restaurant
+door 14.34 1.85 3.05 straight 264638
+shop 18.58 4.92 99978d awning 514b42 kind boutique
+roof zinc 2.45
+
+# Longer plaster frontage with a dark glazed shop, double service doors and a recessed entrance. Highest storey cropped.
+front 1282.142 220.729
+eaves 1.05
+wall plaster d4cbc0
+ground 3.18
+floors 4 2.28 2.86 2.21 2.32
+row * at 2.20 4.71 8.05 width 1.40 height 1.80 sill 0.16 frame none joinery e8e4db panes yes balcony none
+row 1 height 1.35 sill 0.10 joinery 41413e balcony rail pattern bars
+row 2 height 1.96 sill 0.10
+row 3 height 1.57 sill 0.13 balcony rail pattern bars
+row 4 height 1.17 sill 0.15 balcony rail pattern bars
+courses none
+course 5.48 0.13 bcb3a5
+course 8.38 0.16 bcb5a9
+course 10.68 0.16 bcb5a9
+cornice yes
+corners no
+clear
+dormers none
+shop 1.83 3.58 37383a kind boutique
+gate 5.15 2.78 3.05 straight 393b3d
+door 7.92 1.58 2.95 straight 514b45
+roof zinc
+
+# Weathered plaster corner house with four upper storeys, two window axes and a charcoal panelled shopfront.
+front 1284.630 213.071
+eaves 1.05
+wall plaster d4cbc0
+ground 3.18
+floors 4 2.28 2.86 2.21 2.32
+row * at 2.30 5.05 width 1.08 height 1.65 sill 0.15 frame none joinery e8e4db panes yes balcony none
+row 1 height 1.22 sill 0.08 joinery 41413e balcony rail pattern bars
+row 2 height 1.92 sill 0.08
+row 3 height 1.74 sill 0.08
+row 4 height 1.17 sill 0.15 balcony rail pattern bars
+courses none
+course 5.48 0.13 bcb3a5
+course 8.38 0.16 bcb5a9
+course 10.68 0.16 bcb5a9
+cornice yes
+corners no
+pipe 0.19
+clear
+dormers none
+shop 3.09 6.10 303033 kind boutique
+roof zinc
+
+# Short plaster wing with three window axes, two barred ground-floor windows and a narrow service door.
+front 1284.914 206.254
+wall plaster e5d9c8
+base 1.52 686866
+ground 5.48
+floors 3 4.07 4.13 3.88
+row * at 1.09 3.65 6.2 width 1.22 height 2.46 sill 0.12 joinery e6e3da balcony rail pattern scrolls
+row 1 at 1.09x1.43 3.65x1.46 6.2x1.31 height 2.82 shutters open e2e3d9 balcony rail only 1 pattern scrolls
+row 2 height 2.42
+row 3 height 1.48 balcony none
+courses none
+course 5.48 0.2
+course 9.75 0.23
+course 14.09 0.27
+cornice yes
+corners no
+pilaster 7.19 0.55 5.48 14.09
+clear
+row 0 at 1.37x2.55 4.39x1.96 width 2.2 height 2.52 sill 1.49 bars yes joinery 555451 panes yes
+dormers none
+door 5.99 0.95 3.94 straight 575450
+roof zinc
+
+# Plastered return with a lower left wing, a blind vertical bay and barred ground-floor windows.
+front 1277.987 198.629
+wall plaster e5d9c8
+base 1.48 686866
+ground 4.75
+floors 4 3.11 2.88 2.81 4.01
+row * at 3.23 5.61 8.02 10.26 12.35 14.4 width 1.09 height 1.8 sill 0.12 joinery e6e3da balcony rail only 1 2 3 4 6 pattern bars blind 5
+row 1 height 2.27 sill 0.14 shutters open e2e3d9 frame moulded above flat balcony none
+row 2 height 1.78 sill 0.1
+row 3 height 1.55 sill 0.14 balcony none
+row 4 at 7.98 10.15 12.24 14.32 width 1.08 height 1.32 sill 0.18 blind 3 balcony none
+courses none
+course 4.76 0.22
+course 8.03 0.19
+course 11.04 0.21
+course 13.99 0.24
+cornice yes
+corners no
+pilaster 15.76 0.42 4.75 17.86
+pipe 1.08
+pipe 6.76
+clear
+row 0 at 0.66x0.57 2.39x0.82 5.03x2.63 8.55x2.55 13.58x2.42 width 2.5 height 2.25 sill 1.55 joinery 545451 bars yes panes yes
+vents
+dormers none
+roof zinc
+
+# Old plaster frontage with two tall window tiers, four rounded dormers and two dark salon shopfronts.
+front 1279.281 236.494
+wall plaster d6cbbb
+ground 3.45
+floors 2 3.33 5.28
+courses none
+cornice yes
+corners no
+row * at 0.69 4.10 7.65 9.94 width 1.29 joinery e5e0d5 frame none balcony rail pattern bars
+row 1 height 1.72 sill 0.28
+row 2 height 2.38 sill 0.58
+course 11.46 0.16 d7c9b7
+course 11.85 0.23 dccfbd
+clear
+dormers round
+shop 2.82 5.14 252424 surround timber kind hair
+shop 8.51 4.41 292827 surround timber kind hair
+roof mansard 3.6
+
+# Cream ruled plaster frontage with a low mezzanine, three tall upper windows, charcoal shopfronts and curved dormers.
+front 1284.452 227.370
+wall plaster e2dacb
+ground 3.55
+floors 2 2.01 6.36
+row * at 2.60 5.96 8.61 width 1.43 height 2.33 sill 1.54 frame none joinery e8e3d8 balcony rail pattern bars
+row 1 at 2.28x1.04 6.77x1.02 8.43x0.95 height 1.49 sill 0.22 balcony rail pattern bars
+row 2 at 2.60x1.53 5.96x1.41 8.61x1.24 height 2.36 sill 1.55
+courses none
+course 5.7 0.29 d6cbb8
+course 6.23 0.13 cfc3b1
+course 10.14 0.15 d8cebc
+grooves rows 2 2
+cornice yes
+corners no
+pipe 9.88
+clear
+dormers round width 2.05 at 2.60 5.96 8.61
+shop 1.30 2.52 393938 kind boutique
+shop 6.57 5.94 383838 kind vacant
+roof zinc
+
+# Curving courtyard return with a black gallery, a grey shop and deep plaster window reveals.
+front 1288.285 219.815
+wall plaster e5ded1
+ground 3.77
+floors 3 2.66 4.10 4.29
+row * at 1.15x1.12 2.54x1.03 4.22x1.12 6.23x1.24 height 2.19 sill 0.79 joinery e9e5db panes yes frame flat balcony none
+row 1 at 1.15x0.91 2.55x0.89 5.13x1.02 height 1.54 sill 0.18 balcony rail only 1 2 pattern bars
+row 2 height 2.19 sill 0.78
+row 3 height 1.76 sill 0.48
+courses none
+course 6.25 0.23
+course 10.57 0.28
+grooves rows 1 1
+cornice yes
+pipe 3.22
+clear
+dormers none
+shop 1.63 3.18 292824 kind gallery
+shop 5.21 3.38 68645b kind atelier
+roof zinc
+
+# Plaster courtyard wing with two glazed upper axes, a blind third axis and dark gallery woodwork.
+front 1289.598 213.830
+wall plaster e5ded1
+ground 3.77
+floors 3 2.66 4.10 4.29
+row * at 1.08x1.01 2.88x1.01 4.53x0.92 height 2.19 sill 0.79 joinery e9e5db panes yes frame flat blind 3 balcony none
+row 1 at 2.17x0.87 4.66x0.87 height 1.54 sill 0.18 blind 2 balcony rail only 1 pattern bars
+row 2 height 2.08 sill 1.24
+row 3 height 1.55 sill 1.25
+courses none
+course 6.48 0.23
+course 11.75 0.28
+grooves rows 1 1
+cornice yes
+pipe 5.39
+clear
+dormers none
+chimney left 0.9
+shop 2.78 5.47 292824 kind gallery
+roof zinc
+
+# Low plaster courtyard wing with four round-headed dormers and a scrollwork balcony. Right entrance partly hidden.
+front 1289.572 205.292
+wall plaster d7d1c5
+ground 4.15
+floors 3 5.06 3.47 3.47
+row * at 1.43 3.85 6.02 8.16 10.32 width 1.25 height 2.26 sill 0.83 frame none shutters open d3cfc2 joinery e7e3da
+row 1 balcony single only 1 pattern scrolls
+courses none
+cornice yes
+corners no
+course 4.15 0.16
+course 7.65 0.16
+base 0.65 77756e
+clear
+row 0 at 4.46x1.88 6.15x0.78 8.65x2.02 width 1.4 height 1.45 sill 1.25 bars yes joinery 393834
+pipe 2.22
+dormers round width 1.72 at 3.82 5.98 8.13 10.25
+door 1.33 2.62 3.05 straight 282724
+door 10.96 0.90 2.90 straight 302b29
+roof mansard
+
+# Cream plaster corner house with louvred shutters and barred ground windows. A photograph seam obscures the fourth bay.
+front 1281.512 194.904
+wall plaster e4dac7
+ground 4.35
+floors 3 4.03 3.15 2.52
+row * at 3.50 7.45 10.45 13.70 16.52 width 1.44 height 2.02 sill 0.23 shutters open e8e3d8 joinery e4ded0 balcony rail pattern bars frame none
+row 1 height 2.74 sill 0.12
+row 2 height 2.00 sill 0.20
+row 3 height 1.48 sill 0.12 balcony none
+clear
+row 0 at 3.38 7.43 10.55 13.67 16.55 width 1.47 height 2.30 sill 0.46 shutters open e5dfd3 joinery d8d2c4 bars yes
+base 0.48 b5aa96
+courses none
+course 3.30 0.12
+course 4.35 0.22
+course 8.50 0.24
+course 11.75 0.23
+cornice yes
+corners no
+pipe 5.78
+dormers none
+roof zinc

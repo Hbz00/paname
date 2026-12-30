@@ -1,0 +1,241 @@
+# Quai de la Mégisserie. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Pale limestone department store with five broad central bays and paired narrow end windows. Trees conceal the left upper frontage and much of the roof.
+front 1803.546 -244.205
+eaves -1.50
+wall ashlar e2d9c9
+ground 5.95
+floors 4 4.65 3.5 4.95 3.31
+base 0.95 cfc6b6
+courses none
+cornice yes
+corners no
+grooves rows 0 1
+row * at 1.25x1.2 4.05x1.2 9.35 15.18 21.03 26.88 32.71 38.01x1.2 40.81x1.2 width 4.05 height 3.15 sill 0.12 window studio joinery 343936 shutters none frame stone balcony rail pattern bars
+row 1 at 2.65 9.35 15.18 21.03 26.88 32.71 39.41 width 4.25 height 2.85 sill 0.15 window ribbon frame none
+row 2 height 3.2 sill 0.1
+row 3 height 2.85 sill 0.08 head low frame moulded above key
+row 4 empty height 1.65 sill 0.18 balcony running pattern scrolls
+course 5.95 0.15 41433f
+course 9.78 0.18
+course 10.32 0.32
+course 10.65 0.16
+course 14.02 0.18 393c39
+course 18.35 0.22
+course 18.85 0.32
+course 20.82 0.2
+pilaster 6.43 1.05 10.6 18.35
+pilaster 12.27 1.05 10.6 18.35
+pilaster 18.1 1.05 10.6 18.35
+pilaster 23.96 1.05 10.6 18.35
+pilaster 29.79 1.05 10.6 18.35
+pilaster 35.63 1.05 10.6 18.35
+relief frieze along 0.35 41.71 18.85 width 0.43
+clear
+dormers round width 1.75 count 12
+gate 2.65 4.15 4.55 straight 353632
+shop 9.35 4.21 343432 kind fashion
+shop 15.18 4.21 343432 kind fashion
+shop 21.03 4.21 302f2d kind fashion
+shop 26.88 4.21 343432 kind fashion
+shop 32.71 4.21 343432 kind fashion
+gate 39.41 4.15 4.55 straight 847461
+roof mansard 3.5
+
+# Ornate limestone corner building with a carved carriage entrance and two long iron balconies. Trees hide much of the upper facade.
+front 1841.973 -228.212
+eaves -2.20
+wall ashlar d9d0bf
+ground 4.4
+floors 4 2.43 4.50 3.52 3.39
+row * at 1.84 4.19 7.33 10.64 13.82 16.73 19.55 width 1.24 height 2.45 sill 0.54 frame moulded joinery e9e7df shutters folding e6e3d8
+row 1 at 2.07x1.38 4.21x1.38 8.95x5.55 16.75x1.12 height 1.43 sill 0.67 shutters none frame flat balcony rail only 1 2 4 pattern bars
+row 2 height 2.82 sill 0.85 above triangle balcony running pattern scrolls
+row 3 height 2.13 sill 0.54 above none balcony none
+row 4 height 2.03 sill 0.4 above flat balcony running pattern scrolls
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 6.86 0.23
+course 11.48 0.13
+course 14.64 0.3
+course 15.08 0.2
+pilaster 0.32 0.48 7.7 14.55
+pilaster 5.64 0.53 7.7 14.55
+pilaster 8.99 0.52 7.7 14.55
+pilaster 12.24 0.52 7.7 14.55
+pilaster 15.29 0.52 7.7 14.55
+pilaster 18.2 0.52 7.7 14.55
+pilaster 21.12 0.54 7.7 14.55
+relief frieze along 0.3 21.4 14.56 width 0.48
+clear
+relief mask at 13.81 6.19 width 0.63
+dormers round width 1.65 at 1.84 4.19 7.33 10.64 13.82 16.73 19.55
+shop 3.04 4.18 373735 kind vacant
+shop 8.95 5.58 929895 kind vacant
+gate 13.81 2.34 4.35 arch 78513b carved
+shop 18.23 4.83 343633 kind boutique
+roof mansard
+
+# Ornate limestone front with paired windows, two running balconies and a central arched entrance. Trees obscure the right bays and roof.
+front 1857.799 -221.641
+wall ashlar d8c9b5
+ground 3.65
+floors 4 3.35 3.60 4.52 3.81
+cornice yes
+courses thin
+grooves rows 0 1
+row * at 1.68 3.36 6.15x1.22 8.95 10.63 width 1.05 height 2.55 sill 0.15 frame moulded joinery e5e2d8 shutters folding ddd9c9
+row 1 at 2.64x3.82 9.58x3.84 height 1.72 sill 0.55 window ribbon frame flat shutters none
+row 2 height 2.64 sill 0.12 balcony running pattern scrolls above flat
+row 3 height 2.34 sill 0.55 frame stone balcony rail pattern scrolls
+row 4 height 2.55 sill 0.12 balcony running pattern scrolls above key
+course 3.65 0.16 cbbca8
+course 7.00 0.23 d4c5b0
+course 10.60 0.18 d8c9b4
+course 14.32 0.20 d2c3ae
+course 15.12 0.22 d5c6b2
+relief cartouche at 2.50 11.12 width 0.87
+relief cartouche at 6.15 11.12 width 0.79
+relief cartouche at 9.79 11.12 width 0.87
+relief frieze along 0.15 12.39 14.26 width 0.48
+clear
+dormers round width 1.08 at 1.68 3.36 6.15 8.95 10.63
+chimney left 1.2
+shop 2.65 3.82 555954 kind boutique
+door 6.15 1.53 3.60 arch 514f49 carved
+shop 9.62 3.87 555954 kind boutique
+roof mansard
+
+# Ornate limestone with arched window hoods, two continuous iron balconies and a blue double shopfront. Trees obscure the outer bays.
+front 1871.431 -215.987
+wall ashlar e1d2bd
+ground 5.12
+floors 4 3.15 4.00 4.02 3.90
+courses bands
+cornice yes
+grooves rows 0 1
+row * at 2.65 6.60 10.34 13.83 16.40 width 1.32 height 2.75 sill 0.16 frame moulded joinery e6e3d9 pattern scrolls
+row 1 at 2.23x1.93 4.66x1.76 6.95x1.81 10.06x1.93 12.05x1.76 14.10x1.80 height 1.65 sill 0.16 frame flat balcony rail pattern bars
+row 2 height 3.08 sill 0.12 balcony running above arch shutters folding d9d6c9 at 2.65 6.60 10.34 13.83 16.35x1.21
+row 3 height 2.42 sill 1.05 balcony none at 2.65 6.60 10.34 13.83 16.35x1.21
+row 4 height 2.68 sill 0.10 balcony running at 2.65 6.60 10.34 13.83 16.35x1.21
+course 8.24 0.27
+course 16.12 0.24
+relief frieze along 0.25 16.73 15.84 width 0.46
+pilaster 4.56 0.62 9.01 15.28
+pilaster 8.52 0.62 9.01 15.28
+pilaster 12.20 0.62 9.01 15.28
+clear
+dormers round width 1.70 at 2.65 6.60 10.34 13.83
+shop 4.49 6.64 526e80 kind boutique
+shop 11.88 5.70 526e80 kind boutique
+gate 16.18 1.55 5.20 arch 805238 carved
+roof mansard 3.30
+
+# Five-axis sculpted limestone façade with a tall carved timber gate between cafés. Plane trees conceal much of the upper two floors.
+front 1887.627 -209.200
+wall ashlar dfcfba
+ground 5.67
+floors 5 2.41 4.97 3.69 2.68 2.14
+row * at 1.64 5.38 9.17 12.7 16.22 width 1.35 height 2.41 sill 0.34 frame moulded joinery ece8db shutters folding e8e4d7 pattern scrolls
+row 1 at 1.64x2.58 9.17x2.66 12.7x1.14 14.46x1.17 16.22x1.14 height 1.68 sill 0.12 blind 4 shutters none balcony rail only 3 5 pattern bars
+row 2 height 3.68 sill 0.17 above arch balcony running
+row 3 height 2.35 sill 0.33 balcony none
+row 4 height 2.13 sill 0.13 balcony running
+row 5 height 1.73 sill 0.12 balcony running pattern bars
+setback 0.83
+clear
+base 0.62 b3a692
+courses none
+grooves rows 0 1
+course 5.67 0.18
+course 8.08 0.26
+course 13.05 0.18
+course 16.74 0.25
+course 19.42 0.2
+pilaster 3.42 0.58 0.62 16.74
+pilaster 7.29 0.58 0.62 16.74
+pilaster 10.94 0.59 8.08 16.74
+pilaster 14.46 0.59 8.08 16.74
+pilaster 17.85 0.55 8.08 16.74
+relief console at 3.42 7.05 width 0.75
+relief console at 7.29 7.05 width 0.75
+relief garland at 5.38 6.79 width 2.65
+relief cartouche at 1.64 12.68 width 1.05
+relief cartouche at 5.38 12.68 width 1.05
+relief cartouche at 9.17 12.68 width 1.05
+relief cartouche at 12.7 12.68 width 1.05
+relief cartouche at 16.22 12.68 width 1.05
+relief frieze along 0.12 18.02 16.54 width 0.31
+corners yes
+cornice yes
+dormers round width 1.72 at 1.64 5.38 9.17 12.7 16.22
+panel 0.12 3.05 4.04 5.58 ashlar 302e2a
+panel 7.65 18.09 4.04 5.58 ashlar 31302e
+shop 1.64 2.79 302e2a surround timber kind cafe
+gate 5.38 2.55 5.32 arch 855039 carved
+shop 8.82 2.04 31302e awning bdb5a8 surround timber kind restaurant
+shop 14.74 6.21 31302e awning bdb5a8 surround timber kind restaurant
+roof mansard 2.65
+
+# Ornate limestone bakery frontage with a carved carriage entrance and souvenir shop. Trees obscure much of the upper right.
+front 1915.683 -197.585
+wall ashlar e1d3bc
+ground 5.15
+floors 4 3.45 4.45 4.55 3.55
+row * at 1.02 4.18 7.40 10.56 13.85 width 1.32 height 2.68 sill 0.64 frame moulded joinery ece7da shutters folding e5dfd1 pattern scrolls
+row 1 at 4.14x8.12 10.55x2.65 14.02x2.52 height 1.83 sill 0.25 window studio frame flat shutters none joinery 454442 balcony rail only 3 pattern bars
+row 2 height 2.96 sill 0.18 balcony running above triangle
+row 3 height 2.35 sill 0.48 above flat balcony none
+row 4 height 2.22 sill 0.18 balcony running above flat
+grooves rows 0 1
+courses bands
+cornice yes
+course 8.55 0.25
+course 13.03 0.16
+course 16.45 0.22
+course 17.55 0.28
+pilaster 2.56 0.65 13.05 16.45
+pilaster 5.76 0.65 13.05 16.45
+pilaster 9.00 0.65 13.05 16.45
+pilaster 12.24 0.65 13.05 16.45
+relief mask along 2.56 12.24 16.45 width 0.39
+clear
+dormers round width 1.67 at 1.02 4.18 7.40 10.56 13.85
+shop 4.16 8.24 292929 awning 373633 kind bakery
+gate 10.55 2.65 4.94 arch 885039 carved
+shop 14.04 2.64 262821 awning 343633 kind boutique
+roof mansard 3.15
+
+# Ornate limestone townhouse with a tall green carriage entrance and two continuous iron balconies. Trees obscure the centre and roof, ground partly guessed.
+front 1926.665 -193.017
+wall ashlar ddd3bd
+ground 5.35
+floors 4 3.15 4.95 4.15 4.46
+courses bands
+cornice yes
+corners no
+row * at 1.00 4.25 7.48 width 1.25 height 2.35 sill 0.25 frame moulded joinery e1dfd3 shutters none balcony none
+row 1 at 4.25x2.45 7.28x2.04 height 1.65 sill 0.15 frame flat joinery 53605b balcony rail pattern bars
+row 2 height 3.40 sill 0.12 above arch shutters open d8dbcb balcony running pattern scrolls
+row 3 height 2.30 sill 0.12 frame moulded balcony rail pattern scrolls
+row 4 height 2.05 sill 0.08 balcony running pattern scrolls
+clear
+grooves rows 0 1
+course 8.26 0.22 cfc4b0
+course 13.28 0.16 d2c5ae
+course 16.25 0.18 d2c5ae
+course 17.35 0.25 d4c9b6
+pilaster 2.65 0.62 9.55 15.55
+pilaster 5.85 0.62 9.55 15.55
+relief mask at 1.12 6.95 width 0.62
+relief cartouche at 1.00 12.92 width 0.76
+relief cartouche at 4.25 12.92 width 0.76
+relief cartouche at 7.48 12.92 width 0.76
+relief frieze along 0 8.32 16.25 width 0.48
+dormers square width 1.15 at 1.40 4.18 6.95
+gate 1.18 2.32 5.26 arch 344b49 carved
+shop 5.48 5.54 65746e awning b8b3a1 kind boutique
+roof mansard 3.50

@@ -1,0 +1,11 @@
+scans
+.out
+.build
+/plans/
+/PANAME*.app/
+xcuserdata/
+*.xcuserstate
+/sounds/sounds.pack
+/sounds/SOUND-CREDITS.txt
+/sounds/made/*
+!/sounds/made/table.csv

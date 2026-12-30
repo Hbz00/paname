@@ -1,0 +1,91 @@
+# Rue du Bac. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Rounded limestone corner with a slate mansard. Shop omitted because the curved frontage cannot accept it.
+front 406.676 635.667
+wall ashlar dccfbe
+ground 6.35
+floors 2 3.03 4.32
+row * at 1.80 width 1.85 height 2.25 sill 0.35 frame moulded joinery 746d60
+row 2 height 2.40 sill 0.50 above flat
+grooves rows 1 2
+courses bands
+cornice yes
+corners no
+course 6.35 0.22 b7ac97
+course 9.50 0.19 d2c4ad
+relief mask at 3.12 7.15 width 0.38
+clear
+dormers gable width 1.50 at 1.80
+roof mansard
+
+# Rounded department store corner with tall glazing and bronze entrance under a canopy. Ground partly guessed at the distorted right edge.
+front 408.882 637.440
+wall ashlar e5dac7
+ground 4.65
+floors 3 3.05 3.44 2.56
+row * at 0.53x0.98 2.36 width 1.49 height 2.35 sill 0.32 frame flat joinery 89968a balcony none shutters none
+row 2 at 0.53x0.98 2.36 width 1.38 height 2.48 sill 0.45 frame moulded
+row 3 at 0.53 2.36 width 0.9 height 1.64 sill 0.33 frame stone
+courses bands
+grooves rows 1 2
+course 4.55 0.24 c9c1ab
+course 7.72 0.18
+course 11.25 0.31
+relief console along 0.12 3.57 11.25 width 0.2
+cornice yes
+corners no
+clear
+dormers round
+door 2.16 2.72 3.05 straight 76563e canopy
+roof mansard
+
+# Monumental limestone department store with broad metal glazing and an ornamental canopy. Bridge and vehicles obscure the right end, ground partly guessed.
+front 387.096 620.426
+wall ashlar d9d0bf
+ground 8.05
+floors 3 5.75 7.95 6.94
+courses none
+cornice yes
+corners no
+row * at 3.65 10.95 18.25 25.55 32.85 40.15 width 5.9 height 4.65 sill 0.35 window ribbon joinery 34383a frame flat panes yes
+row 1 height 4.6 sill 0.25
+row 2 height 5.05 sill 0.55 balcony rail pattern geometric
+row 3 height 3.75 sill 0.75
+course 8.05 0.38 777366
+course 13.35 0.45 55534d
+course 21.85 0.55 d3c8b4
+course 27.9 0.48 d6cbb8
+relief frieze along 0.2 43.6 21.85 width 0.48
+relief cartouche along 7.3 36.5 20.6 width 0.6
+clear
+shop 1.66 1.89 343638 surround stone kind fashion
+shop 4.33 1.32 343638 surround stone kind fashion
+shop 5.92 1.46 343638 surround stone kind fashion
+shop 10.95 6.01 343638 surround stone kind fashion
+shop 18.25 6.01 343638 surround stone kind fashion
+shop 25.55 6.01 343638 surround stone kind fashion
+shop 32.85 6.01 343638 surround stone kind fashion
+shop 40.15 6.01 343638 surround stone kind fashion
+roof mansard 4.6
+
+# Rounded department-store corner with broad glazing, carved piers and a glass entrance canopy. Ground partly guessed.
+front 391.188 645.309
+wall ashlar d9d0bf
+ground 8.05
+floors 3 5.75 7.95 6.94
+courses none
+cornice yes
+corners no
+row * grid 1 width 5.85 height 4.6 sill 0.25 window ribbon joinery 34383a frame moulded panes yes
+row 2 height 5.05 sill 0.55 balcony rail pattern geometric
+row 3 height 3.75 sill 0.75
+course 8.05 0.38 777366
+course 13.35 0.45 55534d
+course 21.85 0.55 d3c8b4
+course 27.9 0.48 d6cbb8
+relief frieze along 0.1 7.29 21.85 width 0.48
+pilaster 0.48 0.65 0.3 8.05
+pilaster 6.91 0.65 0.3 8.05
+clear
+door 3.70 5.65 7.15 straight 292c2c canopy
+roof mansard 4.6

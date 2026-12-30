@@ -1,0 +1,26 @@
+# Place Saint-Germain-des-Prés. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Broad limestone block with a green café and dark fashion frontage. Scaffolding and trees obscure the upper windows.
+front 1071.054 225.162
+wall ashlar d9cdbc
+ground 4.65
+floors 5 3.55 3.45 3.15 2.92 2.5
+row * at 2.1 5.8 8.55 11.95 15.95 19.5 22.65 26.1 29.15 width 1.52 height 2.35 sill 0.48 frame moulded joinery e9e5dc balcony rail pattern scrolls
+row 1 width 1.58 height 2.16 sill 0.42 frame stone balcony none
+row 2 height 2.78 sill 0.15 balcony running pattern scrolls
+row 3 height 2.36 sill 0.38
+row 4 height 2.17 sill 0.38
+row 5 height 2.08 sill 0.12 balcony running pattern bars
+courses bands
+cornice yes
+grooves rows 0 1
+course 4.65 0.18
+course 8.03 0.22
+clear
+dormers square width 1.28
+shop 3.49 6.87 254438 awning 284538 kind cafe
+shop 10.38 6.87 254438 awning 284538 kind cafe
+shop 16.23 4.72 303a48 kind fashion
+shop 20.97 4.72 303a48 kind fashion
+door 26.05 2.25 3.65 straight 332b25
+roof mansard

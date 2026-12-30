@@ -1,0 +1,84 @@
+# Rue Delambre. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Curved limestone corner with a domed turret and ornate ironwork above a brasserie. Vans obscure the entrance, ground partly guessed.
+front 763.556 1581.773
+wall ashlar d8c9b2
+ground 5.45
+floors 6 3.7 3.25 3.2 3.15 2.65 2.33
+row * at 1.65 4.05 width 1.2 height 2.22 sill 0.12 frame moulded joinery e5e0d6 shutters folding d4cec3 balcony single pattern scrolls
+row 1 height 2.45 sill 0.55 head low above key balcony rail pattern scrolls
+row 2 height 2.55 above arch balcony rail pattern stone
+row 3 height 2.28 above flat balcony rail pattern scrolls
+row 4 height 2.23 above key balcony single pattern scrolls
+row 5 height 2.05 balcony running pattern scrolls
+row 6 height 1.75 above triangle balcony single pattern scrolls
+clear
+grooves rows 1 1
+courses thin
+course 5.4 0.22
+course 9.08 0.3
+course 12.35 0.16
+course 18.68 0.22
+course 21.35 0.24
+cornice yes
+corners no
+relief mask at 1.65 12.65 width 0.56
+crown dome at 2.51 width 5.02
+dormers round
+shop 2.51 4.94 352723 awning 49332c kind brasserie
+roof mansard
+
+# Ornate limestone apartment building with projecting bays, iron balconies and a bank, right end blurred and ground partly guessed.
+front 762.822 1597.486
+wall ashlar d1c5b2
+ground 3.05
+floors 5 6.35 4.45 3.55 3.85 2.46
+row * at 3.18x2.2 10.48x3.05 16.05x2.28 22.95x2.28 28.52x3.05 33.14x2.1 width 2.2 height 2.48 sill 0.25 frame moulded joinery e8e1d6 panes yes balcony single pattern scrolls
+row 1 height 4.04 sill 0.26 head low above key balcony rail pattern scrolls
+row 2 height 2.86 sill 0.2 head low balcony running 0.00 6.10 13.75 25.12 31.05 34.85 pattern scrolls
+row 3 height 2.42 sill 0.25
+row 4 height 2.31 sill 0.22
+row 5 height 1.85 sill 0.18 balcony running pattern scrolls
+bay 10.48 width 6.12 depth 0.88 rows 2 4 stone
+bay 28.52 width 6.05 depth 0.88 rows 2 4 stone
+clear
+grooves rows 0 1
+courses none
+course 2.95 0.23 d9cebc
+course 9.35 0.23 cdc0ab
+course 21.22 0.24 cdc1ae
+cornice yes
+relief cartouche at 10.48 20.76 width 1.02
+relief cartouche at 28.52 20.76 width 1.02
+dormers round width 1.85 at 3.18 16.05 22.95 33.14
+crown pediment at 10.48 width 5.35
+crown pediment at 28.52 width 5.35
+shop 4.32 7.94 bbb4a7 surround stone kind bank
+shop 12.43 8.24 bbb4a7 surround stone kind bank
+gate 19.43 3.52 2.9 straight 332e29 carved
+shop 26.79 5.32 997849 awning b6a36b kind restaurant
+shop 32.13 5.32 997849 awning b6a36b kind restaurant
+roof mansard 3.65
+
+# Rounded stone corner with an arched upper window and steep turret, tree hides the lower floors, ground partly guessed.
+front 780.604 1597.008
+wall ashlar d1c5b2
+ground 3.05
+floors 5 6.35 4.45 3.55 3.85 2.46
+row * at 0.81x0.58 2.83x1.96 4.89x0.58 width 1.96 height 2.45 sill 0.24 frame moulded joinery e8e1d6 panes yes balcony single only 2 pattern scrolls
+row 1 height 3.98 sill 0.28 head low balcony rail only 2
+row 2 height 2.85 sill 0.22
+row 3 height 2.35 sill 0.23
+row 4 height 2.56 sill 0.22 balcony single only 2 pattern stone
+row 5 height 2.08 sill 0.12 head round above arch balcony rail only 2 pattern scrolls
+clear
+grooves rows 0 1
+courses none
+course 2.95 0.23 d9cebc
+course 9.35 0.23 cdc0ab
+course 17.4 0.19 cdc0ab
+cornice yes
+crown turret at 2.91 width 5.56
+dormers none
+shop 2.93 5.50 bbb4a7 surround stone kind bank
+roof mansard 3.65

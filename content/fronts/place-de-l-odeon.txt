@@ -1,0 +1,153 @@
+# Place de l'Odéon. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Five-bay limestone shopfront with ivory awnings, pale shutters and five square mansard dormers.
+front 1440.423 699.134
+wall ashlar d8c8b4
+ground 4.32
+floors 4 2.87 3.54 3.45 4.84
+row * at 1.2 4.1 7.02 9.92 12.82 width 1.4 height 2.48 sill 0.41 shutters open e9e8dd joinery ece9de balcony rail pattern geometric
+row 1 width 1.44 height 1.67 sill 0.25 head round shutters none balcony none above key frame stone
+row 2 height 2.35 sill 0.61 pattern bars
+row 3 height 2.58 sill 0.36
+row 4 height 2.36 sill 0.48
+clear
+base 0.42 cbbca7
+grooves rows 0 1
+courses none
+course 7.14 0.28 d6c6af
+course 7.95 0.14 dfcfba
+course 17.28 0.15 d7c5af
+cornice yes
+corners no
+dormers square width 1.51 at 1.2 4.1 7.02 9.92 12.82
+shop 2.03 2.76 343433 awning f2e9da surround stone kind boutique
+shop 5.13 2.86 343433 awning f2e9da surround stone kind boutique
+shop 8.52 1.76 343433 awning f2e9da surround stone kind boutique
+shop 11.01 2.70 343433 awning f2e9da surround stone kind boutique
+shop 13.62 1.87 343433 awning f2e9da surround stone kind boutique
+roof mansard 3.15
+
+# Broad blue restaurant frontage beneath an advertising wrap. Upper windows and ground partly guessed.
+front 1459.423 681.612
+eaves 5.30
+wall ashlar d9c9b8
+ground 4.65
+floors 4 4.65 5.6 6.05 6.39
+row * at 1.65 5.95 10.25 14.15 width 1.82 height 3.48 sill 1.45 shutters open e3e4df joinery eae8df balcony rail pattern scrolls
+row 1 at 1.25x2.05 5.95x1.8 10.5x2.05 14.35x1.8 width 1.75 height 2.65 sill 0.6 head low shutters none balcony none frame stone above key
+row 2 height 4.05 sill 0.95 balcony rail pattern stone
+row 3 height 3.5 sill 1.5
+row 4 height 3.35 sill 1.65
+grooves
+courses none
+course 4.55 0.18 cbbba9
+course 9.25 0.3 d7c8b7
+cornice yes
+corners no
+clear
+dormers none
+shop 1.61 3.12 274b63 awning 365d75 kind restaurant
+shop 4.92 3.12 274b63 awning 365d75 kind restaurant
+shop 8.75 1.74 274b63 awning 365d75 kind restaurant
+shop 11.04 2.47 274b63 awning 365d75 kind restaurant
+shop 14.07 3.22 274b63 awning 365d75 kind restaurant
+roof zinc
+
+# Five-bay limestone end elevation with arched mezzanine lights and iron window guards. A removal van hides the street openings, ground partly guessed.
+front 1487.178 681.587
+eaves -1.35
+wall ashlar e0d6c5
+ground 4.88
+floors 4 2.99 3.83 3.82 4.66
+row * at 2.35 5.05 7.75 10.47 13.19 width 1.34 height 2.69 sill 0.15 frame none joinery 929994 shutters none
+row 1 at 2.35x1.22 5.05x1.35 7.75x1.22 10.47x1.35 13.19x1.22 height 1.40 sill 0.04 head round above key bars yes joinery 797e79
+row 2 height 2.84 balcony rail pattern bars
+row 3 height 2.69 balcony rail pattern scrolls
+row 4 height 2.04 sill 0.58 balcony rail pattern bars
+clear
+row 0 at 2.35x2.08 5.05x1.35 10.47x1.35 13.19x2.08 width 1.35 height 2.86 sill 1.08 joinery 858578
+base 0.68 bbb09e
+panel 0 15.52 0.68 7.52 ashlar d2c5b0
+grooves
+courses none
+course 4.39 0.16 d3c7b4
+course 7.38 0.29 d5cab9
+course 7.92 0.15 d9cebb
+cornice yes
+corners no
+dormers square width 1.53 at 2.35 5.05 7.75 10.47 13.19
+gate 7.75 2.18 4.07 straight 696e6b
+roof mansard 2.25
+
+# Five-bay limestone frontage with arched mezzanine windows, pale louvred shutters and a continuous bookshop. Ground partly guessed behind cars.
+front 1506.056 698.371
+wall ashlar dfcfb7
+ground 4.68
+floors 4 2.65 3.76 3.75 5.37
+row * at 3.51 6.24 8.89 11.53 14.19 width 1.22 height 2.52 sill 0.85 joinery eae8df shutters open dce0d5 balcony rail pattern scrolls
+row 1 at 3.73 6.43 9.13 11.78 14.34x1.30 width 1.46 height 1.66 sill 0.18 shutters none balcony none head round
+row 2 height 2.58 sill 0.44
+row 3 height 2.48 sill 0.79
+row 4 height 2.18 sill 0.44
+courses none
+grooves rows 1 1
+course 4.68 0.2
+course 7.33 0.16
+course 7.94 0.16
+cornice yes
+relief frieze along 0.15 14.87 19.05 width 0.28
+clear
+dormers square width 1.29 at 3.39 6.14 8.84 11.52 14.14
+shop 1.38 2.67 89999b kind books
+shop 4.21 2.60 89999b kind books
+shop 6.59 1.79 89999b kind books
+shop 9.55 1.96 89999b kind books
+shop 11.86 2.26 89999b kind books
+shop 14.07 1.79 89999b kind books
+roof mansard
+
+# Monumental limestone theatre entrance with eight columns, seven arched gates and a blind attic above the portico.
+front 1473.450 716.030
+eaves 1.96
+wall ashlar d8cebc
+base 2.32 bfb6a7
+ground 6.35
+floors 2 6.53 4.52
+dormers none
+courses none
+cornice yes
+corners no
+grooves
+row * at 1.94 5.98 11.31 13.71 16.11 21.26 25.03 width 1.11 height 1.93 sill 0.79 frame stone above key joinery a2a8a1 panes yes shutters none balcony none
+row 2 empty
+clear
+pilaster 3.87 0.88 2.35 10.52
+pilaster 7.38 0.82 2.35 10.52
+pilaster 9.56 0.88 2.35 10.52
+pilaster 12.51 0.70 2.35 10.52
+pilaster 14.91 0.70 2.35 10.52
+pilaster 17.94 0.88 2.35 10.52
+pilaster 19.86 0.82 2.35 10.52
+pilaster 23.43 0.88 2.35 10.52
+course 3.15 0.15
+course 6.32 0.15
+course 7.02 0.16
+course 9.49 0.14
+course 9.83 0.16
+course 10.43 0.22
+relief frieze along 3.32 23.98 11.14 width 0.56
+course 11.69 0.16
+course 12.18 0.24
+course 13.02 0.17
+course 13.91 0.15
+relief frieze along 0.12 27.18 14.44 width 0.30
+course 14.80 0.18
+crown pediment at 13.65 width 4.15
+gate 1.94 1.76 5.96 round 33342f
+gate 5.98 1.73 5.96 round 33342f
+gate 11.31 1.58 5.96 round 33342f
+gate 13.71 1.58 5.96 round 33342f
+gate 16.11 1.58 5.96 round 33342f
+gate 21.26 1.73 5.96 round 33342f
+gate 25.03 1.76 5.96 round 33342f
+roof zinc 1.5

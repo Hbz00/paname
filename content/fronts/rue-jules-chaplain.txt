@@ -1,0 +1,24 @@
+# Rue Jules Chaplain. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cream corner building with three narrow window axes and a railed roof terrace. Delivery truck hides the shops, ground partly guessed.
+front 827.178 1494.390
+wall plaster e8e1d4
+ground 4.25
+floors 4 3.18 3.23 3.23 3.35
+row * at 2.9 6.05 9.2 width 1.02 height 2.05 sill 0.2 frame flat joinery e9e4da balcony rail pattern scrolls
+row 1 height 2.12
+row 2 above flat frame moulded height 2.15
+row 3 height 1.98
+row 4 height 1.85
+clear
+grooves rows 0 1
+courses none
+course 4.25 0.17
+course 7.5 0.22
+course 10.8 0.16
+course 14.1 0.16
+cornice yes
+dormers none
+shop 3.60 6.51 393735 surround stone kind vacant
+shop 9.35 4.71 302b29 kind brasserie
+roof flat 0.85

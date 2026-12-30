@@ -1,0 +1,284 @@
+# Rue Mignon. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow cut corner with a single ornate axis, wraparound balconies and an awning over the shop entrance.
+front 1676.013 473.594
+wall ashlar d8cbbb
+ground 4.95
+floors 5 3.1 3.85 3.1 3.45 2.67
+row * at 1.54 width 1.26 height 2.35 sill 0.12 frame moulded above key shutters folding ddd8c9 joinery e8e4d9 balcony single pattern scrolls
+row 1 height 1.95 sill 0.18 balcony rail
+row 2 height 2.68 balcony running pattern scrolls
+row 3 height 2.26 balcony rail
+row 4 height 2.42
+row 5 height 1.92 sill 0.1 frame flat above key balcony running pattern scrolls
+clear
+grooves rows 0 2
+courses bands
+course 4.91 0.22 948477
+course 8.05 0.24 c4b5a2
+course 11.9 0.23 cbbca9
+pilaster 0.23 0.42 5.1 18.3
+pilaster 2.85 0.42 5.1 18.3
+relief cartouche at 1.54 11.95 width 0.58
+relief console along 0.25 2.83 18.42 width 0.38
+cornice yes
+setback 1.25
+dormers none
+shop 1.54 1.56 20333b awning 55565b kind fashion
+roof zinc
+
+# Ornate limestone corner house with four axes and a short return balcony. Cars obscure the shop bases.
+front 1680.390 467.400
+wall ashlar d8cbbb
+ground 4.95
+floors 5 3.1 3.85 3.1 3.45 2.67
+row * at 2.16 5.62 7.88 11.03 width 1.34 height 2.35 sill 0.12 frame moulded above key shutters folding ddd8c9 joinery e8e4d9 balcony single pattern scrolls
+row 1 height 1.95 sill 0.18 balcony rail
+row 2 height 2.68 balcony running 0.00 4.25 pattern scrolls
+row 3 height 2.26 balcony rail
+row 4 height 2.42
+row 5 height 1.92 sill 0.1 frame flat above none balcony running pattern scrolls
+clear
+grooves rows 0 2
+courses bands
+course 4.91 0.22 948477
+course 8.05 0.24 c4b5a2
+course 11.9 0.23 cbbca9
+pilaster 0.35 0.52 5.1 18.3
+pilaster 4.05 0.57 5.1 18.3
+pilaster 9.47 0.57 5.1 18.3
+pilaster 12.36 0.48 5.1 18.3
+relief console along 0.35 12.4 18.42 width 0.4
+relief cartouche at 5.62 7.64 width 0.78
+relief cartouche at 7.88 7.64 width 0.78
+cornice yes
+setback 1.25
+dormers none
+shop 2.18 2.68 202f35 kind fashion
+shop 6.69 4.20 172b36 kind fashion
+shop 11.17 2.42 494440 kind vacant
+roof zinc
+
+# Ornate limestone return with two crowned bays, narrow intermediate lights and a triple window group. Ground partly guessed behind vans.
+front 1689.593 449.336
+wall ashlar d9cfbe
+ground 4.72
+floors 4 3.35 3.68 3.45 4.84
+row * at 2.7 5.65x1.38 9.28 11.18x0.73 13.35 17.22x1.38 20.35x0.67 21.35x0.67 22.35x0.67 25.15 width 1.24 height 2.36 sill 0.17 frame moulded above key joinery e9e5dc shutters folding e3dfd6 balcony rail only 1 2 3 5 6 7 8 9 10 pattern scrolls
+row 1 at 2.7 5.86x1.38 9.28 11.18x0.73 13.35 17.22x1.38 20.35x0.67 21.35x0.67 22.35x0.67 25.15 height 2.11 sill 0.1 head low
+row 2 height 2.57 sill 0.14 balcony running 24.10 27.65 pattern stone
+row 3 height 2.34 sill 0.14 balcony single only 1 2 3 5 6 10 pattern scrolls
+row 4 height 2.18 sill 0.15 head low balcony single only 1 2 3 5 6 10 pattern scrolls
+bay 5.65 width 3.68 depth 0.65 rows 2 4 stone
+bay 17.22 width 3.68 depth 0.65 rows 2 4 stone
+grooves rows 1 1
+courses none
+cornice yes
+corners no
+base 0.65 b9b09f
+course 4.72 0.2 c9bfad
+course 8.07 0.23 cfc3af
+course 17.5 0.17 d0c5b2
+pipe 0.72
+clear
+row 0 at 2.22x2.58 9.12x2.35 13.25x2.35 16.4x1.75 21.34x2.55 25.52x3.05 width 2.4 height 2.12 sill 1.61 window ribbon frame flat joinery b4b5a8 panes yes
+vents
+relief cartouche at 5.65 18.55 width 1.05
+relief cartouche at 17.22 18.55 width 1.05
+relief frieze along 0.5 27.2 17.48 width 1.3
+dormers gable
+crown pediment at 5.65 width 3.68
+crown pediment at 17.22 width 3.68
+door 5.78 1.18 3.82 straight 777b77
+door 11.17 1.62 3.82 straight 555955
+door 18.04 1.36 3.82 straight 777b77
+roof mansard 4.3
+
+# Elaborate single-axis cut corner with a sculpted dormer, stone balcony and glazed commercial entrance.
+front 1694.266 435.055
+wall ashlar d9cfbe
+ground 4.72
+floors 4 3.35 3.68 3.45 4.84
+row * at 2.51 width 2.02 height 2.52 sill 0.14 frame moulded above key joinery e9e5dc shutters folding e3dfd6 balcony single pattern scrolls
+row 1 width 1.86 height 2.12 head low balcony rail pattern scrolls
+row 2 height 2.65 balcony running pattern stone
+row 3 height 2.42 balcony single pattern scrolls
+row 4 height 2.35 head low balcony single pattern scrolls
+grooves rows 1 1
+courses none
+cornice yes
+corners yes
+base 0.6 b9b09f
+course 4.72 0.2 c9bfad
+course 8.07 0.23 cfc3af
+course 17.5 0.17 d0c5b2
+clear
+relief cartouche at 0.86 5.85 width 0.58
+relief cartouche at 4.16 5.85 width 0.58
+relief mask at 2.51 7.35 width 0.58
+relief cartouche at 2.51 18.55 width 1.08
+relief garland along 0.65 4.37 18.02 width 0.95
+dormers round
+crown pediment at 2.51 width 3.9
+shop 2.51 3.11 777b75 surround stone kind pharmacy
+roof mansard 4.3
+
+# Narrow cut corner of the limestone bank, with one decorated axis and two wrapping balconies.
+front 1687.374 477.701
+wall ashlar e1d5c2
+ground 4.25
+floors 5 3.35 3.85 3.65 3.45 2.76
+row * grid 1 width 1.15 height 2.15 sill 0.65 frame moulded joinery e9e6dc shutters folding e4e1d6
+row 1 width 1.65 height 2.15 sill 0.23 frame flat shutters none
+row 2 height 2.02 sill 0.24 balcony running pattern scrolls
+row 3 height 1.62 sill 0.94 head low above arch
+row 4 height 1.55 sill 0.87 above flat
+row 5 height 1.9 sill 0.15 balcony running pattern scrolls frame flat
+clear
+base 0.57 b4aa9d
+grooves rows 0 3
+courses thin
+course 4.22 0.16
+course 7.55 0.24
+course 14.99 0.2
+course 18.47 0.31
+pilaster 0.62 0.17 7.75 14.95
+pilaster 2.56 0.17 7.75 14.95
+relief console at 0.62 14.77 width 0.28
+relief console at 2.56 14.77 width 0.28
+relief frieze along 0.1 3.08 18.25 width 0.32
+cornice yes
+dormers none
+shop 1.59 3.12 285375 surround stone kind bank
+roof mansard 2.1
+
+# Five-axis limestone bank frontage with paired central balconies and a projecting corner balcony. Ground partly guessed behind van.
+front 1690.085 469.878
+wall ashlar e1d5c2
+ground 4.25
+floors 5 3.35 3.85 3.65 3.45 2.76
+row * at 1.56 4.51 7.31 9.18 12.47 width 1.25 height 2.4 sill 0.31 frame moulded joinery e9e6dc shutters folding e4e1d6 balcony single pattern scrolls
+row 1 at 1.55x1.14 4.03x2.48 7.27x1.41 9.04x1.17 10.37x0.86 12.58x1.75 height 2.09 sill 0.16 frame flat shutters none balcony none
+row 2 height 2.39 sill 0.15 balcony running 11.38 14.26 pattern scrolls
+row 3 head low height 2.38 sill 0.32
+row 4 height 1.94 sill 0.24 balcony single pattern scrolls
+row 5 height 1.9 sill 0.15 balcony running pattern bars frame flat
+clear
+base 0.57 b4aa9d
+grooves rows 0 3
+courses thin
+course 4.22 0.16
+course 7.55 0.24
+course 14.99 0.2
+course 18.47 0.31
+pilaster 0.62 0.15 7.79 14.92
+pilaster 2.51 0.15 7.79 14.92
+pilaster 3.58 0.15 7.79 14.92
+pilaster 5.42 0.15 7.79 14.92
+pilaster 6.39 0.15 7.79 14.92
+pilaster 8.24 0.15 7.79 14.92
+pilaster 10.13 0.15 7.79 14.92
+relief frieze along 0.2 14.06 18.25 width 0.32
+pipe 0.08
+pipe 11.21
+cornice yes
+dormers none
+shop 3.80 6.83 285375 surround stone kind bank
+shop 10.64 6.83 285375 surround stone kind bank
+roof mansard 2.1
+
+# Pale horizontally ruled facade with two tall window axes and a glass-block entrance floor. Top windows partly cropped.
+front 1694.853 460.654
+wall plaster ddd8ce
+ground 3.45
+floors 4 3.31 3.27 2.58 2.37
+row * at 1.55 4.82 width 1.55 height 2.21 sill 0.22 frame moulded joinery e9e6dd panes yes balcony rail pattern geometric
+row 1 width 1.62 height 2.27 shutters folding d8d5cb
+row 2 height 2.04 pattern rings
+row 3 width 1.43 height 1.75 sill 0.28 balcony none
+row 4 width 1.38 height 1.63 sill 0.19
+courses none
+grooves rows 1 4
+course 3.4 0.15 c8c1b4
+course 6.85 0.24 d0c9bd
+course 10.2 0.25 d0c9bd
+course 12.85 0.25 d0c9bd
+corners no
+clear
+row 0 at 0.44x0.84 4.59x2.59 width 2.59 height 2.06 sill 0.75 window studio joinery a9aaa0 panes yes
+base 0.69 bcb5a8
+pipe 6.36
+door 1.94 2.05 3.01 straight 343b3c
+
+# Broad pale stone house with four unevenly spaced axes, two dark shopfronts and an arched red carriage entrance.
+front 1699.270 452.004
+eaves -2.67
+wall ashlar ddd6c8
+ground 4.31
+floors 3 4.17 3.57 3.77
+row * at 1.42x1.14 3.67 6.84 10.02 width 1.53 height 2.91 sill 0.21 frame flat joinery ece9df panes yes balcony rail pattern rings
+row 1 height 2.99 sill 0.22
+row 2 height 2.55 sill 0.15
+row 3 height 1.53 sill 0.16 balcony none
+grooves rows 1 3
+courses none
+course 4.32 0.12 c9c0af
+cornice yes
+corners no
+clear
+pipe 4.57
+pipe 0.08
+dormers square width 1.28 at 1.57 3.91 10.1
+shop 2.51 4.94 41484a kind atelier
+gate 6.80 2.56 4.12 arch 512826 carved
+shop 10.60 3.84 203d35 kind boutique
+roof zinc 4.76
+
+# Weathered plaster house with three axes and an ornamental entrance. Pilaster widths corrected, proof picture missing.
+front 1704.151 442.430
+eaves 1.03
+wall plaster dcd7cc
+ground 4.68
+floors 3 3.12 3.07 3.28
+row * at 2.02 4.63 7.05 width 1.25 height 2.34 sill 0.13 frame none joinery e8e5dc balcony rail pattern scrolls
+row 1 height 2.46 sill 0.05 shutters open e9e8df
+row 2 height 2.25 sill 0.10 balcony single pattern scrolls
+row 3 width 1.24 height 1.48 sill 0.45 balcony none
+courses none
+cornice yes
+corners no
+base 0.92 bfb7a9
+panel 0 8.57 0.92 4.23 ashlar d3c9b8
+course 4.23 0.48 96938b
+pipe 0.16
+pipe 8.15
+clear
+row 0 at 6.98 width 1.23 height 1.89 sill 1.87 bars yes joinery 655e53
+relief cartouche at 2.26 3.59 width 0.74
+dormers round width 1.26 at 2.17 5.8
+door 2.26 0.94 3.07 low 392924
+gate 4.71 2.03 3.61 straight 343b3d
+roof zinc 2.1
+
+# Cream plaster corner house with unequal paired windows. Proof picture unavailable, storey heights adjusted.
+front 1707.695 435.622
+wall plaster e2ded2
+ground 3.15
+floors 4 2.79 2.42 2.26 2.13
+row * at 1.55x0.72 4.94x0.86 width 0.86 height 1.85 sill 0.65 joinery e9e6de frame none balcony rail pattern bars
+row 1 height 1.86 sill 0.59
+row 2 height 1.55 sill 0.55
+row 3 height 1.42 sill 0.47
+row 4 at 2.41 5.08 width 1.87 height 1.19 sill 0.56 window ribbon balcony none
+courses none
+corners no
+cornice yes
+course 3.15 0.13
+course 11.35 0.13
+pipe 6.61
+base 0.7 d2cdc0
+clear
+row 0 at 5.35 width 1.54 height 1.81 sill 0.84 joinery e5e0d5
+dormers none
+door 3.42 1.12 2.39 straight 746451
+roof zinc

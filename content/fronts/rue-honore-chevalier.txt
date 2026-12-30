@@ -1,0 +1,235 @@
+# Rue Honoré Chevalier. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cream plaster residential frontage with six shuttered axes, a pale hair salon and three ground-floor windows. Upper right hidden.
+front 975.825 749.355
+wall plaster e2d8c5
+ground 4.24
+floors 4 3.02 3.41 2.97 2.35
+row * at 1.38 4.20 7.48 9.98 13.12 16.72 width 1.19 height 2.05 sill 0.24 shutters open ece5d9 joinery e7dfd0 frame flat balcony rail only 3 4 5 6 pattern scrolls
+row 1 height 2.03 sill 0.23 above flat
+row 2 height 2.38 sill 0.22 above flat
+row 3 height 2.03 sill 0.26
+row 4 height 1.71 sill 0.24
+clear
+row 0 at 9.98 13.12 16.72 width 1.25 height 2.19 sill 1.12 frame none shutters open e0d8c9 joinery e8dfcf
+base 0.62 c7b9a5
+courses none
+course 4.24 0.18 cdbda5
+course 7.34 0.22 d1c2ad
+course 10.84 0.20 d3c5b1
+course 13.89 0.15 d3c5b1
+cornice yes
+corners no
+pipe 8.54
+pipe 19.14
+shop 4.66 7.90 d9cbb4 surround timber kind hair
+roof zinc
+
+# Pale classical stone frontage with eight shuttered axes and a central carriage entrance. Upper floors blurred and partly hidden.
+front 998.061 745.385
+wall ashlar ded3c0
+ground 4.55
+floors 4 4.01 3.57 3.18 2.81
+row * at 2.33 6.35 9.20 12.02 14.46 16.96 19.72 23.60 width 1.08 height 2.48 sill 0.22 shutters open e6dfd3 joinery e9e2d5 balcony rail pattern scrolls frame flat
+row 1 height 2.55 above flat
+row 2 height 2.14 sill 0.20
+row 3 height 1.94 sill 0.22
+row 4 height 1.65 sill 0.35
+clear
+row 0 at 2.33 6.35 9.20 12.02 16.96 19.72 23.60 width 1.29 height 2.39 sill 1.39 frame stone joinery e5ded0 shutters folding d9d1c4
+base 0.70 c4b6a3
+grooves rows 0 0
+courses thin
+course 4.55 0.24 d1c3af
+course 8.65 0.23 d4c6b3
+course 12.30 0.19 d4c6b3
+course 15.55 0.15 d4c6b3
+cornice yes
+corners yes
+pipe 0.18
+pipe 25.60
+gate 14.46 1.96 3.98 straight 76604b carved
+roof zinc
+
+# Long cream plaster return with shuttered windows and iron guards. Opposite building hides the left part, ground partly guessed.
+front 1017.018 741.995
+wall plaster e9e2d3
+ground 4.18
+floors 4 3.09 3.05 2.97 3.32
+row * at 1.26 4.39 7.52 10.65 width 1.15 height 2.06 sill 0.19 shutters open e5e5d9 joinery f0ede3 frame moulded balcony rail pattern scrolls
+row 1 height 2.13 sill 0.22 above flat
+row 2 height 2.06 sill 0.18 above flat
+row 3 height 1.97 sill 0.18 frame flat pattern rings
+row 4 height 1.76 sill 0.16 frame flat pattern rings
+courses none
+course 4.12 0.18
+course 7.25 0.16
+course 10.32 0.15
+course 13.39 0.19
+course 15.57 0.22
+relief frieze along 0.15 12.54 15.57 width 0.15
+cornice yes
+corners no
+pipe 0.20
+pipe 9.05
+base 0.54 d5c9b6
+clear
+row 0 at 1.26 4.39 7.52 width 1.23 height 1.48 sill 1.68 joinery ded8c9 frame flat panes yes
+dormers none
+shop 10.78 3.21 e4d9c5 awning e8dec8 surround stone kind pastry
+roof zinc 2.85
+
+# Narrow cut corner with four French windows, projecting iron balconies and a glazed shop entrance.
+front 1024.238 739.682
+wall plaster e9e2d3
+ground 4.18
+floors 4 3.09 3.05 2.97 3.32
+row * grid 1 width 1.21 height 2.08 sill 0.18 joinery f0ede3 frame flat shutters none balcony single pattern bars
+row 1 height 2.13 sill 0.20 balcony rail pattern geometric
+row 2 height 2.06 sill 0.18
+row 3 height 1.97 sill 0.18
+row 4 height 1.84 sill 0.16 pattern rings
+courses none
+course 4.12 0.18
+course 7.25 0.16
+course 10.32 0.15
+course 13.39 0.19
+course 15.57 0.22
+relief frieze along 0.10 2.97 15.57 width 0.15
+cornice yes
+corners no
+base 0.54 d5c9b6
+clear
+dormers none
+shop 1.54 1.72 62594b surround stone kind pastry
+roof zinc 2.85
+
+# Golden limestone apartment house with closely spaced ornate iron balconies. Upper floors cropped and ground partly guessed behind scooters.
+front 970.374 760.461
+wall ashlar dcc9aa
+ground 3.66
+floors 5 3.55 3.34 3.26 2.98 2.65
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 1.91 4.13 6.35 8.57 width 1.12 height 2.35 sill 0.26 frame moulded joinery e5dfd1 shutters folding d8ceba balcony single pattern scrolls
+row 1 height 2.23 sill 0.39 head low above key balcony rail
+row 2 height 2.29 sill 0.22 above flat balcony rail
+row 3 height 2.22 sill 0.19 above flat balcony rail
+row 4 height 2.04 sill 0.22 balcony rail
+row 5 height 1.75 sill 0.25 balcony running
+course 3.66 0.24 c9b694
+course 7.21 0.21 d0bd9e
+course 10.55 0.18 d1bf9f
+clear
+base 0.46 b6a48c
+dormers square width 1.16 at 1.91 4.13 6.35 8.57
+shop 4.67 8.83 c5b69d surround stone kind fashion
+roof mansard
+
+# Late nineteenth-century buff brick and stone house with paired central windows. Upper half cropped, ground partly guessed behind cars.
+front 979.900 758.768
+wall pale d5b695
+ground 3.65
+floors 5 2.79 2.79 2.74 2.71 2.92
+row * at 1.52 4.12 5.55 8.14 width 1.22 height 2.08 sill 0.18 frame stone shutters folding d4c6b3 joinery e1d7c7 balcony rail pattern scrolls
+row 1 height 1.98
+row 2 balcony running 3.38 6.42 pattern scrolls above flat
+row 3 height 2.02
+row 4 height 1.94
+row 5 height 1.79
+panel 0 9.99 0 6.56 ashlar cdbca5
+grooves rows 0 1
+courses bands
+course 3.59 0.22 cbb9a1
+course 6.48 0.2 cbb9a1
+corners yes
+cornice yes
+clear
+row 0 at 1.48 8.13 width 2.12 height 2.42 sill 0.31 frame stone shutters folding d6cbbc joinery d8cbb8
+relief cartouche at 4.85 3.19 width 0.73
+pipe 9.81
+door 4.85 1.57 2.85 straight 583b2c carved
+
+# Weathered cream plaster with pale louvred shutters and barred basement lights. Upper wall and roof are cropped.
+front 986.645 757.570
+wall plaster d8c6ae
+ground 3.55
+floors 2 3.25 3.29
+row * at 1.65 width 1.12 height 2.18 sill 0.25 frame none joinery e9e0cf shutters open e4d7c4 balcony none
+clear
+row 0 at 1.65 width 1.25 height 1.86 sill 1.32 frame none joinery e9e0cf shutters open e4d7c4 bars yes
+vents
+base 0.48 b6a58f
+courses none
+course 3.55 0.15 cbb99f
+corners no
+pipe 3.55
+dormers none
+roof zinc
+
+# Old cream plaster with two shuttered axes and basement grilles. Most of the upper wall and roof are cropped.
+front 990.905 753.822
+wall plaster d8c6ae
+ground 3.55
+floors 2 3.25 3.29
+row * at 1.52 4.28 width 1.12 height 2.18 sill 0.25 frame none joinery e9e0cf shutters open e4d7c4 balcony none
+clear
+row 0 at 1.52 4.28 width 1.25 height 1.86 sill 1.32 frame none joinery e9e0cf shutters open e4d7c4 bars yes
+vents
+base 0.48 b6a58f
+courses none
+course 3.55 0.15 cbb99f
+corners no
+pipe 5.85
+dormers none
+roof zinc
+
+# Old pale limestone house with a red carriage gate and barred basement windows. Left end and roof largely hidden, ground partly guessed.
+front 1001.497 751.923
+wall ashlar d4c6b2
+ground 4.10
+floors 2 3.33 3.27
+row * at 0.87 3.55 6.45 10.18 13.13 width 0.96 height 1.91 sill 0.39 joinery e5ded1 panes yes frame none balcony none
+row 1 at 0.87 3.55 6.45x0.94 10.18 13.13
+row 2 height 1.55 sill 0.43
+clear
+row 0 at 0.87 3.55 10.18 13.13 width 0.91 height 1.91 sill 1.30 bars yes blind 2 joinery d8d0c0
+vents
+base 0.96 b9a994
+courses none
+course 4.02 0.22
+course 7.58 0.16
+cornice yes
+corners no
+pilaster 4.77 0.72 0 7.48
+pilaster 8.49 0.82 0 7.48
+pipe 15.04
+gate 6.45 2.53 3.89 straight 713d34
+
+# Cream plaster corner house with blind bays, a recessed upper section and a dark fashion shop.
+front 1017.298 749.079
+wall plaster e7ddce
+ground 3.75
+floors 4 2.99 4.39 3.57 2.99
+row * at 2.8 5.5 8.3 11.25 14.15x0.82 width 1.34 height 2.85 sill 0.35 joinery e8e5db panes yes frame flat balcony rail pattern rings
+row 1 at 2.8x2.65 5.5 8.3 11.25x2.05 14.15x1.12 height 1.72 sill 0.23 head low blind 1 4 balcony rail only 2 3 5 pattern bars
+row 2 height 2.95 sill 0.23 blind 1 4 balcony rail only 2 3 5 pattern rings
+row 3 height 2.5 sill 0.28 blind 1 4 balcony single only 2 3 5 pattern scrolls
+row 4 at 5.55x1.1 13.85x0.93 height 1.65 sill 0.31 frame none balcony rail pattern bars
+clear
+row 0 at 14.15 width 0.62 height 1.23 sill 1.55 bars yes
+base 0.85 bcb3a4
+courses none
+course 6.77 0.22
+course 14.88 0.24
+cornice yes
+corners yes
+pipe 0.12
+pipe 6.65
+panel 7.7 11.25 15.12 17.88 curtain 838c8c
+dormers square width 1.45 at 5.45 13.45
+shop 3.46 4.96 292c2b surround timber kind fashion
+shop 8.65 5.39 292c2b surround timber kind fashion
+roof zinc

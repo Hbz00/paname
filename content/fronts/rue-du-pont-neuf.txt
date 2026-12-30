@@ -1,0 +1,136 @@
+# Rue du Pont Neuf. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Grand limestone store with a sculpted entrance pavilion, projecting glass canopy and long display frontage. Cars obscure the lowest panels, ground partly guessed.
+front 1800.339 -281.697
+eaves -1.50
+wall ashlar e0d7c8
+ground 5.95
+floors 4 4.65 3.5 4.95 3.31
+base 0.95 cdc4b5
+courses none
+cornice yes
+corners no
+grooves rows 0 1
+row * at 2.75x1.55 8.4x4.65 14.1x1.55 20.05 26.55 32.7 38.85 45 51.1 57.25 63.15x1.25 66.05x1.25 width 4.15 height 3.15 sill 0.12 window studio joinery 353937 shutters none balcony rail pattern bars frame stone
+row 1 at 20.05 26.55 32.7 38.85 45 51.1 57.25 64.15 width 4.45 height 2.85 sill 0.18 window ribbon frame none
+row 2 height 3.2 sill 0.1
+row 3 height 2.85 sill 0.08 head low frame moulded above key
+row 4 at 2.75x1.65 8.4x4.7 14.1x1.65 width 1.65 height 2.05 sill 0.18 head straight frame stone balcony running pattern scrolls
+course 5.95 0.15 41433f
+course 9.78 0.18
+course 10.32 0.32
+course 10.65 0.16
+course 14.02 0.18 393c39
+course 18.35 0.22
+course 18.85 0.32
+course 20.82 0.2
+pilaster 0.55 1.05 10.6 21.25
+pilaster 4.15 1.1 10.6 21.25
+pilaster 11.65 1.1 10.6 21.25
+pilaster 16.15 1.15 10.6 21.25
+pilaster 17.2 0.95 10.6 18.35
+pilaster 23.3 1.05 10.6 18.35
+pilaster 29.62 1.05 10.6 18.35
+pilaster 35.77 1.05 10.6 18.35
+pilaster 41.92 1.05 10.6 18.35
+pilaster 48.05 1.05 10.6 18.35
+pilaster 54.17 1.05 10.6 18.35
+pilaster 60.5 1.05 10.6 18.35
+relief garland at 8.4 18.35 width 4.3
+relief cartouche at 2.75 18.35 width 1.35
+relief cartouche at 14.1 18.35 width 1.35
+relief console along 17.2 60.5 18.35 width 0.95
+clear
+dormers round width 1.75 at 19.6 22.2 24.8 27.4 30 32.6 35.2 37.8 40.4 43 45.6 48.2 50.8 53.4 56 58.6
+crown pediment at 8.4 width 10.2
+gate 2.75 2.45 5.1 straight 292b29
+door 8.40 5.65 5.1 straight 48332b canopy
+gate 14.10 2.55 5.1 straight 302d29
+door 20.05 2.15 3.95 straight 272826
+door 26.55 2.15 3.95 straight 272826
+shop 32.70 4.41 343331 kind fashion
+gate 38.85 4.35 4.15 straight 302f2d
+shop 45.00 4.41 343331 kind fashion
+shop 51.10 4.41 343331 kind fashion
+shop 57.25 4.41 343331 kind fashion
+gate 64.15 4.35 4.55 straight 393936
+roof mansard 3.5
+
+# Art Nouveau department store with iron framing and floral ceramic bands. Tree hides the left bays, ground partly guessed.
+front 1775.544 -317.808
+wall curtain 929b96
+ground 5.05
+floors 5 2.65 3.25 3.2 3.15 3.96
+courses none
+cornice yes
+corners no
+row * at 1.75x3.32 6.2x3.52 10.98 15.6 20.18 24.98x3.72 width 4.05 height 2.28 sill 0.72 window ribbon frame flat joinery 929c98 shutters none balcony none
+row 1 height 2.13 sill 0.12
+row 2 height 2.3 sill 0.82
+row 3 height 2.3 sill 0.79
+row 4 height 2.21 sill 0.25
+row 5 at 1.78x1.85 6.43x1.85 9.65 10.73 11.81 12.89 14.04 15.12 16.2 17.28 18.43 19.51 20.59 21.67 24.83x1.85 width 0.87 height 1.23 sill 2.42 window normal frame moulded head low
+course 4.68 0.43 919b96
+course 7.66 0.19 87928e
+course 8.52 0.11 929b91
+course 10.95 0.12 818d87
+course 14.14 0.12 818d87
+course 17.24 0.23 919d97
+course 19.65 0.18 929c96
+course 20.92 0.28 89958e
+pilaster 3.91 0.77 5.1 17.27
+pilaster 8.49 0.84 7.65 21.22
+pilaster 13.29 0.24 7.65 17.28
+pilaster 17.91 0.24 7.65 17.28
+pilaster 27.39 0.77 5.1 17.27
+relief garland along 0.12 27.68 8.15 width 0.69
+relief garland along 9.19 22.02 18.74 width 0.94
+clear
+dormers square width 1.28 at 2.05 6.7 24.63
+door 1.72 3.10 3.45 straight 66665b
+shop 4.41 2.16 716d60 surround timber kind fashion
+shop 7.07 2.79 716d60 surround timber kind fashion
+shop 11.09 5.15 716d60 surround timber kind fashion
+door 15.60 3.77 3.47 straight 66665b
+shop 19.61 4.12 716d60 surround timber kind fashion
+shop 24.20 4.47 716d60 surround timber kind fashion
+door 27.14 1.30 3.45 straight 66665b
+roof mansard 2.35
+
+# Art Deco department store with a tall glazed central gable, bronze mullions and a continuous canopy. Trees obscure the ornate metal-framed wing and entrances, ground partly guessed.
+front 1763.089 -291.829
+wall ashlar d4cabc
+ground 4.72
+floors 7 3.6 2.94 3.01 3.17 3.01 3.18 3.07
+courses none
+corners no
+cornice no
+base 0.34 b3ada0
+row * at 2.62x2.89 5.7x1.05 8.65x1.9 11.31x3.06 14.1x1.88 16.73x1.05 19.8x2.89 24.15x1.05 27.86x3.89 width 2.85 height 2.6 sill 0.1 window studio frame none joinery 38423b panes yes balcony none
+row 1 height 2.34 sill 0.32
+row 2 height 2.63 sill 0.07
+row 3 height 2.64 sill 0.13
+row 4 height 2.71 sill 0.15
+row 5 at 2.62x2.89 5.7x1.05 8.65x1.9 11.31x3.06 14.1x1.88 16.73x1.05 19.8x2.89 27.91x2.05 height 2.56 sill 0.12
+row 6 at 2.62x2.89 8.65x1.9 11.31x3.06 14.1x1.88 19.8x2.89 height 2.98 sill 0.12
+row 7 at 11.31 width 3.42 height 2.34 sill 0.06
+clear
+course 4.71 0.2 4e5147
+course 5.95 0.23 9caca4
+course 7.87 0.47 ded6c7
+pilaster 0.4 0.58 7.4 26.1
+pilaster 4.67 0.73 7.4 25.96
+pilaster 6.79 0.74 7.4 26.25
+pilaster 15.78 0.74 7.4 26.25
+pilaster 17.72 0.68 7.4 25.96
+pilaster 22.27 0.79 7.4 26.12
+relief frieze along 23.25 29.81 11.36 width 0.48
+relief frieze along 23.25 29.81 14.33 width 0.46
+crown gable at 11.31 width 8.76
+dormers none
+shop 3.87 7.51 29312e surround stone kind fashion
+shop 11.42 7.51 29312e surround stone kind fashion
+shop 18.97 7.51 29312e surround stone kind fashion
+shop 24.20 1.63 704a36 surround stone kind fashion
+shop 27.48 4.55 704a36 surround stone kind fashion
+roof flat 0.55

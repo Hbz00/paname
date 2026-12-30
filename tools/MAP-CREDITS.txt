@@ -1,0 +1,12 @@
+The layout of the real-size district (town.plan) is made from data of
+  the City of Paris, opendata.paris.fr: streets, pavements, trees, lamps, street furniture and house numbers (addresses.txt)
+  Apur (Atelier parisien d'urbanisme), carto2.apur.org: outlines and ages of houses (EMPRISE_BATIE_PARIS), kinds of shops (BDCOM 2020; no names are used)
+both under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+The map of the whole 6th arrondissement also uses data of
+  IGN (Institut national de l'information géographique et forestière), BD TOPO and RGE ALTI, December 2026: heights of buildings, terrain, walls, water and green spaces
+under the Licence Ouverte / Open Licence 2.0 (Etalab), https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+The data was simplified, joined and written in the format of this game. The fronts of the houses were measured by eye from open street photographs on Panoramax (panoramax.fr), by the City of Paris (Licence Ouverte 2.0) and by contributors (CC BY-SA 4.0). None of the photographs is in the game. Roofs, yards, shop names and everything inside are invented.
+
+The map file is a database derived from the ones above. It is offered to everyone under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+You find it inside the game (Contents/Resources/town.plan) and, with a text file that describes its format and every source, beside the game's downloads (release data-1: sixth-1.plan, sixth-1.txt).
+The rest of the game is not part of that database.

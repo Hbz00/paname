@@ -1,0 +1,95 @@
+# Rue Perronet. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow pale plaster house with four rows of paired windows and a steep dormered roof. Ground partly guessed behind cars.
+front 872.379 98.145
+wall plaster dcd9cf
+ground 4.84
+floors 4 2.97 2.95 3.01 3.22
+row * at 2.43 4.68 width 1.43 height 2.05 sill 0.32 frame none joinery e4e2d9 balcony rail pattern geometric
+row 1 height 2.12 above flat
+row 4 height 2.17
+courses none
+corners no
+cornice yes
+pipe 0.24
+course 4.84 0.15 c9c4b8
+clear
+dormers square width 1.48 at 2.43 4.68
+shop 2.88 5.58 d2ccc0 awning c8c4ba kind vacant
+roof mansard 4.8
+
+# Smooth ivory plaster house with three window axes, slender iron guards and a broad blank stretch towards the rounded corner.
+front 883.034 105.055
+wall plaster e4e1d6
+ground 4.03
+floors 4 3.20 3.32 3.21 2.69
+row * at 4.10 8.42 12.81 width 1.72 height 2.44 sill 0.09 joinery 777a73 balcony rail pattern rings frame none
+row 2 height 2.32 sill 0.11
+row 3 height 1.98 sill 0.11
+row 4 height 1.48 sill 0.15
+courses none
+course 4.03 0.17
+course 7.31 0.12
+course 10.71 0.12
+course 14.00 0.12
+cornice yes
+corners no
+base 0.62 d6d4ca
+clear
+row 0 at 4.36 8.62 13.15 width 1.54 height 2.68 sill 0.16 joinery 686b66 panes no
+dormers none
+roof zinc 0.8
+
+# Narrow pale plaster frontage with two bays and dark green guards. Oblique view and uncertain party lines.
+front 865.647 103.055
+wall plaster e5e1d7
+ground 4.56
+floors 3 3.76 3.03 2.93
+row * at 1.12 3.77 width 1.13 height 2.14 sill 0.31 frame none joinery e4dfd2 balcony rail pattern bars
+row 1 height 2.71 sill 0.35
+row 3 height 1.93 sill 0.32
+courses bands
+cornice yes
+corners no
+pipe 0.13
+clear
+row 0 at 1.12 3.77 width 1.25 height 2.68 sill 1.32 frame flat joinery e3ded0
+vents
+grooves rows 0 0
+dormers square width 1.10 count 2
+roof zinc
+
+# Rounded white plaster frontage with broad glazing and delicate iron guards. The oblique view hides much of the frontage, ground partly guessed.
+front 881.442 112.788
+wall plaster e9e6dd
+ground 4.6
+floors 3 3.06 3.25 3.62
+courses none
+cornice yes
+corners no
+base 0.42 d5d3cd
+row * at 3.42 width 3.25 height 2.65 sill 0.25 window ribbon frame flat joinery 747570 balcony rail pattern rings
+clear
+course 4.6 0.18 e0ded6
+course 7.83 0.22 d8d5ca
+course 11.28 0.2 d8d5ca
+dormers none
+shop 3.67 2.94 545551 kind gallery
+roof zinc
+
+# White plaster restaurant house with two tall glazed bays and simple iron window guards. Ground partly guessed behind the shrub and bicycles.
+front 886.379 115.624
+wall plaster ece9e2
+ground 3.85
+floors 1 2.25
+courses none
+corners no
+cornice yes
+base 0.55 d5d0c6
+row * at 1.68 4.42 width 1.43 height 2.18 sill 0.20 frame none joinery 777873 balcony rail pattern rings
+clear
+row 0 at 1.68x1.48 4.42x2.03 width 1.48 height 2.64 sill 0.62 frame none joinery 777873
+course 3.85 0.15 e2dfd6
+dormers none
+roof zinc 1.85
+row 1 height 1.68 sill 0.19

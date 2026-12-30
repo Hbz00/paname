@@ -1,0 +1,94 @@
+# Place Edmond Rostand. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cream limestone boulevard house with four window axes and a sage-green pastry café. Trees obscure much of the upper facade, ground partly guessed.
+front 1596.591 945.920
+eaves 2.22
+wall ashlar e0d2b9
+ground 5.15
+floors 5 4.1 4.18 3.63 3.78 2.22
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 0.99 4.31 8.1 11.37 width 1.32 height 2.62 sill 0.25 frame moulded joinery ece6d9 shutters folding e6e0d3 balcony rail pattern scrolls
+row 1 height 2.62 sill 0.22
+row 2 height 2.69 sill 0.12 balcony running
+row 3 height 2.42 sill 0.18 above triangle
+row 4 height 2.23 sill 0.2
+row 5 height 1.73 sill 0.12 balcony running
+course 5.13 0.18
+course 9.15 0.22
+course 13.36 0.19
+course 16.64 0.18
+course 20.78 0.29
+relief frieze along 0.25 12.95 8.28 width 0.34
+relief console along 0.25 12.95 9.02 width 0.32
+clear
+setback 0.65
+dormers square width 1.22 at 1.27 4.31 8.1 11.37
+shop 2.38 4.69 9fae91 awning 788a70 kind pastry
+shop 7.09 4.69 9fae91 awning 788a70 kind pastry
+gate 11.37 2.46 4.35 low 70513b carved
+roof mansard 2.55
+
+# Long limestone frontage with a carved entrance and two restaurants, upper storeys largely hidden by trees, ground partly guessed.
+front 1611.904 951.142
+eaves 2.15
+wall ashlar dccfbb
+ground 5.15
+floors 5 3.35 4.55 3.55 3.65 2.31
+row * at 1.55 4.52 6.96 9.35 11.76 14.76 width 1.2 height 2.55 sill 0.12 frame moulded joinery eae7dd shutters folding e4e1d7
+row 1 at 1.55x1.15 4.52 6.96 9.35 11.76 14.76 width 1.25 height 1.8 sill 0.52 frame flat shutters none
+row 2 height 3.32 sill 0.1 balcony running pattern scrolls
+row 3 height 2.62 sill 0.1 balcony running 3.35 12.94 13.62 15.92 pattern scrolls
+row 4 height 2.25 sill 0.1 balcony single pattern scrolls above flat
+row 5 width 1.13 height 1.65 sill 0.08 frame flat shutters none balcony running pattern rings
+clear
+grooves rows 0 1
+corners yes
+cornice yes
+courses thin
+course 5.15 0.15
+course 8.48 0.22
+course 13.02 0.18
+course 20.12 0.28
+relief cartouche at 1.54 4.94 width 0.72
+relief frieze along 0.35 18.8 19.72 width 0.58
+setback 0.65
+dormers none
+gate 1.54 1.75 4.45 low 604333 carved
+shop 5.47 4.70 81766a awning b69d8e kind restaurant
+shop 10.19 4.70 81766a awning b69d8e kind restaurant
+shop 15.95 6.34 302d29 awning 686d53 kind brasserie
+roof zinc 2.3
+
+# Two-bay cut corner with stacked ornamental iron balconies and a brasserie entrance partly behind foliage.
+front 1623.118 953.208
+eaves 2.15
+wall ashlar dccfbb
+ground 5.15
+floors 5 3.35 4.55 3.55 3.65 2.31
+row * at 1.43 3.65 width 1.24 height 2.55 sill 0.12 frame moulded joinery eae7dd shutters folding e4e1d7
+row 1 height 1.8 sill 0.48 frame flat shutters none
+row 2 height 3.32 sill 0.1 balcony running pattern scrolls
+row 3 height 2.62 sill 0.1 balcony running pattern scrolls
+row 4 height 2.25 sill 0.1 balcony running pattern scrolls above flat
+row 5 width 1.13 height 1.65 sill 0.08 frame flat shutters none balcony running pattern rings
+clear
+grooves rows 0 1
+corners yes
+cornice yes
+courses thin
+course 8.48 0.22
+course 13.02 0.18
+course 20.12 0.28
+relief cartouche at 1.43 12.62 width 0.67
+relief cartouche at 3.65 12.62 width 0.67
+relief cartouche at 1.43 16.18 width 0.67
+relief cartouche at 3.65 16.18 width 0.67
+relief cartouche at 1.43 19.42 width 0.78
+relief cartouche at 3.65 19.42 width 0.78
+setback 0.65
+dormers none
+shop 2.37 4.65 302d29 awning 686d53 kind brasserie
+roof zinc 2.3

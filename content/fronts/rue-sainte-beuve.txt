@@ -1,0 +1,292 @@
+# Rue Sainte-Beuve. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Ornate limestone pharmacy corner with continuous iron balconies. Upper storeys are cropped.
+front 773.219 1358.155
+wall ashlar dfcfb4
+ground 5.2
+floors 5 3.9 3.65 3.55 3.4 3.08
+row * grid 1 width 1.48 height 2.62 sill 0.38 frame moulded above flat joinery e9e3d7 shutters folding ded7c9 balcony rail pattern scrolls
+row 1 height 2.53 sill 0.48
+row 2 height 2.88 sill 0.12 balcony running
+row 3 height 2.65 sill 0.24
+row 4 height 2.5 sill 0.28
+row 5 height 2.32 sill 0.12 balcony running
+grooves rows 0 1
+corners yes
+cornice yes
+course 5.2 0.19
+course 12.72 0.18
+relief console along 0.35 3.79 9.05 width 0.42
+clear
+dormers square width 1.32 count 1
+shop 2.07 4.08 d8c7aa surround stone kind pharmacy
+roof mansard
+
+# Tall rusticated limestone corner pharmacy with broad stone piers and heavy balcony consoles. Upper floors cropped, ground partly guessed.
+front 781.206 1353.277
+wall ashlar dfcfb7
+ground 4.10
+floors 6 2.97 3.85 3.25 3.05 2.93 2.63
+row * at 1.92 5.04 8.19 11.33 14.48 width 1.39 height 2.32 sill 0.17 frame moulded joinery e7dfd0 shutters folding d8cebd balcony rail pattern scrolls
+row 1 height 2.25 sill 0.09 frame stone above key
+row 2 height 2.91 sill 0.10 balcony running
+row 3 height 2.46 balcony single above flat
+row 4 height 2.27
+row 5 height 2.16
+row 6 height 2.00 sill 0.10 balcony running
+clear
+base 0.64 a89783
+grooves rows 0 1
+courses bands
+course 4.06 0.19 c9b89e
+course 7.02 0.20 cfbea5
+cornice yes
+shop 5.87 2.33 d9c9b4 surround stone kind pharmacy
+shop 12.56 5.30 d9c9b4 surround stone kind pharmacy
+roof mansard
+
+# Carved limestone apartment house with two shopfronts and a recessed entrance. Diagonal crop hides most upper windows, ground partly guessed.
+front 792.736 1342.602
+wall ashlar d9cbb5
+ground 3.91
+floors 5 4.53 3.18 2.83 2.64 2.00
+courses thin
+cornice yes
+corners no
+grooves rows 0 1
+row * at 1.84 4.78 7.78 10.76 13.69 width 1.43 height 2.22 sill 0.17 frame moulded joinery e7dfd0 shutters folding ddd2bd balcony rail pattern scrolls
+row 1 height 2.34 sill 0.16 frame stone balcony rail
+row 2 height 2.36 sill 0.13 balcony running pattern scrolls
+row 3 height 2.16 sill 0.16 above flat
+row 4 height 2.04 sill 0.14
+row 5 height 1.65 sill 0.10 balcony running pattern scrolls
+clear
+course 3.88 0.19 cbb99e
+course 6.67 0.16 d1c0a6
+course 7.30 0.20 cbb99e
+course 8.39 0.20 d1c0a6
+shop 2.61 4.62 aab8c4 surround timber kind hair
+door 5.78 1.03 2.91 straight 573728 carved
+shop 11.30 7.36 453735 surround timber kind restaurant
+roof zinc
+
+# Cream carved limestone frontage with individual iron balconies and a dark restaurant. The diagonal crop hides the upper storeys, ground partly guessed.
+front 802.641 1333.428
+wall ashlar dfcfb9
+ground 4.65
+floors 5 3.11 2.93 2.73 2.63 2.68
+row * at 1.35 3.98 7.62 10.71 width 1.35 height 2.05 sill 0.28 frame moulded above key shutters folding e4ddd0 joinery e9e3d9 balcony rail pattern scrolls
+row 1 height 2.28 sill 0.18
+row 2 height 2.25 sill 0.12 balcony single pattern scrolls
+row 5 height 1.78 sill 0.18 balcony running pattern scrolls
+grooves rows 1 1
+courses bands
+cornice yes
+course 4.62 0.22
+course 7.86 0.2
+clear
+row 0 at 7.53 10.72 width 2.05 height 2.38 sill 1.36 shutters folding e5ded1 joinery ece6dc frame flat
+vents
+base 0.62 bfb3a1
+dormers square width 1.2 count 4
+shop 2.65 5.22 40332f kind restaurant
+roof mansard
+
+# Rusticated limestone with a long iron balcony and planted shopfront. Upper storeys masked, ground partly guessed.
+front 811.492 1325.290
+wall ashlar e1d2bb
+ground 5.57
+floors 5 2.98 3.05 2.79 2.39 2.10
+row * at 0.78x1.16 4.26 7.81 11.05 width 1.29 height 2.28 sill 0.34 frame stone shutters folding c8beaa joinery e5dfd1 balcony rail pattern scrolls
+row 1 height 1.94 sill 0.23 above key
+row 2 height 2.48 sill 0.17 balcony running pattern scrolls
+row 3 height 2.12
+row 4 height 1.92
+row 5 height 1.76 sill 0.14 balcony running pattern scrolls
+grooves rows 0 1
+courses thin
+course 5.57 0.21
+course 8.55 0.18
+cornice yes
+clear
+pipe 2.49
+shop 1.30 2.52 777474 kind atelier
+shop 5.94 6.51 414136 kind boutique
+door 10.75 1.83 3.53 straight 494337
+roof mansard
+
+# Rusticated limestone over a grey commercial base, with a deep balcony turning the right corner. Upper storeys cropped.
+front 819.860 1317.597
+wall ashlar d8c8ae
+ground 4.20
+floors 4 3.65 3.90 3.75 3.89
+row * at 1.87 5.73 9.52 width 1.24 height 2.36 sill 0.12 frame stone above key joinery e6dfd1 shutters folding cfc4ae balcony rail pattern scrolls
+row 1 height 2.30 sill 0.10
+row 2 balcony running 4.05 10.66 pattern scrolls
+grooves rows 0 1
+courses bands
+course 4.18 0.18
+course 7.82 0.22
+cornice yes
+corners no
+pipe 0.12
+panel 0 10.66 0 4.20 concrete 958678
+clear
+shop 3.83 7.01 84796e surround stone kind atelier
+shop 9.44 2.36 84796e surround stone kind atelier
+
+# Cut limestone corner with one French window per floor and a dark furniture shop. Foliage hides the upper floors.
+front 775.206 1373.562
+wall ashlar ddd4c4
+ground 4.02
+floors 5 3.86 3.76 3.76 4.05 2.98
+row * at 2.07 width 1.39 height 2.45 sill 0.26 frame moulded joinery e9e5dc balcony single pattern scrolls
+row 1 height 2.48 sill 0.22 frame stone above key balcony rail
+row 2 height 2.48 sill 0.12 balcony running pattern scrolls
+row 3 above flat
+row 4 above flat
+row 5 height 1.95 sill 0.12 balcony running pattern scrolls
+grooves rows 1 1
+courses thin
+course 4.02 0.18
+course 7.88 0.22
+cornice yes
+clear
+dormers square width 1.25 count 1
+shop 2.07 4.08 302e30 kind boutique
+roof mansard
+
+# Limestone return with ornate iron balconies and a broad dark furniture shop. Left edge and upper floors obscured, ground partly guessed.
+front 780.446 1367.330
+wall ashlar ddd4c4
+ground 4.02
+floors 5 3.86 3.76 3.76 4.05 2.98
+row * at 1.34 4.17 7.16 9.44 width 1.22 height 2.45 sill 0.26 frame moulded joinery e9e5dc balcony single pattern scrolls
+row 1 height 2.48 sill 0.22 frame stone above key balcony rail
+row 2 height 2.48 sill 0.12 balcony running pattern scrolls
+row 3 above flat
+row 4 above flat
+row 5 height 1.95 sill 0.12 balcony running pattern scrolls
+grooves rows 1 1
+courses thin
+course 4.02 0.18
+course 7.88 0.22
+cornice yes
+clear
+dormers square width 1.18 at 1.34 4.17 7.16 9.44
+shop 3.15 6.21 302e30 kind boutique
+shop 9.39 6.22 302e30 kind boutique
+roof mansard
+
+# Grey limestone hotel with paired windows and iron balconies. Trees and an overlapping photograph hide much of the frontage, ground partly guessed.
+front 789.331 1359.123
+wall ashlar cbc4b7
+ground 4.56
+floors 5 3.25 3.60 3.40 3.25 2.95
+row * at 1.52 4.03 7.35 9.90 width 1.30 height 2.39 sill 0.17 frame moulded joinery e6e1d6 shutters folding d8d4ca balcony single pattern scrolls
+row 1 width 1.14 height 2.12 sill 0.23 frame flat balcony rail
+row 2 height 2.68 sill 0.10 balcony running
+row 3 height 2.46 above flat
+row 4 height 2.31 balcony running
+row 5 height 2.12 sill 0.13
+clear
+grooves rows 1 1
+courses bands
+course 4.50 0.18 bbb4a7
+course 7.76 0.20 c0b9ad
+course 11.35 0.15 c6beb0
+cornice yes
+pipe 0.15
+shop 3.01 5.60 29382f surround stone kind hotel
+shop 8.63 5.60 29382f surround stone kind hotel
+
+# Warm limestone with six bays, ornate ironwork and a dark panelled entrance. Upper floors cropped, ground partly guessed behind cars.
+front 799.114 1350.118
+wall ashlar dfcfb4
+ground 4.42
+floors 5 2.80 3.11 2.96 2.75 2.71
+row * at 1.98 4.35 6.58 8.79 11.07 13.37 width 1.24 height 2.22 sill 0.16 frame moulded joinery e8e0d1 shutters folding d9cfbc balcony rail pattern scrolls
+row 1 height 1.60 sill 0.72 frame stone above key
+row 2 height 2.55 sill 0.10 above triangle balcony running
+row 3 height 2.29 above flat
+row 4 height 2.19 balcony single
+row 5 height 1.96 sill 0.10 balcony running
+clear
+row 0 at 9.25 11.78 14.02 width 1.43 height 1.91 sill 1.44 frame flat shutters folding d8cebc joinery e5ddce
+grooves rows 0 1
+courses bands
+course 4.35 0.20 cbb99e
+course 7.30 0.17 d3c2a5
+relief frieze along 5.38 7.88 4.35 width 0.31
+cornice yes
+pipe 0.18
+dormers square width 1.23
+gate 2.65 4.56 3.67 straight bbb5a9
+door 6.64 1.78 3.96 straight 302d29 carved
+roof mansard
+
+# Carved limestone shop house with five apparent bays and scrolling balcony rails. Distant oblique view, right bays and ground partly guessed.
+front 809.117 1340.912
+wall ashlar d9c9ae
+ground 4.37
+floors 5 2.97 3.18 3.06 2.84 2.50
+row * at 1.58 4.03 6.26 8.50 10.82 width 1.20 height 2.23 sill 0.15 frame moulded joinery e5dece shutters folding d7cdbc balcony rail pattern scrolls
+row 1 height 2.06 sill 0.10 frame stone above key
+row 2 height 2.51 sill 0.10 balcony running
+row 3 height 2.27 above flat balcony single
+row 4 height 2.13 balcony single
+row 5 height 1.95 sill 0.10 balcony running
+clear
+grooves rows 0 1
+courses bands
+course 4.32 0.18 c9b595
+course 7.36 0.18 d0bd9e
+cornice yes
+pipe 0.14
+shop 2.82 5.24 b39368 kind boutique
+door 6.35 1.57 3.45 straight 40332b carved
+shop 9.89 4.45 413a35 kind boutique
+
+# Four-bay pale stone house with a broad iron balcony, restaurant and carved timber entrance. Terrace hides the lower frontage, ground partly guessed.
+front 818.138 1332.604
+wall ashlar e1d3bb
+ground 4.33
+floors 5 3.05 3.10 2.95 2.80 2.57
+row * at 1.87 5.12 7.92 10.83 width 1.20 height 2.25 sill 0.14 frame moulded joinery e7dfd2 shutters folding ddd3c2 balcony single pattern scrolls
+row 1 width 1.16 height 2.08 sill 0.12 frame stone above key balcony rail
+row 2 height 2.49 sill 0.10 balcony running
+row 3 height 2.24 above flat
+row 4 height 2.12
+row 5 height 1.99 sill 0.09 balcony running
+clear
+grooves rows 1 1
+courses bands
+course 4.29 0.18 cdbb9f
+course 7.40 0.19 d5c4a9
+relief frieze along 3.92 6.12 4.29 width 0.32
+cornice yes
+pipe 0.15
+shop 1.92 3.62 c2a77e kind restaurant
+door 5.15 1.55 3.38 straight 74442d carved
+shop 9.20 5.93 3b3531 kind restaurant
+
+# Four-bay cream ashlar corner house with ornate balconies and a grey print shop. Cars and planters obscure the windows, ground partly guessed.
+front 826.957 1324.495
+wall ashlar e3d6bf
+ground 4.56
+floors 5 2.77 3.15 2.98 2.84 2.86
+row * at 2.28 4.61 7.65 9.91 width 1.21 height 2.22 sill 0.15 frame moulded joinery e9e1d3 shutters folding ddd4c3 balcony single pattern scrolls
+row 1 width 1.18 height 1.98 sill 0.10 frame stone above key balcony rail
+row 2 height 2.47 sill 0.10 balcony running
+row 3 height 2.18 above flat
+row 4 height 2.12
+row 5 height 1.98 sill 0.10 balcony running
+clear
+grooves rows 1 1
+courses bands
+course 4.50 0.16 cfbda2
+course 7.42 0.20 d5c4a9
+cornice yes
+pipe 11.48
+shop 5.35 8.36 706961 kind press
+door 10.42 1.40 3.25 straight 403b36

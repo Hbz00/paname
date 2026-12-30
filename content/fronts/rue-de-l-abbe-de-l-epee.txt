@@ -1,0 +1,138 @@
+# Rue de l'Abbe de l'Epee. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Curving limestone return with giant columns and stone balconies. Signs and pedestrians obscure the shopfront, ground partly guessed.
+front 1514.602 1358.794
+wall ashlar d9cbb8
+ground 5.15
+floors 5 3.95 3.55 3.55 4.55 4.04
+row * at 1.55 4.20 width 1.50 height 2.60 sill 0.45 frame moulded above key joinery e8e5db shutters folding e4dfd3 balcony single pattern scrolls
+row 1 height 2.65 sill 0.15 head low balcony rail
+row 2 height 2.65 sill 0.15 balcony running pattern stone
+row 3 height 2.52 sill 0.35
+row 4 height 2.95 sill 0.15 head round above arch
+row 5 height 2.65 sill 0.18 head round above arch balcony running pattern stone
+base 1.45 d6d1c7
+grooves rows 0 1
+courses none
+course 5.05 0.18
+course 9.05 0.27
+course 20.65 0.42
+pilaster 0.18 0.35 9.55 19.55
+pilaster 3.05 0.55 9.55 19.55
+pilaster 5.47 0.34 9.55 19.55
+relief cartouche along 1.55 4.20 12.85 width 0.75
+relief garland along 1.55 4.20 16.85 width 1.15
+cornice yes
+clear
+dormers round
+crown dome at 2.82 width 5.60
+shop 2.82 5.31 c4c2b6 surround stone kind pharmacy
+roof mansard 5.2
+
+# Rounded limestone corner with monumental columns, stone balustrades and a glazed surgery entrance.
+front 1515.611 1362.953
+wall ashlar d9cbb8
+ground 5.15
+floors 5 3.95 3.55 3.55 4.55 4.04
+row * at 1.76 width 1.55 height 2.60 sill 0.45 frame moulded above key joinery e8e5db shutters folding e4dfd3 balcony single pattern scrolls
+row 1 height 2.60 sill 0.12 head low balcony rail
+row 2 height 2.65 sill 0.15 balcony running pattern stone
+row 3 height 2.52 sill 0.35
+row 4 height 2.95 sill 0.15 head round above arch
+row 5 height 2.65 sill 0.18 head round above arch balcony running pattern stone
+base 1.45 d6d1c7
+grooves rows 0 1
+courses none
+course 5.05 0.18
+course 9.05 0.27
+course 20.65 0.42
+pilaster 0.18 0.35 9.55 19.55
+pilaster 3.35 0.35 9.55 19.55
+relief cartouche at 1.76 12.85 width 0.75
+relief garland at 1.76 16.85 width 1.15
+relief mask at 1.76 20.90 width 0.48
+cornice yes
+clear
+dormers round
+crown dome at 1.76 width 3.48
+door 1.76 1.95 4.30 straight e4e1d6
+roof mansard 5.2
+
+# Ornate limestone apartment house with projecting stone bays, carved carriage entrance and long iron balconies.
+front 1531.466 1369.731
+wall ashlar d9cbb8
+ground 5.15
+floors 5 3.95 3.55 3.55 4.55 4.04
+row * at 1.45 4.35 6.85 10.18 14.05 16.55 20.45 23.90 26.65 30.05 width 1.38 height 2.55 sill 0.48 frame moulded above key joinery e8e5db shutters folding e4dfd3 balcony single pattern scrolls
+row 1 height 2.55 sill 0.15 head low balcony rail
+row 2 height 2.55 sill 0.15 balcony running pattern scrolls
+row 3 height 2.48 sill 0.32
+row 4 height 2.85 sill 0.12 head round above arch
+row 5 height 2.55 sill 0.15 head low balcony running pattern scrolls
+base 1.75 d6d1c7
+grooves rows 0 1
+courses none
+course 5.05 0.18
+course 9.05 0.27
+course 20.65 0.42
+cornice yes
+relief cartouche along 1.45 30.05 12.15 width 0.65
+relief garland along 1.45 30.05 15.60 width 0.92
+relief frieze along 0.35 31.00 20.10 width 0.75
+clear
+row 0 at 4.35 6.85 10.18 14.05 16.55 20.10 26.80 28.75 width 1.42 height 2.38 sill 1.80 frame stone above key shutters folding e4dfd3 joinery e1ded5
+vents
+dormers round
+crown dome at 10.18 width 3.65
+crown dome at 20.45 width 3.65
+crown dome at 29.50 width 3.65
+shop 0.96 1.84 b9b7aa surround stone kind pharmacy
+gate 23.85 2.15 4.05 arch 292a28 carved
+door 30.38 1.05 4.05 straight 785b49
+roof mansard 5.2
+
+# Low limestone return with a broad double timber carriage gate, partly obscured by a signal pole.
+front 1516.608 1383.204
+wall ashlar d3c6b2
+ground 3.32
+floors 0
+cornice yes
+courses none
+corners no
+base 0.38 bcb19f
+clear
+row 0 empty
+gate 4.37 6.68 2.58 straight 594239
+roof flat
+
+# Weathered limestone enclosure with three blocked stone-framed openings near the right corner.
+front 1525.311 1379.393
+eaves 1.17
+wall ashlar c8bcaa
+ground 3.7
+floors 0
+clear
+row 0 at 9.58 12.33 14.89 width 1.04 height 1.78 sill 0.70 window blind frame stone above flat
+base 0.28 bbb09f
+courses none
+corners no
+cornice no
+course 3.52 0.16 d1c5b3
+course 3.35 0.09 cfc3b1
+dormers none
+roof flat 0.12
+
+# Plain weathered limestone enclosure with a narrow coping.
+front 1532.810 1384.522
+eaves 1.17
+wall ashlar c8bcaa
+ground 3.7
+floors 0
+clear
+row 0 empty
+courses none
+corners no
+cornice no
+course 3.53 0.16 cfc4b3
+dormers none
+roof flat 0.12

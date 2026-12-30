@@ -1,0 +1,127 @@
+# Rue du Val de Grace. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow plaster return with a café, two barred ground windows and iron balconies beneath the zinc roof.
+front 1416.602 1610.398
+wall plaster d8d0c2
+ground 4.75
+floors 5 3.01 2.96 2.96 2.57 2.26
+row * at 1.28 3.93 6.86 9.96x1.08 width 1.18 height 2.08 sill 0.25 shutters open e5e2d7 joinery ece9e0 frame none balcony rail pattern scrolls
+row 2 height 1.98
+row 3 height 1.98
+row 4 height 1.9 sill 0.12 balcony running pattern bars
+row 5 at 1.28 3.93 6.86 9.96x1.08 height 1.73 sill 0.1 shutters none balcony running 0.00 5.68 pattern bars
+courses thin
+corners no
+cornice yes
+course 4.68 0.18
+course 7.84 0.14
+course 10.86 0.14
+base 0.87 bcb1a1
+clear
+row 0 at 6.86 9.96x1.08 width 1.28 height 2.45 sill 1.31 shutters open d9d6ca joinery e4dfd3 bars yes
+pipe 8.69
+dormers none
+shop 2.38 4.68 625950 awning 485968 kind cafe
+roof zinc 1.35
+
+# Pale plaster residential front in two stepped sections with greenish white louvred shutters and a deep bracketed cornice.
+front 1431.521 1616.892
+wall plaster d9cfc3
+base 1.72 928e88
+ground 5.23
+floors 3 3.47 3.15 4.48
+row * at 3.05 6.45 9.84 13.44 16.79 20.15 width 1.35 height 2.38 sill 0.22 frame none shutters open d9d9ca joinery e6e4dc balcony rail pattern scrolls
+row 1 height 2.42 sill 0.18
+row 2 height 2.04 sill 0.14
+row 3 height 1.97 sill 0.14 balcony rail only 1 4 5 pattern bars
+courses none
+cornice yes
+corners no
+course 1.76 0.17 bcb2a5
+course 5.12 0.18
+course 8.67 0.18
+course 11.91 0.19
+course 15.94 0.34
+relief console along 0.1 21.58 15.94 width 0.19
+pipe 11.11
+clear
+row 0 at 3.05 6.45 9.84 13.44 16.79 20.15 width 1.35 height 2.49 sill 1.82 shutters open d7d6ca joinery deddd4 panes yes bars yes
+vents
+dormers square width 1.48 at 3.05 6.45 9.84 13.44 16.79 20.15
+roof mansard 3.58
+
+# Pale dressed stone house with ornate iron guards, projecting upper balconies and a grey shopfront, roof cropped.
+front 1447.272 1623.749
+eaves 5.00
+wall ashlar d8cbb8
+ground 5.65
+floors 4 4.02 3.98 4.18 5.16
+row * at 1.00 6.85 11.52 width 1.55 height 2.74 sill 0.20 frame moulded joinery e8e6dc shutters folding e4dfd2 balcony rail pattern scrolls
+row 1 height 2.73 sill 0.18 frame stone above key
+row 2 height 2.71 sill 0.25
+row 3 height 2.82 sill 0.22 balcony rail pattern scrolls
+row 4 height 2.88 sill 0.42 balcony single only 2 3 pattern scrolls
+clear
+row 0 at 11.52 width 1.59 height 3.05 sill 1.03 frame stone shutters folding b9ac98 joinery b9ac98
+base 0.35 b4aa9c
+courses bands
+grooves rows 0 1
+course 5.57 0.20
+course 9.54 0.26
+course 13.53 0.23
+course 17.72 0.31
+course 20.05 0.14
+cornice yes
+relief cartouche at 6.86 4.92 width 0.62
+relief console at 10.16 17.77 width 0.42
+relief console at 12.39 17.77 width 0.42
+shop 2.49 4.90 869193 surround timber kind atelier
+door 6.86 2.31 4.45 low 777b79 carved
+roof zinc
+
+# Pale plaster return with widely spaced shuttered windows and three shopfronts. Cars hide the plinth and the uppermost floor is out of view.
+front 1420.666 1622.897
+wall plaster d8d1c7
+ground 5.15
+floors 4 3.35 3.15 3.21 3.03
+row * at 5.56 12.71 19.52 25.60x1.44 width 2.20 height 2.12 sill 0.06 shutters open e9e6da joinery eceae3 frame none balcony rail pattern bars panes yes
+row 1 height 2.18
+row 3 height 1.91
+row 4 at 5.56 12.71 19.52 26.06x1.85 height 1.61 sill 0.23 shutters none balcony none
+courses bands
+cornice yes
+corners no
+pipe 16.03
+clear
+dormers square width 1.52 at 5.56 12.71 19.52 25.60
+door 0.75 1.45 3.48 straight bcb4a4
+shop 5.51 7.19 602e32 kind restaurant
+shop 12.62 6.93 a9aaa5 surround stone kind atelier
+shop 18.90 5.47 343835 awning 862638 kind brasserie
+shop 24.39 5.47 343835 awning 862638 kind brasserie
+roof zinc
+
+# Pale plaster house with green-grey louvred shutters, a broad blue carriage gate and a burgundy wine shop.
+front 1441.376 1631.886
+wall plaster ddd2c4
+ground 4.15
+floors 3 2.88 3.16 2.72
+row * at 0.82x1.44 4.28 8.66 13.06 17.14x1.44 width 1.55 height 2.12 sill 0.32 frame none joinery d9dcd3 shutters open bfc6bd balcony rail pattern geometric
+row 1 height 1.91 sill 0.26
+row 2 height 2.19 sill 0.29
+row 3 height 2.02 sill 0.3 balcony none
+base 0.68 bfb2a1
+courses none
+course 4.05 0.22 d5cbbd
+course 7.03 0.22 d5cbbd
+course 10.28 0.27 d5cbbd
+cornice yes
+corners no
+panel 5.11 11.68 0.68 3.28 ashlar d7c8b4
+clear
+row 0 at 0.82 width 1.44 height 2.36 sill 0.72 joinery 92968e shutters folding 969b92
+dormers none
+door 4.30 1.55 3.26 straight 858982
+gate 8.65 3.62 3.26 straight 526970 carved
+shop 14.72 6.02 642f39 surround timber kind wine
+roof zinc

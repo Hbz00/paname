@@ -1,0 +1,818 @@
+# Rue de la Harpe. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Angled limestone frontage with two shuttered bays, continuous iron balconies and a shoe shop.
+front 1827.986 531.409
+eaves 1.21
+wall ashlar ddd2c0
+ground 4.45
+floors 5 2.89 2.89 2.99 3.28 2.01
+row * at 0.78 2.35 width 0.89 height 2.16 sill 0.12 frame flat above key joinery e5e3da shutters open e7e5dc balcony rail pattern scrolls
+row 1 height 1.64 sill 0.35 shutters none above none balcony none
+row 2 height 2.22 balcony running pattern scrolls
+row 4 height 2.13
+row 5 height 1.72 sill 0.06 shutters none above none balcony running pattern bars
+grooves rows 0 1
+courses bands
+cornice yes
+course 4.45 0.15
+course 10.35 0.16
+course 13.40 0.16
+clear
+dormers square width 0.90 count 2
+shop 1.56 2.96 393a38 kind shoes
+roof zinc 2.5
+
+# Limestone frontage with four shuttered bays, a corner balcony and dark shopfronts. Ground partly guessed.
+front 1832.967 525.991
+eaves 1.21
+wall ashlar ddd2c0
+ground 4.45
+floors 5 2.89 2.89 2.99 3.28 2.01
+row * at 1.95 4.59 7.50 10.22 width 1.23 height 2.18 sill 0.12 frame flat above key joinery e5e3da shutters open e7e5dc balcony rail pattern scrolls
+row 1 height 1.65 sill 0.35 shutters none above none balcony none
+row 2 height 2.22 balcony running 0.00 3.35 pattern scrolls
+row 4 height 2.13
+row 5 height 1.72 sill 0.06 shutters none above none balcony running pattern bars
+grooves rows 0 1
+courses bands
+cornice yes
+course 4.45 0.15
+course 7.40 0.20
+course 10.35 0.16
+course 13.40 0.16
+clear
+dormers square width 1.10 at 1.95 4.59 7.50 10.22
+door 1.95 1.55 3.05 straight 29292a
+shop 7.35 8.66 393a38 kind shoes
+roof zinc 2.5
+
+# Narrow blank plaster return above a grocery, partly hidden by a lamp and advertising panel.
+front 1846.399 525.702
+wall plaster e5dbce
+ground 4.35
+floors 4 2.97 2.87 2.73 2.53
+row * empty
+courses none
+corners no
+cornice yes
+clear
+shop 1.05 2.04 393432 awning c44729 kind grocery
+roof zinc
+
+# Pale plaster house with three shuttered windows per floor and a full-width brasserie. Upper three storeys out of view.
+front 1839.386 516.871
+wall plaster e6d9c3
+ground 4.8
+floors 5 3.17 3.12 3.08 3.03 2.90
+row * at 2.04 5.15 8.24 width 1.12 height 1.96 sill 0.43 frame flat shutters open ece8df joinery e9e5dc balcony rail pattern scrolls
+row 1 height 2.02 sill 0.31
+courses bands
+corners no
+course 7.97 0.19 e0cfb6
+pipe 10.05
+clear
+shop 2.54 4.99 382b26 awning bd5038 kind brasserie
+shop 7.55 4.99 382b26 awning bd5038 kind brasserie
+roof zinc 2.65
+
+# Rusticated limestone frontage with six axes in two groups. Upper floors cropped and ground partly guessed behind a van.
+front 1846.162 507.156
+wall ashlar ddcfbd
+ground 6.45
+floors 4 2.58 2.85 2.86 2.76
+row * at 1.03 2.91 4.80 7.99 9.96 11.98 width 1.16 height 2.15 sill 0.12 head low frame stone joinery e7e0d4 balcony rail pattern bars
+row 1 height 1.94 balcony single pattern scrolls shutters open e8dfd0
+row 2 height 2.22
+row 3 height 2.18
+row 4 height 2.05 sill 0.10 balcony running pattern bars
+grooves rows 1 1
+courses bands
+cornice yes
+corners no
+pipe 0.18
+clear
+row 0 at 1.16 3.49 5.28 width 1.06 height 2.37 sill 3.48 shutters open e5dbca joinery e4dbcf
+dormers gable width 1.34 at 1.03 2.91 4.80 7.99 9.96 11.98
+shop 9.81 6.57 77716b awning a59c90 kind fashion
+roof mansard 3.1
+
+# Cream masonry with five narrow bays and two shopfronts. The upper wall is cropped and cars hide the ground, ground partly guessed.
+front 1853.852 496.079
+wall ashlar d5caba
+ground 4.02
+floors 4 3.88 3.60 3.28 3.07
+row * at 1.68 4.13 6.59 9.15 11.71 width 1.11 height 2.35 sill 0.25 frame flat joinery e8e3d7 shutters folding e5dfd2 balcony rail pattern scrolls
+row 1 height 2.54 sill 0.24 shutters open e9e3d6
+row 2 height 2.73 sill 0.16 above arch
+row 3 height 2.40 sill 0.25
+row 4 height 2.05 sill 0.16
+courses thin
+course 4.00 0.19
+course 7.94 0.23
+course 11.66 0.18
+course 14.97 0.24
+cornice yes
+corners no
+pipe 0.14
+pipe 13.31
+clear
+dormers square width 1.20 at 1.68 4.13 6.59 9.15 11.71
+shop 3.49 6.68 d8c5a6 kind boutique
+shop 10.10 6.24 bbb7ae awning 8295a5 kind fashion
+roof mansard
+
+# Pale limestone with five bays and light louvred shutters. Vans hide the shops and the upper façade is cropped, ground partly guessed.
+front 1861.643 484.933
+wall ashlar e1d5bf
+ground 4.35
+floors 5 2.63 2.58 2.53 2.48 2.63
+row * at 1.85 4.32 6.8 9.28 11.75 width 1.08 height 1.83 sill 0.28 shutters open e9e3d8 joinery e5dfd2 frame flat balcony rail pattern bars
+row 1 height 1.45 sill 0.78 above key
+row 2 height 1.48 sill 0.7 above flat
+clear
+courses thin
+course 4.35 0.16
+course 7.1 0.13
+course 9.8 0.15
+cornice yes
+pipe 0.45
+shop 3.55 6.81 75604a kind boutique
+shop 10.30 6.31 b99543 awning d8ae43 kind boutique
+
+# Grooved limestone with iron guards above a tall grilled shop. Vans hide the foot, the right bay is inferred and a higher row falls above the mapped eaves.
+front 1869.264 474.086
+wall ashlar e1d3ba
+ground 6.66
+floors 1 1.94
+row * at 1.94 4.17 6.88 9.67 11.85 width 1.10 height 1.78 sill 0.10 head low frame stone above key joinery ece5da balcony rail pattern scrolls
+grooves rows 0 1
+courses none
+course 6.72 0.22 d0bea3
+cornice yes
+clear
+pipe 10.67
+door 1.76 1.95 3.30 low 97816a
+shop 6.57 6.18 89583c surround stone kind atelier
+door 11.48 1.75 3.40 straight 59483e
+
+# Cream stone shopping frontage with small iron guards. Upper floors cropped and ground partly guessed behind a car.
+front 1876.960 463.133
+wall ashlar e4d6bd
+ground 4.3
+floors 5 2.54 2.73 2.73 2.78 3.05
+row * at 1.56 3.38 5.1 6.78 8.68 10.58 12.48 width 0.92 height 1.78 sill 0.35 frame flat joinery eae4d8 balcony rail pattern scrolls
+row 1 height 1.68 sill 0.22
+row 2 height 1.88 sill 0.3
+clear
+courses thin
+course 4.28 0.24 9e8d77
+course 6.93 0.24 d5c3a7
+cornice yes
+pipe 0.2
+shop 2.99 5.44 55453c surround stone kind fashion
+shop 8.47 5.44 55453c surround stone kind fashion
+shop 12.70 2.50 693a2b awning 574238 kind icecream
+
+# Pale plaster house with iron window guards over a restaurant and hotel entrance. Vehicles obscure the frontage, upper floors cropped, ground partly guessed.
+front 1884.410 452.512
+wall plaster e7dcc6
+ground 5.12
+floors 5 2.83 2.72 2.58 2.47 2.59
+row * at 0.63x1.08 2.63 5.34 8.45 10.9 width 1.13 height 1.86 sill 0.29 frame flat joinery e9e2d6 balcony rail pattern scrolls
+row 1 height 1.98 sill 0.18
+row 5 height 1.53 sill 0.24
+courses thin
+corners no
+clear
+shop 3.77 7.46 49352c awning 776552 kind restaurant
+shop 9.73 4.38 e7ddc9 kind hotel
+
+# Pale limestone hotel with shuttered windows and restaurants on either side. Upper floors cropped, ground partly guessed behind cars.
+front 1891.666 442.186
+wall ashlar e0d0b6
+ground 5.65
+floors 5 2.60 2.36 2.26 2.18 2.21
+courses thin
+cornice yes
+corners no
+row * at 0.87x0.96 3.32 6.15 9.02 11.85 width 1.12 height 1.85 sill 0.32 frame flat shutters open ece6db joinery e7e2d8
+row 1 height 1.8 sill 0.18
+row 5 height 1.48 sill 0.28
+course 5.65 0.18 cbbca5
+course 8.32 0.22 d5c5ab
+clear
+pipe 11.18
+shop 1.90 3.72 493832 awning 594338 kind restaurant
+shop 8.00 6.70 b9a58b surround stone kind hotel
+shop 12.32 1.84 674332 awning e5cd9e kind restaurant
+row 4 height 1.55 sill 0.17
+
+# Limestone restaurant frontage with a supported second-floor balcony. The adjoining shuttered hotel is on the left, the right part is cropped and ground partly guessed.
+front 1901.646 428.022
+wall ashlar dccfba
+ground 3.80
+floors 5 2.94 3.00 2.86 2.69 2.45
+row * at 1.83 4.72 6.80 9.64 11.73 14.57 16.65 19.54 width 1.12 height 1.94 sill 0.48 frame flat joinery e8e1d5 balcony rail pattern scrolls
+row 1 height 1.82 sill 0.22
+row 2 height 2.17 sill 0.17 balcony running pattern scrolls
+row 5 height 1.62 sill 0.39
+grooves rows 0 1
+courses thin
+course 3.80 0.15 d0c0a9
+clear
+shop 4.14 8.08 40342b awning 38554c kind restaurant
+shop 11.59 6.45 263231 awning 3c6058 kind cafe
+shop 18.06 6.45 263231 awning 3c6058 kind cafe
+
+# Cut limestone corner over a café with deep green awnings. Only the shop and a sliver of masonry are visible, ground partly guessed.
+front 1907.351 417.729
+wall ashlar dccfba
+ground 3.80
+floors 5 2.94 3.00 2.86 2.69 2.45
+row * grid 1 width 1.15 height 1.94 sill 0.48 frame flat joinery e8e1d5 balcony rail pattern scrolls
+row 2 height 2.17 sill 0.17 balcony running pattern scrolls
+row 5 height 1.62 sill 0.39
+grooves rows 0 1
+courses thin
+course 3.80 0.15 d0c0a9
+clear
+shop 1.58 3.10 263231 awning 3c6058 kind cafe
+
+# Stone brasserie with a red awning. Only a fragment of balcony survives the crop, upper rows follow the long return.
+front 1905.790 395.488
+wall ashlar d9c9b2
+ground 6.35
+floors 4 2.89 2.69 2.54 2.66
+row * at 1.55 4.75 7.95 width 1.38 height 2.05 sill 0.26 frame moulded joinery e8dfd0 shutters open e5d9c8
+row 1 balcony running pattern scrolls
+courses thin
+course 6.35 0.22
+course 9.40 0.22
+panel 0.10 9.43 0 5.95 plaster 41342e
+clear
+shop 2.40 4.71 392e29 awning b94732 kind brasserie
+shop 7.13 4.71 392e29 awning b94732 kind brasserie
+roof zinc
+
+# Old cream plaster house with two dark shopfronts. Only the bottom of the first upper storey is visible.
+front 1905.233 387.274
+wall plaster dccdb8
+ground 4.05
+floors 5 4.15 3.95 3.8 3.65 3.37
+row * at 1.43 3.63 5.83 width 1.31 height 2.34 sill 0.53 frame flat joinery e4ded2
+row 1 height 2.65 sill 0.23 balcony rail pattern scrolls
+courses thin
+clear
+shop 1.34 2.62 302c30 awning 303345 kind cafe
+shop 4.79 4.16 293c59 kind restaurant
+
+# Old mixed frontage with blue and grey shopfronts, an arched stone entrance and a blue-grey carriage door. Upper floors hidden.
+front 1904.405 378.026
+wall plaster e6dcc8
+ground 3.35
+floors 5 3.65 3.45 3.3 3.1 2.81
+courses thin
+panel 0 3.57 0 6.35 ashlar d1bea0
+row * at 0.94 2.83 4.81 6.13 7.45 10.05 width 0.94 height 1.94 sill 0.64 frame flat joinery e7e1d7
+row 1 at 0.94x1.23 2.83x0.91 4.81x0.79 6.13x0.79 7.45x0.79 10.05x1.2 height 2.05 sill 0.43 balcony rail only 1 2 pattern scrolls
+clear
+course 3.34 0.14 d6c8b1
+pipe 3.48
+shop 1.10 2.14 283f61 kind restaurant
+door 2.83 0.98 2.46 arch 69462f
+shop 5.98 4.90 827e75 kind boutique
+gate 9.94 1.96 2.48 straight 747f90
+
+# Cream plaster house with iron window guards and a charcoal shopfront. Upper floors mostly hidden.
+front 1903.617 368.644
+wall plaster e7dfd0
+ground 3.7
+floors 5 3.08 2.99 2.84 2.70 2.40
+row * at 2.18 3.79 5.4 width 0.87 height 1.85 sill 0.75 frame none joinery e7e1d5
+row 1 balcony rail pattern scrolls sill 0.48
+row 5 height 1.48 sill 0.56
+courses none
+corners no
+clear
+course 3.62 0.14 cbc1ae
+pipe 1.02
+door 0.43 0.82 2.55 straight 413e3c
+shop 4.04 6.22 484447 kind boutique
+
+# Cream plaster café with shuttered bays, a dark awning and a pale garage shutter on the left. Upper storeys cropped.
+front 1902.938 359.596
+wall plaster e5d9c4
+ground 4.25
+floors 5 3.55 3.3 3.15 3 2.74
+courses thin
+row * at 2.36 6.28 9.72 width 1.42 height 2.16 sill 0.64 frame flat joinery e5dfd1
+row 1 at 2.36x2.43 6.28x2.15 9.72x2.12 height 2.42 sill 0.61 window studio panes yes
+row 5 height 1.82 sill 0.45 balcony running
+clear
+panel 0.29 3.65 4.25 4.78 plaster 514943
+base 0.36 cbbca4
+pipe 0.12
+pipe 4.82
+corners no
+gate 1.98 2.92 3.85 straight b9aa94
+shop 6.42 5.22 493c34 awning 59483f kind cafe
+shop 10.09 1.56 493c34 awning 59483f kind cafe
+roof mansard 3.4
+
+# Pale coursed stone with a recessed oak gate. Only the left end and part of the first floor are visible, ground partly guessed.
+front 1901.792 345.448
+wall ashlar e2d4bc
+ground 3.9
+floors 5 3.8 3.6 3.4 3.15 2.88
+grooves rows 0 0
+courses thin
+row * at 2.47 5.67 8.87 12.07 15.27 width 1.24 height 2.23 sill 0.68 frame flat joinery e8e1d4
+row 1 height 2.42 sill 0.43 balcony rail pattern bars
+row 5 height 1.89 sill 0.48 balcony running
+clear
+row 0 at 8.87 12.07 15.27 width 1.3 height 2.05 sill 0.85 frame flat
+base 0.48 c6b9a5
+pipe 0.53
+course 3.89 0.13 d6c6ae
+gate 4.17 2.56 2.95 straight 996439
+roof mansard 3.5
+
+# Narrow limestone cut corner with individual iron balconies between the continuous balconies. Foliage obscures part of the upper floors.
+front 1841.755 536.223
+wall ashlar dccbad
+ground 3.85
+floors 5 2.01 3.48 3.08 3.08 2.30
+row * at 1.54 width 1.18 height 2.08 sill 0.42 frame moulded joinery e9e4d9 balcony single pattern scrolls
+row 1 width 1.75 height 1.54 sill 0.25 frame none joinery 383934 balcony none
+row 2 height 2.40 sill 0.22 head low above key balcony running pattern scrolls
+row 3 height 2.08 sill 0.46 head low above key shutters open e6dfd2
+row 4 height 2.05 sill 0.38 shutters open e6dfd2
+row 5 width 1.05 height 1.65 sill 0.18 frame flat balcony running pattern scrolls
+courses thin
+cornice yes
+corners no
+course 5.82 0.18
+course 9.35 0.18
+course 12.52 0.12
+course 15.61 0.20
+clear
+dormers none
+shop 1.54 3.00 e0d5bf surround stone kind restaurant
+roof zinc 3.0
+
+# Four-bay limestone return with pale louvred shutters and three square dormers. The neighbouring building and traffic obscure the left shop, ground partly guessed.
+front 1844.400 530.481
+wall ashlar dccbad
+ground 3.85
+floors 5 2.01 3.48 3.08 3.08 2.30
+row * at 1.32 3.75 6.25 9.15 width 1.16 height 2.08 sill 0.42 head low frame moulded joinery e9e4d9 shutters open e6dfd2 balcony rail pattern scrolls
+row 1 at 1.32x1.13 3.75x1.52 5.91x1.52 9.15x1.85 width 1.52 height 1.67 sill 0.32 head straight frame none shutters none joinery 383934 balcony none
+row 2 height 2.40 sill 0.40 above key shutters none balcony running 2.05 10.58 pattern scrolls
+row 3 height 2.08 sill 0.65 above key
+row 4 height 2.05 sill 0.62
+row 5 at 2.02 4.48 6.86 9.68 width 1.04 height 1.65 sill 0.30 blind 4 frame flat shutters none balcony running pattern scrolls
+courses thin
+cornice yes
+corners no
+course 5.82 0.18
+course 9.35 0.18
+course 12.52 0.12
+course 15.61 0.20
+clear
+dormers square width 1.20 at 2.94 5.25 7.48
+chimney left 1.8
+shop 1.02 1.95 34473e awning 455349 kind grocery
+shop 6.36 8.34 e0d5bf surround stone kind restaurant
+roof zinc 3.0
+
+# Old plaster grocery frontage with two sash windows, upper storeys cropped, ground partly guessed.
+front 1847.306 523.165
+wall plaster e5dbce
+ground 4.35
+floors 4 2.97 2.87 2.73 2.53
+row * at 1.82 3.92 width 1.08 height 2.15 sill 0.22 frame flat joinery e7dfd2 balcony rail pattern bars
+row 4 height 1.65 sill 0.35
+courses none
+corners no
+cornice yes
+pipe 5.48
+clear
+door 1.12 0.84 2.65 straight d9cdbc
+shop 3.82 3.66 393432 kind grocery
+roof zinc
+
+# Light stone frontage with a souvenir shop and dark pub awning. Flags obscure the first windows and most upper floors are cropped, ground partly guessed.
+front 1852.522 517.215
+wall ashlar e5dac8
+ground 4.05
+floors 5 3.28 2.99 2.79 2.64 2.43
+row * at 2.05 4.35 6.65 8.95 width 1.18 height 1.97 sill 0.35 frame flat joinery e4ded3 balcony rail pattern bars
+row 1 height 2.12 sill 0.27 frame stone
+row 2 height 2.05 sill 0.2
+row 5 height 1.65 sill 0.25
+clear
+grooves rows 1 1
+courses thin
+course 4.05 0.15
+course 7.4 0.19
+cornice yes
+shop 1.03 2.00 393337 awning 393337 kind boutique
+shop 6.08 8.07 30292a awning 393338 kind brasserie
+
+# Narrow old plaster frontage with souvenir displays, upper floors obscured by foliage and cropping, ground partly guessed.
+front 1857.438 511.303
+wall plaster d7c7ae
+ground 4.1
+floors 4 2.89 2.80 2.71 2.80
+courses thin
+corners no
+row * at 1.31 3.92 width 1.12 height 2.05 sill 0.48 frame flat joinery e2dcd0 balcony rail pattern bars
+clear
+pipe 2.2
+door 1.15 1.35 3.15 straight 554b40
+shop 3.76 2.58 514d46 kind boutique
+
+# Narrow old plaster house with a high street window. Most of the upper facade is outside the photographs, ground partly guessed.
+front 1860.649 506.965
+wall plaster d8cdb9
+base 0.48 b9ab96
+ground 3.65
+floors 4 3.08 2.96 2.82 2.87
+row * at 1.14 3.78 width 1.26 height 1.95 sill 0.59 joinery e7dfd1 frame flat
+clear
+row 0 at 2.48 width 1.32 height 1.08 sill 2.42 joinery e8e1d6 panes yes frame flat
+pipe 5.13
+
+# Old pale stone house with an arched timber carriage entrance and restaurant at left. Tree, van and crop obscure much of the wall, ground partly guessed.
+front 1868.137 496.705
+wall ashlar dfcfb3
+ground 4.05
+floors 4 3.39 3.29 3.16 3.26
+row * at 2.15 6.08 9.95 14.05 18.12 width 1.78 height 2.25 sill 0.48 head low frame stone joinery e9e2d3 panes yes balcony rail pattern bars
+row 1 at 2.15 6.08 9.95 18.12 height 2.12 sill 0.22
+clear
+row 0 at 9.82 18.12 width 1.95 height 2.35 sill 0.65 frame stone joinery e8dfcf panes yes
+base 0.52 bfb29b
+courses thin
+course 4.05 0.17 d2c1a4
+course 6.65 0.18 d6c5a8
+cornice yes
+shop 4.26 8.44 483127 awning 382923 kind restaurant
+gate 14.05 2.65 3.95 arch 914c37 carved
+
+# Old cream plaster corner house with ornate iron guards and a broad brown restaurant awning. Upper storeys cropped, ground partly guessed.
+front 1876.536 485.043
+wall plaster e5dac6
+ground 4.7
+floors 5 2.90 2.82 2.70 2.59 2.75
+row * at 2.77 4.73 6.68 8.67x1.16 width 1.38 height 2.15 sill 0.2 frame none joinery e5ded0 shutters open ddd5c6 balcony rail pattern scrolls
+row 1 height 2.31 sill 0.12
+row 5 height 1.78 sill 0.24
+courses thin
+course 4.64 0.14 d4c9b5
+corners no
+clear
+shop 2.45 4.52 493127 awning 584034 kind restaurant
+shop 6.86 4.22 493127 awning 584034 kind restaurant
+
+# Narrow old plaster restaurant frontage with a red enclosed terrace. Almost all upper masonry is outside the photographs, ground partly guessed.
+front 1882.943 476.087
+wall plaster e1d4bc
+ground 5.9
+floors 4 3.12 3.00 2.88 2.69
+row * at 1.02 2.85 width 0.94 height 1.8 sill 0.55 frame flat joinery e6dfd1
+clear
+shop 1.91 3.75 8b4031 awning b84d36 kind restaurant
+
+# Narrow plaster house with russet awning. Almost all upper masonry cropped, two-window rhythm estimated from the visible edge and width.
+front 1885.138 472.764
+wall plaster dccfba
+ground 3.72
+floors 5 2.71 2.58 2.48 2.38 2.26
+row * at 1.09 3.04 width 0.96 height 1.7 sill 0.37 frame flat joinery e9e2d5 panes yes shutters folding e6dfd3 balcony rail pattern bars
+row 1 height 1.83
+row 4 height 1.61
+row 5 height 1.46
+courses none
+cornice yes
+corners no
+course 3.67 0.14
+course 6.38 0.11
+course 8.96 0.11
+course 11.44 0.11
+course 13.83 0.11
+pipe 0.14
+clear
+shop 2.24 3.77 63392c awning a94d35 kind restaurant
+dormers square width 1.15 at 1.09 3.04
+
+# Narrow old plaster house with a dark restaurant frontage. Upper floors largely cropped, ground partly guessed.
+front 1888.104 468.253
+wall plaster e2d5bd
+ground 4.8
+floors 5 3.08 2.94 2.79 2.64 2.40
+row * grid 2 width 1.22 height 1.95 sill 0.48 frame flat joinery e7dfd2 balcony rail pattern scrolls
+row 1 height 2.2 sill 0.22 balcony single
+row 5 height 1.65 sill 0.34
+courses thin
+corners no
+clear
+shop 3.33 6.57 392b29 awning 302528 kind restaurant
+
+# Old stone frontage over two terraces. Canopies, foliage and missing skyward view conceal almost all upper work, rhythm inferred from plan and surviving guard.
+front 1892.015 462.266
+wall ashlar d8cebb
+ground 4.65
+floors 5 3.55 3.35 3.2 3.01 2.7
+row * at 1.31 3.86 6.38 width 1.17 height 2.26 sill 0.36 frame flat joinery e2dacb panes yes shutters open e4dbcd balcony rail pattern scrolls
+row 1 height 2.41 balcony rail
+row 4 height 1.99
+row 5 height 1.73
+cornice yes
+courses none
+course 4.6 0.15
+course 8.19 0.12
+course 11.51 0.13
+course 14.69 0.12
+course 17.71 0.12
+pipe 7.53
+clear
+shop 0.87 1.68 315e56 awning 347b70 kind cafe
+shop 4.74 5.78 503528 awning d5b581 kind restaurant
+dormers gable width 1.26 at 1.31 3.86 6.38
+
+# Narrow plaster restaurant with a green awning and dark joinery. Only the shop is visible, estimated two small windows on each upper floor.
+front 1895.227 457.348
+wall plaster dbcbb6
+ground 5.60
+floors 4 2.59 2.42 2.27 2.14
+row * at 1.01 3.05 width 0.88 height 1.63 sill 0.39 frame flat panes yes joinery ded7c9 shutters none balcony rail pattern bars
+row 1 height 1.76
+row 2 height 1.68
+row 3 height 1.54
+row 4 height 1.39 balcony none
+courses none
+cornice yes
+corners no
+course 4.74 0.13
+clear
+shop 2.05 4.03 49342b awning 316b60 kind restaurant
+
+# Pale plaster house with a red restaurant awning. Upper floors cropped and ground partly guessed behind pedestrians.
+front 1898.367 452.836
+wall plaster e9dfca
+ground 6.30
+row * at 1.26 3.49 5.78 width 1.18 height 1.68 sill 0.15 frame flat joinery ece5d9 shutters open e5dcc9 balcony rail pattern scrolls
+row 4 height 1.4
+courses thin
+corners no
+clear
+panel 0.03 6.88 3.6 6.25 plaster 673a33
+shop 3.46 6.83 673a33 awning a94e42 kind restaurant
+
+# Old limestone over a charcoal restaurant awning. Only the terrace and a sill are visible, upper openings inferred from period and width.
+front 1902.293 447.396
+wall ashlar dccdb6
+ground 3.89
+floors 4 2.86 2.74 2.56 2.41
+row * at 1.19 3.24 5.32 width 1.05 height 1.92 sill 0.32 frame flat shutters open e3dacb joinery e9e3d8 balcony rail pattern bars panes yes
+row 1 height 2.03
+row 4 height 1.62
+cornice yes
+corners no
+courses none
+course 3.82 0.16
+course 6.67 0.12
+course 9.4 0.13
+course 11.97 0.12
+pipe 0.15
+clear
+shop 3.26 6.44 49362e awning 393438 kind restaurant
+dormers square width 1.21 at 1.19 3.24 5.32
+
+# Narrow old plaster house with a blue restaurant awning. Upper floors hidden, ground partly guessed.
+front 1906.174 441.928
+wall plaster e0d6c6
+ground 3.96
+floors 4 3.22 3.02 2.83 2.63
+row * grid 3 width 1.14 height 1.95 sill 0.65 joinery eae5dc balcony rail pattern bars
+row 4 height 1.55 sill 0.7
+courses thin
+cornice yes
+clear
+shop 3.45 6.84 343439 awning 657e91 kind restaurant
+
+# Narrow old plaster house with a restaurant terrace and dark entrance. Upper storeys obscured, ground partly guessed.
+front 1910.126 436.243
+wall plaster d8c9b6
+ground 4.05
+floors 4 3.09 2.94 2.76 2.53
+row * at 0.95 3.68 5.75 width 1.08 height 2.05 sill 0.36 frame flat joinery e6dfd3
+row 1 height 2.28 sill 0.18
+row 2 height 2.14 sill 0.22 balcony single only 2 pattern bars
+row 4 height 1.75 sill 0.43
+courses thin
+clear
+course 4.02 0.15 c6b59e
+shop 1.36 2.64 40332d awning a34330 kind restaurant
+door 3.95 1.38 2.95 straight 352c29
+shop 5.93 1.96 302b2b awning 393536 kind restaurant
+
+# Cream plaster house with two axes of recessed small-pane windows over a restaurant with a deep red awning. Roof cropped, ground partly guessed.
+front 1913.856 430.858
+wall plaster e7dfcf
+ground 6.2
+floors 3 3.84 3.45 3.08
+row * at 1.78 4.37 width 1.4 height 2.18 sill 0.38 frame none joinery e6e2d8 panes yes balcony rail pattern bars
+row 1 height 2.32 sill 0.65
+row 2 height 2.08 sill 0.8
+row 3 height 1.96 sill 0.47
+courses none
+corners no
+cornice yes
+course 6.2 0.24 b9ad9c
+course 10.85 0.16 c7baa6
+course 14.1 0.14 c7baa6
+pipe 0.12
+clear
+panel 0.08 6.07 3.5 5.85 plaster 41332d
+course 5.78 0.16 493a32
+dormers none
+shop 3.08 5.98 392b26 awning a84231 kind restaurant
+roof zinc
+
+# Old cream plaster house with a dark confectionery storefront and brown awnings. The upper storeys are masked and the ground partly guessed.
+front 1918.810 424.840
+wall plaster e3d8c4
+ground 4.95
+floors 4 3.52 2.95 2.58 2.37
+row * at 0.60x1.08 3.13 6.53 8.77 width 1.27 height 2.05 sill 0.25 frame none joinery e9e3d7 balcony rail pattern bars
+row 1 height 2.12 sill 0.34
+row 2 height 2.03 sill 0.30
+row 3 height 1.77 sill 0.30
+row 4 height 1.52 sill 0.28
+clear
+courses none
+course 5.02 0.18 b9aa96
+course 8.65 0.26 d3c4ae
+corners no
+shop 2.75 3.22 392922 awning a97659 kind pastry
+shop 7.06 4.68 392922 awning a97659 kind pastry
+
+# Narrow old plaster house with an orange-brown pastry shop. Upper storeys outside the photographs, ground partly guessed.
+front 1918.443 412.389
+wall plaster e8dfce
+ground 5.15
+floors 4 4.08 2.51 2.40 2.14
+courses none
+corners no
+row * at 1.08 5.17 width 1.1 height 1.68 sill 0.53 frame flat joinery ece6dc balcony rail pattern bars
+row 1 at 1.08x0.79 5.17x1.19 height 2.31 sill 0.62 balcony none
+row 4 height 1.4 sill 0.46
+course 9.45 0.19 d8cbb8
+pipe 0.09
+clear
+door 0.54 1.02 3.58 straight 72584c
+shop 4.32 6.37 965b3b awning 49352e kind pastry
+
+# Narrow cream plaster restaurant house with two window axes and small red awnings. Upper half obscured.
+front 1916.572 406.448
+wall plaster ddcdb5
+ground 3.72
+floors 4 3.32 3.36 3.17 2.98
+row * at 1.45 3.68 width 1.17 height 2.05 sill 0.48 frame flat joinery e9e3d8 balcony rail pattern bars
+row 1 width 1.24 height 1.82 sill 0.62
+row 2 height 1.92 sill 0.65
+courses thin
+corners yes
+pipe 0.08
+pipe 4.78
+clear
+course 3.72 0.12 c5b39b
+shop 2.43 4.72 332b29 awning a94b37 kind restaurant
+
+# Old cream plaster house with a red restaurant awning. Car hides the shop windows and upper storeys are out of view, ground partly guessed.
+front 1914.890 399.836
+wall plaster dccdb9
+ground 4.15
+floors 4 3.37 3.17 2.98 2.71
+row * at 1.53 4.42 7.38 width 1.22 height 2.06 sill 0.55 joinery e9e1d5 balcony rail pattern bars
+row 1 at 1.53 4.42 7.38x0.72 height 2.04 sill 0.46
+row 4 height 1.62 sill 0.55
+courses thin
+course 7.6 0.15 c6b69f
+cornice yes
+clear
+pipe 8.57
+shop 4.47 8.18 392d2b awning b95843 kind restaurant
+
+# Pale plaster house with a closed metal shopfront and faded awning. Most upper floors are cropped.
+front 1913.258 392.548
+wall plaster e8dfce
+ground 5.25
+floors 5 2.52 2.41 2.31 2.22 2.10
+row * at 1.48 4.31 width 1.12 height 1.72 sill 0.49 joinery e7e1d6
+row 1 height 1.83 sill 0.68
+row 5 height 1.38 sill 0.52
+courses thin
+corners no
+clear
+pipe 5.96
+shop 2.78 5.31 887e72 awning bda98e kind vacant
+
+# Narrow old plaster house with a dark green restaurant and gilded fascia. Only the foot of the upper wall is visible.
+front 1912.151 386.695
+wall plaster e1d7c6
+ground 5.45
+floors 4 2.94 2.80 2.66 2.48
+row * at 1.42 4.23 width 1.18 height 1.94 sill 0.65 joinery e8e2d7 balcony rail pattern scrolls
+row 1 height 2.06 sill 0.69
+row 4 height 1.54 sill 0.62
+courses thin
+corners no
+clear
+shop 2.88 5.68 35443a awning 344037 kind restaurant
+
+# Cream plaster house with a dark entrance and reddish brown restaurant. Upper floors cropped above the first guards.
+front 1911.501 379.925
+wall plaster e6ddcc
+ground 5.95
+floors 4 2.79 2.74 2.65 2.41
+row * at 1.39 3.68 6.01 width 1.32 height 2.02 sill 0.27 frame none joinery e4ded3 balcony rail pattern scrolls
+row 4 height 1.62
+courses thin
+corners no
+clear
+panel 2.11 7.81 3.6 5.80 plaster 95594a
+door 1.03 1.88 4.55 straight 393332
+shop 4.96 5.68 95594a surround timber kind restaurant
+
+# Old plaster restaurant with a dark wooden surround. Entire upper wall cropped, three axes inferred at the heights of the blank return.
+front 1911.099 371.904
+wall plaster d8c9b5
+ground 4.35
+floors 4 3.22 3.07 2.93 2.88
+row * at 1.54 4.01 6.48 width 1.04 height 1.89 sill 0.49 frame flat shutters none joinery dcd6ca balcony rail pattern bars
+row 1 height 2.04 sill 0.36
+row 3 height 1.82
+row 4 height 1.52 sill 0.54 balcony none
+courses none
+corners no
+cornice yes
+course 4.29 0.16
+pipe 7.55
+clear
+shop 4.04 7.10 352f2c awning 403934 kind restaurant
+
+# Weathered blank plaster flank above a shuttered restaurant with a blue awning. Ground partly guessed.
+front 1913.430 368.780
+wall plaster d8c9b5
+ground 4.35
+floors 4 3.22 3.07 2.93 2.88
+row * empty
+courses none
+corners no
+clear
+shop 2.23 4.38 51433a awning 425679 kind restaurant
+
+# Mid-century limestone frontage with shuttered windows over a red restaurant and a closed shop, upper storeys cropped.
+front 1915.155 363.595
+wall ashlar d8c8b1
+ground 5.12
+floors 4 2.96 2.95 3.01 2.88
+courses thin
+cornice yes
+corners no
+row * at 1.65 4.48 7.05 9.67 width 1.19 height 2.05 sill 0.54 frame flat shutters open e5ddcf joinery e5ded1 balcony rail pattern bars
+row 1 height 2.03 sill 0.28
+row 2 height 2.31 sill 0.1 balcony running pattern bars
+clear
+course 5.08 0.16
+pipe 0.22
+shop 4.30 8.50 a84832 awning 28594d kind restaurant
+shop 10.28 3.42 653e35 awning 344662 kind vacant
+
+# Cream limestone corner house with five regular bays and a bakery terrace. Canopy obscures the right side, ground partly guessed.
+front 1914.109 350.154
+wall ashlar dfcfb9
+ground 4.85
+floors 4 2.91 3.18 2.98 3.50
+row * at 1.55 4.53 7.49 10.45 13.37 width 1.23 height 2.13 sill 0.12 frame moulded above flat joinery e5ded1 shutters folding ddd5c7 balcony rail pattern scrolls
+row 1 height 2.08 sill 0.1
+row 2 height 2.32 sill 0.13
+row 3 height 2.12 sill 0.12 balcony single
+row 4 height 1.86 sill 0.1
+courses bands
+cornice yes
+corners no
+grooves rows 1 1
+course 4.79 0.18 c9b8a4
+course 7.87 0.21 cdbda8
+course 11.19 0.22 cdbda8
+course 14.32 0.16 d1c1ad
+relief console along 0.8 14.1 10.85 width 0.29
+clear
+pipe 14.78
+shop 3.74 7.40 49332b awning b3a08a kind bakery
+shop 11.18 7.40 49332b awning b3a08a kind bakery
+roof mansard

@@ -1,0 +1,35 @@
+name: Report game speed
+description: Share a reading from the frame counter.
+body:
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model, chip, memory in GB and macOS version
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Game version and window size or full screen
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Street or landmark, direction you faced, game hour and weather
+    validations:
+      required: true
+  - type: input
+    id: quality
+    attributes:
+      label: Quality level in Settings
+      description: Give Full, Balanced or Fast. If Automatic is on, include the level in brackets.
+    validations:
+      required: true
+  - type: textarea
+    id: counter
+    attributes:
+      label: What did the frame counter show?
+      description: Turn on Frames per second in Settings. Give the usual and lowest numbers, what you were doing and how long you watched.
+    validations:
+      required: true

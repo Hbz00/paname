@@ -1,0 +1,59 @@
+# Place du Québec. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Richly carved limestone bank front with paired windows and shared iron balconies. The enlarged photographs crop the roof and right end.
+front 1091.174 291.498
+wall ashlar d9d0bf
+ground 4.65
+floors 5 3.05 3.45 3.05 3.50 2.24
+row * at 2.04 4.01 6.43 8.40 width 1.21 height 2.18 sill 0.18 frame moulded joinery e8e5da shutters folding e4e1d6 balcony rail pattern scrolls
+row 1 width 1.20 height 1.72 sill 0.25 head low above key frame stone shutters none balcony rail pattern scrolls
+row 2 height 2.40 sill 0.10 above flat balcony running pattern scrolls
+row 3 height 2.05 sill 0.12 balcony running 1.05 4.99 5.45 9.39 pattern scrolls
+row 4 height 2.03 sill 0.40 above key balcony rail pattern scrolls
+row 5 width 1.08 height 1.60 sill 0.08 frame none shutters open e6e5da balcony running pattern rings
+setback 1.15
+dormers square width 1.18
+courses bands
+cornice yes
+corners no
+grooves rows 1 2
+course 4.55 0.18
+course 7.55 0.24
+course 11.05 0.20
+course 14.10 0.15
+course 17.48 0.30
+pilaster 0.65 0.52 11.15 17.25
+pilaster 5.22 0.52 11.15 17.25
+pilaster 9.76 0.52 11.15 17.25
+relief frieze at 3.03 13.85 width 3.65
+relief frieze at 7.42 13.85 width 3.65
+relief console along 0.20 10.16 17.25 width 0.22
+clear
+base 0.45 aaa395
+shop 2.92 4.51 393735 surround stone kind bank
+shop 7.45 4.51 393735 surround stone kind bank
+roof mansard 3.1
+
+# Narrow limestone cut corner above a bank, with a shuttered fourth floor. Signs obscure the entrance.
+front 1093.262 285.956
+wall ashlar d3cabb
+ground 4.75
+floors 5 2.9 3.55 3.05 3.45 2.24
+row * at 1.03 width 1.05 height 2.15 sill 0.18 frame moulded joinery e4e2dc balcony rail pattern scrolls
+row 1 height 1.75 sill 0.12 head low
+row 2 height 2.25 sill 0.15 balcony running
+row 3 height 2.12 sill 0.18 balcony running
+row 4 height 2.22 sill 0.18 shutters open d9d8ce
+row 5 height 1.65 sill 0.08 balcony running pattern rings frame flat
+clear
+grooves rows 0 2
+courses bands
+cornice yes
+course 4.72 0.16
+course 11.16 0.18
+course 14.24 0.14
+relief frieze at 1.03 10.56 width 1.08
+relief frieze at 1.03 13.76 width 1.08
+dormers square width 1.05 at 1.03
+shop 1.02 1.97 393e40 kind bank
+roof mansard 3.1

@@ -1,0 +1,444 @@
+# Rue Palatine. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Classical colonnaded return with tall fluted shafts. Cars and railings conceal the stone plinth, ground partly guessed.
+front 1149.368 607.596
+eaves 2.00
+wall ashlar d1c5b2
+ground 3.15
+base 1.64 b9aa94
+clear
+row 0 empty
+row * empty
+courses none
+course 1.84 0.18
+course 2.06 0.15
+course 2.28 0.12
+course 2.57 0.19
+course 2.91 0.14
+pilaster 0.29 0.56 2.31 11.99
+column 1.74 1.04 2.91 13.22 doric fluted
+column 3.05 1.25 2.91 13.22 doric fluted
+course 11.99 0.19
+course 12.34 0.23
+course 12.73 0.15
+course 13.22 0.23
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Limestone church aisle with tall round iron-grilled lights and low barred vents. Last arch narrowed at the return, cars hide part of the plinth.
+front 1164.501 604.085
+eaves 2.00
+wall ashlar e3d6bf
+ground 3.68
+floors 1 10.05
+base 1.55 ccbfa9
+clear
+row 0 at 3.21 12.16 21.29 width 3.59 height 1.41 sill 0.63 head low frame stone joinery 49433a bars yes shutters none
+row * at 3.25 12.17 21.23 29.31x3.12 width 4.96 height 7.68 sill 0.37 window studio head round frame stone joinery 695448 bars yes panes yes shutters none balcony none
+courses none
+course 1.55 0.12
+course 3.29 0.13
+course 3.84 0.15
+pilaster 7.53 1.45 1.56 13.30
+pilaster 16.66 1.42 1.56 13.30
+pilaster 25.89 1.46 1.56 13.30
+pipe 6.69
+pipe 8.44
+pipe 17.56
+pipe 26.88
+course 12.36 0.14
+course 12.72 0.12
+course 13.29 0.19
+course 13.62 0.15
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Angled church return with massive plain stone piers. Cars obscure the foot, ground partly guessed.
+front 1180.713 604.176
+eaves 2.00
+wall ashlar d2c7b5
+ground 3.15
+base 1.72 bbad9b
+clear
+row 0 empty
+row * empty
+courses none
+course 1.94 0.19
+course 2.18 0.15
+course 2.43 0.12
+pilaster 1.19 0.72 2.45 11.52
+pilaster 3.03 1.35 2.45 10.93
+course 10.93 0.16
+course 11.3 0.24
+course 11.62 0.15
+course 12.02 0.14
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Solid chamfered limestone pier with a stepped foot and projecting capital.
+front 1182.867 605.144
+eaves 2.00
+wall ashlar d5cab7
+ground 3.15
+base 1.56 bbad98
+clear
+row 0 empty
+row * empty
+courses none
+course 1.85 0.2
+course 2.1 0.16
+course 2.34 0.12
+course 2.55 0.12
+pilaster 1.02 1.34 2.55 10.95
+course 10.95 0.19
+course 11.36 0.25
+course 11.73 0.13
+course 12.18 0.14
+relief frieze at 1.02 12.18 width 0.7
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Monumental church bay with one great round-headed leaded window and a barred basement light.
+front 1186.559 604.215
+eaves 2.00
+wall ashlar d9ceba
+ground 3.15
+base 1.28 bfb29e
+clear
+row 0 at 2.4 width 1.05 height 0.48 sill 0.83 head straight frame stone joinery 49433a bars yes shutters none
+row 1 at 2.08 width 4.08 height 1.90 sill 0.21 window studio head round frame moulded above key joinery 575a50 bars yes panes yes shutters none balcony none
+courses none
+course 1.51 0.16
+course 1.77 0.12
+course 2.23 0.09
+course 2.65 0.16
+course 3.22 0.16
+course 8.92 0.16
+course 11.48 0.17
+course 11.91 0.14
+course 12.55 0.17
+relief console at 2.29 11.48 width 0.58
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Narrow solid limestone return beside the great arched window.
+front 1189.971 604.315
+eaves 2.00
+wall ashlar d5cab8
+ground 3.15
+base 1.55 bcb09e
+clear
+row 0 empty
+row * empty
+courses none
+course 1.85 0.18
+course 2.12 0.14
+course 11.72 0.22
+course 12.55 0.16
+pilaster 1.01 0.78 2.15 11.72
+cornice yes
+corners no
+dormers none
+roof flat 0.35
+
+# Limestone courtyard wing with grouped central windows and an ornate arched gateway. Ground partly guessed behind the wall and van.
+front 1215.574 621.129
+wall ashlar d8cbb7
+ground 5.35
+floors 5 3.65 3.05 3.05 2.95 2.75
+row * at 2.43x1.28 5.34 6.23 7.12 9.94x1.28 width 0.65 height 2.35 sill 0.15 joinery e6e1d5 panes yes shutters folding e4dfd0 balcony running 1.64 3.22 4.80 7.66 9.15 10.73 pattern scrolls frame none
+row 1 at 2.43 6.23 9.94 width 1.32 height 2.15 head low frame stone above key balcony rail
+row 2 height 2.35
+row 3 height 2.35
+row 4 height 2.4 head round frame moulded above arch
+row 5 at 2.43 5.78 6.76x0.85 9.94 width 1.02 height 2.05 sill 0.08 balcony running pattern scrolls shutters none
+clear
+row 0 at 2.43 9.94 width 1.38 height 3.88 sill 1.3 head low frame stone above key joinery 756f62
+base 1.3 bdb3a3
+grooves rows 0 1
+courses none
+course 9.05 0.23 bfb39e
+course 17.95 0.17
+cornice yes
+corners no
+pipe 0.85
+pipe 12.16
+dormers square width 1.12 at 3.12 6.55 9.97
+gate 6.23 4.20 5.28 arch 292a28
+door 11.35 0.94 2.85 straight 48443b
+roof mansard 2.5
+
+# Four-axis limestone house with a full lower balcony and a central upper balcony. Dense tree cover obscures the roof and upper windows, ground partly guessed.
+front 1150.789 641.949
+wall ashlar c8bfb0
+ground 4.02
+floors 5 3.58 3.12 3.08 3.02 3.29
+row * at 1.79 4.54 6.38 9.14 width 1.18 height 2.08 sill 0.19 frame moulded joinery e4e1d6 shutters folding e0dbce balcony rail pattern scrolls
+row 1 height 2.15 sill 0.28 frame flat
+row 2 height 2.18 sill 0.12 above triangle balcony running
+row 3 height 2.03 sill 0.17 above flat
+row 4 height 2.02 sill 0.16 balcony running 3.48 7.45
+row 5 height 1.93 sill 0.18
+grooves rows 0 1
+courses bands
+cornice yes
+course 3.97 0.14
+course 7.51 0.17
+course 10.65 0.13
+course 13.73 0.15
+course 16.73 0.19
+clear
+pipe 10.31
+shop 4.12 8.04 393733 kind boutique
+door 9.27 1.18 2.78 straight 283330
+roof mansard
+
+# Two-bay limestone hotel with individual iron balconies and a mansard. Leaves obscure the upper right bay.
+front 1158.841 640.937
+wall ashlar d6cbb7
+ground 4.25
+floors 5 2.85 3.02 3.02 3.02 3.28
+row * at 1.39 4.17 width 1.32 height 2.18 sill 0.19 frame stone joinery e4dfd2 balcony single pattern scrolls
+row 1 height 2.05 sill 0.17 balcony rail
+row 2 height 2.23 balcony rail
+row 3 height 2.24 balcony running 0.31 2.53 3.05 5.32
+row 4 height 2.21
+row 5 height 2.12 balcony running
+grooves rows 0 1
+courses thin
+cornice yes
+corners no
+course 4.24 0.17
+course 7.1 0.16
+course 10.12 0.17
+course 16.16 0.2
+pipe 5.56
+clear
+row 0 at 1.35 width 1.35 height 2.37 sill 0.93 frame stone joinery 302b26
+dormers square width 1.25 at 1.39 4.17
+door 4.08 1.72 3.16 straight 292521 canopy
+roof mansard 3.2
+
+# Narrow limestone apartment house with two window axes and a dark shopfront. Trees obscure much of the left axis.
+front 1161.340 637.223
+wall ashlar cfc6b5
+ground 3.94
+floors 6 3.03 3.0 3.18 3.05 2.77 3.07
+dormers square width 1.05 at 2.76 5.03
+row * at 2.76 5.03 width 1.28 height 2.05 sill 0.37 frame moulded joinery e1ded4 shutters folding d6d2c7 balcony rail pattern scrolls
+row 1 height 2.02 sill 0.25
+row 2 height 2.28 sill 0.12 above flat balcony running 1.15 4.17
+row 3 height 2.04 sill 0.33
+row 4 height 2.02 sill 0.27
+row 5 height 2.02 sill 0.13 shutters open e2ded2 balcony running
+row 6 width 1.18 height 1.77 sill 0.31 shutters none frame flat balcony rail
+clear
+grooves rows 0 1
+courses thin
+course 3.91 0.17
+course 6.91 0.19
+course 9.96 0.14
+course 16.12 0.19
+panel 0 6.65 18.97 22.03 plaster a7aaa6
+cornice yes
+corners no
+door 1.17 1.17 3.32 low 482521 carved
+shop 4.42 4.26 171c20 kind boutique
+roof mansard
+
+# Limestone corner house with four window axes and a hair salon. Dense foliage hides most of the upper floors.
+front 1160.187 627.104
+wall ashlar d9d0bf
+ground 4.35
+floors 5 3.75 3.95 3.75 4.65 3.18
+row * at 1.87 4.75 7.46 11.27 width 1.32 height 2.55 sill 0.38 frame moulded joinery e9e4da shutters folding e5dfd3 balcony rail pattern scrolls
+row 1 height 1.95 sill 0.55 above key balcony single
+row 2 height 2.65 sill 0.08 balcony running
+row 4 height 2.35 sill 0.52
+row 5 height 2.1 sill 0.12 balcony running
+grooves rows 1 1
+courses thin
+course 4.35 0.19
+course 8.05 0.23
+course 12.02 0.2
+course 15.8 0.15
+course 20.36 0.28
+cornice yes
+clear
+row 0 at 9.82 width 1.18 height 2.02 sill 1.78 frame stone joinery e3ded0
+base 0.62 bbb3a5
+setback 0.85
+dormers none
+shop 3.02 5.96 453d36 kind hair
+door 7.62 1.32 3.35 low 75452c carved
+gate 12.25 2.12 3.83 straight 222623
+roof flat 0.75
+
+# Limestone commercial frontage with a broad glazed iron bay, individual balconies and a recessed upper floor.
+front 1169.992 619.293
+wall ashlar d9d0bf
+ground 4.35
+floors 5 3.75 3.95 3.75 4.65 3.18
+row * at 1.02 4.23 7.78 12.23x2.58 16.6 width 1.43 height 2.55 sill 0.42 frame flat joinery e9e5dc shutters folding e7e2d7 balcony rail pattern scrolls
+row 1 height 2.32 sill 0.18 above key balcony single
+row 2 height 2.62 sill 0.3
+row 3 height 2.5 sill 0.35
+row 4 height 2.5 sill 0.45 above key
+row 5 at 1.02 4.23 7.78 12.23x3.95 16.6 height 2.15 sill 0.12 balcony running shutters none
+bay 12.37 width 4.35 depth 0.78 rows 2 4 iron
+grooves rows 1 1
+courses thin
+course 4.35 0.2
+course 8.1 0.26
+course 12.05 0.25
+course 15.8 0.17
+course 20.36 0.28
+cornice yes
+pipe 20.82
+clear
+base 0.45 b9b1a3
+setback 0.85
+dormers none
+shop 2.49 4.89 304844 kind books
+shop 7.40 4.89 304844 kind books
+shop 12.78 5.64 49433e kind hair
+shop 18.44 5.64 49433e kind hair
+roof flat 0.75
+
+# Narrow cut corner with a grey glazed entrance and a single stack of iron balconies.
+front 1193.945 617.945
+wall ashlar d8cbb7
+ground 5.35
+floors 5 3.65 3.05 3.05 2.95 2.75
+row * at 1.545 width 1.34 height 2.4 sill 0.15 joinery e6e1d5 shutters folding e4dfd0 panes yes balcony single pattern scrolls frame none
+row 1 height 2.15 head low above key frame stone
+row 2 height 2.35 balcony rail
+row 3 height 2.35
+row 4 height 2.4 head round frame moulded above arch
+row 5 height 2.05 sill 0.08 balcony running pattern scrolls shutters none
+clear
+base 1.3 bdb3a3
+grooves rows 0 1
+courses none
+course 9.05 0.23 bfb39e
+course 17.95 0.17
+cornice yes
+corners no
+dormers square width 1.16 at 1.545
+door 1.54 1.54 4.12 low 55595a
+roof mansard 2.5
+
+# Ornate limestone frontage with a recessed centre, stone gallery and carved projecting bays. Ground partly guessed behind cars.
+front 1205.102 615.921
+wall ashlar d8cbb7
+ground 5.35
+floors 5 3.65 3.05 3.05 2.95 2.75
+row * at 0.98x2.05 4.95 8.12 12.28x2.25 16.13 width 1.32 height 2.45 sill 0.15 joinery e5dfd2 panes yes shutters folding e2ddcf balcony single pattern scrolls frame none
+row 1 at 1.02x1.85 4.95 8.12 12.28x1.98 16.13 height 2.25 head low frame stone above key balcony rail
+row 2 height 2.6 sill 0.12 balcony running 0.00 15.15 pattern stone at 1.01x1.98 4.95 8.12 12.28x2.25 16.13
+row 3 height 2.4 at 1.01x1.98 4.95 8.12 12.28x2.25 16.13 balcony rail
+row 4 height 2.5 head round frame moulded above arch balcony running 0.00 2.30 3.40 9.75 10.80 13.75 15.33 16.93 pattern scrolls at 1.01x1.98 4.95 8.12 12.28x2.25 16.13
+row 5 at 16.13 width 1.3 height 2.05 sill 0.08 balcony running 15.15 20.15 pattern scrolls shutters none
+clear
+row 0 at 4.95 8.12 12.28 16.13x1.33 width 2.1 height 2.82 sill 1.3 head low frame stone above key joinery 706b60
+vents
+base 1.3 bdb3a3
+grooves rows 0 1
+courses none
+course 9.05 0.25 bfb39e
+course 17.95 0.17
+cornice yes
+corners no
+relief console along 0.45 14.85 9.05 width 0.85
+relief cartouche at 3.00 7.65 width 0.68
+relief cartouche at 6.54 7.65 width 0.68
+relief cartouche at 10.20 7.65 width 0.68
+relief cartouche at 0.98 19.25 width 0.88
+relief cartouche at 12.28 19.25 width 0.88
+dormers square width 1.15 at 4.95 8.12
+roof mansard 2.5
+
+# Ornate limestone mansion with arched upper windows and wrought iron balconies. Forecourt gates and a nearer wing obscure the lower floors and right end, ground partly guessed.
+front 1223.846 621.115
+wall ashlar d5c9b6
+ground 4.32
+floors 5 4.22 3.53 3.49 2.84 2.16
+courses thin
+cornice yes
+corners no
+grooves rows 0 1
+row * at 0.88x1.00 4.64x1.76 7.53 10.94 width 1.12 height 2.35 sill 0.16 frame stone joinery e5e0d3 panes yes shutters folding e5dfd0 balcony single pattern scrolls
+row 1 at 0.65x1.02 4.64x1.76 7.53 10.94 height 2.92 sill 0.67 head low above key balcony none
+row 2 height 2.32
+row 3 height 2.30
+row 4 height 1.85 sill 0.12 head round frame moulded above arch shutters none
+row 5 at 0.68x0.96 6.30x0.85 7.53 10.94 height 1.05 sill 0.74 frame flat shutters none balcony none
+clear
+row 0 at 0.65x1.02 7.53 10.94 width 1.12 height 2.66 sill 0.74 frame stone joinery ddd8cb panes yes
+course 8.08 0.20
+course 15.36 0.13
+course 18.21 0.27
+course 18.93 0.18
+relief console along 2.94 6.34 18.20 width 0.40
+dormers none
+crown pediment at 4.64 width 2.25
+door 4.64 2.10 3.66 arch 393c37 carved
+roof mansard 3.15
+
+# Formal limestone wing with four window axes, rusticated lower floors, a stone terrace and iron balconies. Ground partly guessed behind parked vehicles.
+front 1228.299 613.716
+wall ashlar d8cbb7
+ground 5.22
+floors 5 3.87 2.72 3.27 3.27 2.21
+row * at 1.48 4.45 7.41 10.38 width 1.24 height 2.18 sill 0.22 joinery e5e1d5 panes yes frame stone balcony single pattern geometric
+row 1 height 2.07 sill 0.18 head low balcony rail
+row 2 height 1.86 sill 0.13 balcony running pattern stone
+row 3 height 2.17 sill 0.20
+row 4 height 1.84 sill 0.18 head round frame moulded
+row 5 height 1.48 sill 0.13 balcony running pattern geometric
+courses none
+cornice yes
+corners no
+base 1.65 c6bcab
+grooves rows 0 1
+course 1.75 0.22
+course 5.20 0.16
+course 8.92 0.29
+course 16.62 0.12
+course 18.26 0.26
+relief console along 0.25 11.61 18.26 width 0.44
+relief cartouche at 2.97 7.85 width 0.60
+relief cartouche at 5.93 7.85 width 0.60
+relief cartouche at 8.90 7.85 width 0.60
+clear
+row 0 at 1.48 4.45 7.41 10.38 width 1.24 height 2.28 sill 2.35 head low frame stone above key joinery e5e1d5 panes yes shutters folding e4dfd1
+vents
+dormers square width 1.03 at 1.48 4.45 7.41 10.38
+roof mansard 3.15
+
+# Single-storey limestone corner pavilion with broad steel-framed glazing. Cars obscure part of the plinth.
+front 1244.265 612.230
+wall ashlar d5c5b0
+ground 4.74
+floors 0
+base 0.83 b9a58f
+grooves
+courses none
+cornice yes
+corners no
+clear
+row 0 at 2.25x2.34 9.98x3.91 14.13x2.29 17.47x2.27 height 2.79 sill 0.86 window studio joinery 383c3b frame none
+course 4.37 0.15
+dormers none
+door 5.79 2.42 3.67 straight 373c3c
+roof flat 0.15

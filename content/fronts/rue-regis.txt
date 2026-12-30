@@ -1,0 +1,213 @@
+# Rue Regis. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Warm plaster corner house with five main bays and horizontal black guards. A car hides the shop base.
+front 404.695 918.951
+wall plaster dfcfb9
+ground 3.04
+floors 4 2.89 2.87 2.89 3.18
+row * at 1.58 4.44 6.94 9.58 12.55 width 1.11 height 2.05 sill 0.17 frame none joinery e8e4dc shutters folding e4daca balcony rail pattern modern
+row 1 height 2.04 sill 0.15
+row 2 height 2.08 sill 0.16
+row 3 height 1.97 sill 0.2
+row 4 height 1.86 sill 0.2
+courses none
+cornice yes
+corners no
+course 3.03 0.16
+course 6.0 0.15
+course 8.94 0.16
+course 11.9 0.18
+base 0.38 c9b9a6
+clear
+row 0 at 1.62 4.65 7.03x0.8 width 1.05 height 1.97 sill 0.28 shutters folding e0d5c5 joinery e0d7c9
+pipe 14.28
+dormers none
+shop 11.47 5.80 28304b kind bank
+roof zinc
+
+# Golden stone townhouse with four window axes, a central balcony and two dark shopfronts.
+front 415.386 912.750
+wall ashlar dfc9a7
+ground 3.55
+floors 4 2.69 2.97 2.52 5.09
+row * at 1.59 4.31 5.72 8.49 width 1.12 height 1.95 sill 0.18 frame flat joinery e7dfd2 shutters folding d9d2c5 balcony rail pattern scrolls
+row 1 at 1.59x1.17 4.31x0.97 5.72x0.97 8.49x1.17 height 1.92 sill 0.08
+row 2 at 1.59x1.17 4.31x0.97 5.72x0.97 8.49x1.17 height 2.05 sill 0.12 balcony running 3.48 7.08 pattern bars
+row 3 height 1.61 sill 0.22 frame moulded
+row 4 height 1.62 sill 0.12 frame moulded
+grooves rows 1 2
+courses bands
+course 3.55 0.14
+course 6.37 0.19
+course 9.49 0.23
+course 12.13 0.13
+course 15.83 0.30
+cornice yes
+pilaster 3.22 0.49 9.55 14.15
+pilaster 6.89 0.49 9.55 14.15
+relief frieze at 5.12 11.72 width 2.36
+relief console along 0.65 9.7 15.48 width 0.34
+clear
+pipe 0.08
+dormers none
+shop 2.04 3.98 51483c awning 554c40 kind boutique
+door 5.13 1.36 2.86 straight 40362b carved
+shop 8.38 3.76 192238 awning 162640 kind vacant
+roof zinc
+
+# Golden limestone apartment house with six axes, a recessed attic and a broad shuttered garage. A car hides the entrance threshold.
+front 425.938 906.666
+wall ashlar dcc8a7
+ground 3.55
+floors 5 2.82 2.76 2.74 2.69 3.13
+row * at 1.85 4.1 6.15 7.75 9.9 12.1 width 1.05 height 1.95 sill 0.15 frame moulded above flat joinery e9e2d5 shutters folding ded6c7 balcony rail pattern scrolls
+row 1 width 1.12 height 2.05 sill 0.2
+row 2 height 1.95 sill 0.15
+row 3 height 1.95 sill 0.15
+row 4 height 1.85 sill 0.12
+row 5 at 2.05 4.25 6.3 7.9 9.95 12.05 width 0.95 height 1.65 sill 0.2 frame none above none shutters none balcony running pattern bars
+setback 0.90
+courses thin
+cornice yes
+corners no
+course 3.5 0.16
+course 6.4 0.16
+course 9.2 0.17
+course 12.0 0.2
+course 14.7 0.22
+course 16.25 0.32
+clear
+row 0 at 1.85 4.2 width 1.95 height 1.4 sill 1.2 frame flat shutters folding e4dac6 joinery e4dac6
+relief garland at 7.05 3.02 width 1.25
+pipe 13.85
+dormers none
+door 7.05 1.42 2.85 straight 302b23
+gate 11.10 5.80 2.7 straight 625e55
+roof zinc
+
+# Golden limestone apartment house with five bays, flower boxes and a central entrance. Parked cars hide the foot of the wall.
+front 437.921 899.758
+eaves -1.05
+wall ashlar d9c39e
+ground 3.68
+floors 4 2.73 2.80 2.72 4.47
+row * at 2.39 4.78 7.22 9.48 11.76 width 1.03 height 1.88 sill 0.16 joinery e6dfd2 shutters folding d8cdb9 balcony rail pattern scrolls frame flat
+row 1 height 1.99 sill 0.12
+row 2 height 1.89 sill 0.13
+row 3 height 1.84 sill 0.15
+row 4 height 1.73 sill 0.15
+grooves rows 1 1
+courses bands
+cornice yes
+corners no
+course 3.68 0.16
+course 6.5 0.19
+course 9.43 0.18
+course 12.25 0.2
+course 15.87 0.29
+relief console along 1.1 13.1 15.6 width 0.22
+pipe 0.78
+clear
+row 0 at 2.37x2.04 4.77x2.04 9.45x1.2 11.56x1.75 height 1.58 sill 1.35 joinery d9d2c4 frame flat blind 4
+base 0.65 bcae98
+dormers none
+door 7.25 1.37 2.94 straight 242821
+roof zinc
+
+# Return of the limestone corner house with five unevenly spaced bays, a recessed terrace and shuttered ground premises.
+front 449.744 892.885
+wall ashlar d9d0bf
+ground 3.65
+floors 5 2.68 2.90 3.04 2.98 2.05
+row * at 1.21 3.65 5.64 7.63 10.29 width 1.06 height 2.05 sill 0.12 frame flat joinery e9e5dc shutters folding e4dfd5 balcony rail pattern scrolls
+row 1 height 2.02 sill 0.1 frame none
+row 2 height 2.04 sill 0.1 frame moulded above triangle
+row 3 height 2.16 sill 0.04 frame flat
+row 4 height 1.96 sill 0.09 frame flat
+row 5 at 1.97 5.23 9.93 width 1.04 height 1.73 sill 0.08 shutters none balcony running pattern scrolls
+courses none
+cornice yes
+corners yes
+grooves rows 0 1
+course 3.65 0.16 cfc5b4
+course 6.45 0.23 d8cebc
+course 9.1 0.13 d8cebc
+course 12.65 0.36 d8cebc
+course 15.99 0.25 d8cebc
+pilaster 11.59 0.49 6.45 12.65
+pilaster 13.05 0.48 6.45 12.65
+relief garland at 3.65 8.75 width 0.85
+relief garland at 5.64 8.75 width 0.85
+relief garland at 7.63 8.75 width 0.85
+clear
+row 0 at 2.83x1.13 5.08x1.94 width 1.13 height 1.53 sill 1.37 bars yes frame flat joinery cbbdaa
+vents
+setback 1.15
+dormers none
+door 1.04 1.78 2.76 straight cbbba7
+shop 10.19 6.21 c4b49e kind vacant
+roof zinc 1.65
+
+# Long orange brick flank with four bows, paired entrance surrounds and a blind panel. End spacing reconciled across views and plinth continued behind cars.
+front 433.995 915.616
+wall brick d69a72
+ground 3.48
+floors 6 3.04 3.12 3.12 3.47 2.10 4.91
+base 0.84 bcae9e
+panel 0 64.16 0.84 6.92 plaster dfcaba
+panel 0 64.16 16.22 18.52 ashlar e8d9c4
+panel 0 18.09 18.53 23.51 plaster 797b7e
+panel 18.11 21.33 18.53 23.51 ashlar e8d9c4
+relief cartouche at 19.72 21.27 width 0.82
+panel 21.35 27.91 18.53 23.51 plaster 797b7e
+panel 27.93 31.15 18.53 23.51 ashlar e8d9c4
+relief cartouche at 29.54 21.27 width 0.82
+panel 31.17 39.03 18.53 23.51 plaster 797b7e
+panel 39.05 42.27 18.53 23.51 ashlar e8d9c4
+relief cartouche at 40.66 21.27 width 0.82
+panel 42.29 49.09 18.53 23.51 plaster 797b7e
+panel 49.11 52.33 18.53 23.51 ashlar e8d9c4
+relief cartouche at 50.72 21.27 width 0.82
+panel 52.35 64.16 18.53 23.51 plaster 797b7e
+courses none
+corners no
+cornice yes
+row * at 2.19x0.98 7.17 10.15 13.08 16.05 19.72x1.88 23.12 26.56 29.54x1.88 32.78 36.72 40.66x1.88 44.17 47.66 50.72x1.88 53.96 56.50 59.16 62.65x0.98 width 1.10 height 2.14 sill 0.08 frame flat e7d6bd above flat joinery eee8df shutters folding e5ded2 balcony single pattern scrolls
+row 1 at 2.19x0.98 4.64 7.17 10.15 13.08 16.05 19.72x1.88 23.12 26.56 29.54x1.88 32.78 36.72 40.66x1.88 44.17 47.66 50.72x1.88 53.96 56.50 59.16 62.65x0.98 blind 2 height 2.17 sill 0.06 head low frame moulded e7d8c8 above none balcony rail pattern rings
+row 2 balcony rail
+row 4 height 2.12 above key
+row 5 height 1.53 sill 0.06 head low above none balcony running
+row 6 at 7.17 10.15 13.08 16.05 19.72x1.90 23.12 26.56 29.54x1.90 32.78 36.72 40.66x1.90 44.17 47.66 50.72x1.90 53.96 56.50 59.16 width 1.13 height 1.49 sill 0.20 frame stone e8d9c4 above flat balcony rail pattern bars
+course 18.27 0.24 e6d6bd
+bay 19.72 width 2.66 depth 0.86 rows 2 5 stone
+bay 29.54 width 2.66 depth 0.86 rows 2 5 stone
+bay 40.66 width 2.40 depth 0.86 rows 2 5 stone
+bay 50.72 width 2.66 depth 0.86 rows 2 5 stone
+clear
+row 0 at 2.19x0.98 4.64 7.17 10.15 13.08 16.05 19.72x1.78 26.21x1.78 29.54x1.78 32.78 36.72 40.66x1.78 44.42x1.78 50.72x1.78 53.96 56.50 59.16 62.65x0.98 width 1.13 height 1.84 sill 1.15 frame none joinery ece5db shutters folding e5ded2
+door 23.20 1.78 2.83 straight 342b26 carved
+door 47.60 1.78 2.83 straight 342b26 carved
+course 3.38 0.13 d6c3af
+course 6.37 0.19 e4d4bf
+course 14.99 0.11 e7d7c1
+course 16.02 0.25 e9dac3
+relief frieze along 0.26 63.90 15.13 width 0.27
+relief frieze along 21.76 27.45 3.58 width 0.44
+relief cartouche at 24.68 3.95 width 1.25
+relief frieze along 42.57 48.52 3.58 width 0.44
+relief cartouche at 45.60 3.95 width 1.25
+relief cartouche at 19.72 6.37 width 0.73
+relief cartouche at 29.54 6.37 width 0.73
+relief cartouche at 40.66 6.37 width 0.73
+relief cartouche at 50.72 6.37 width 0.73
+pipe 5.96
+pipe 17.56
+pipe 34.75
+pipe 52.89
+pipe 60.55
+dormers none
+crown pediment at 19.72 width 3.88
+crown pediment at 29.54 width 3.88
+crown pediment at 40.66 width 3.88
+crown pediment at 50.72 width 3.88
+roof mansard 3.4

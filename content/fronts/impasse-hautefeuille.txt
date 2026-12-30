@@ -1,0 +1,46 @@
+# Impasse Hautefeuille. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow plastered courtyard return with shuttered windows, partly hidden by a street sign and bins.
+front 1814.438 428.041
+eaves 2.50
+wall plaster d8d3c7
+ground 4.60
+floors 5 3.35 3.56 3.45 3.09 2.50
+row * at 1.06 width 1.18 height 2.00 sill 0.23 frame flat joinery e9e6dc shutters open e9e6dc balcony rail pattern bars
+row 1 width 1.35 height 1.76 sill 0.37 bars yes balcony none
+row 2 height 2.19 sill 0.22 balcony none
+row 3 height 2.10 sill 0.22 shutters none
+row 4 height 1.94 sill 0.20 shutters none
+row 5 height 1.64 sill 0.15
+courses thin
+corners no
+cornice yes
+clear
+dormers square width 1.25 at 1.06
+door 1.58 1.67 3.06 straight d9d8ce
+roof mansard 2.65
+
+# Weathered stone house with barred ground windows and a narrow end bay beside the turret. A nearer wall obscures the left portion, ground partly guessed.
+front 1802.011 424.102
+wall ashlar c6bcae
+ground 5.20
+floors 3 3.25 3.11 3.73
+row * at 1.45 4.65 7.85 11.05 14.25 17.45 20.49 23.08x0.73 width 1.08 height 2.18 sill 0.65 joinery d7d2c7 frame stone balcony rail pattern bars
+row 1 height 2.12 sill 0.76 balcony rail only 1 2 3 4 5 6 7 pattern bars
+row 2 height 2.12 sill 0.39 balcony rail only 1 2 3 4 5 6 7 pattern bars
+row 3 at 1.45 4.65 7.85 11.05 14.25 17.45 20.49 width 1.03 height 1.12 sill 0.48 balcony none
+clear
+row 0 at 1.45 4.65 7.85 11.05 14.25 17.45 20.49 23.08x0.83 width 1.06 height 2.77 sill 1.67 frame stone bars yes joinery 51463c
+base 0.64 a89f90
+courses none
+course 5.20 0.20 bdb3a2
+course 8.65 0.13 c4baa8
+course 11.95 0.15 c9bfad
+cornice yes
+corners yes
+pilaster 15.92 0.48 0.64 15.05
+pilaster 18.98 0.52 0.64 15.05
+pilaster 21.85 0.43 0.64 15.05
+pilaster 24.78 0.43 0.64 10.85
+dormers none
+roof zinc

@@ -1,0 +1,874 @@
+# Rue Saint-Romain. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow cut corner with carved stone consoles and iron balconies, partly obscured by a traffic light.
+front 121.088 879.644
+wall pale dfcfb8
+ground 3.65
+floors 5 4.3 3.35 3.35 2.85 3.19
+row * grid 1 width 1.82 height 2.38 sill 0.18 frame moulded above key joinery e9e6dc shutters folding e1dbcf balcony rail pattern scrolls
+row 1 height 2.58 sill 0.25 head low
+row 2 height 2.42 sill 0.08 balcony running pattern scrolls
+row 3 height 2.43 sill 0.08 balcony single pattern scrolls above flat
+row 4 height 2.18 sill 0.12 balcony rail pattern scrolls
+row 5 height 2.28 sill 0.1 balcony running pattern scrolls
+courses none
+cornice yes
+corners yes
+grooves rows 0 0
+course 3.6 0.24 d5c6af
+course 7.95 0.18 d8c7aa
+course 14.65 0.18 d8c7aa
+course 17.5 0.15 d8c7aa
+relief mask at 1.58 7.35 width 0.57
+relief cartouche at 1.58 14.25 width 0.55
+clear
+dormers square width 1.55 count 1
+shop 1.58 3.08 d8cbb8 surround stone kind boutique
+roof mansard 3.6
+
+# Pale buff brick apartment house with two glazed stone bays, ornate iron balconies and broad stone-framed shopfronts.
+front 128.582 893.725
+wall pale dfcfb8
+ground 3.65
+floors 5 4.3 3.35 3.35 2.85 3.19
+row * at 5.65 9.05 13.85 17.05 20.8 24.05 27.55 width 1.28 height 2.38 sill 0.18 frame stone above key joinery e9e6dc shutters folding e1dbcf balcony rail pattern scrolls
+row 1 height 2.58 sill 0.25
+row 2 height 2.42 sill 0.08 balcony running 3.15 11.05 15.25 18.65 22.35 29.45 pattern scrolls
+row 3 height 2.43 sill 0.08 balcony single pattern scrolls above flat
+row 4 height 2.18 sill 0.12 balcony rail pattern scrolls
+row 5 height 2.28 sill 0.1 balcony running 3.15 11.05 15.25 18.65 22.35 29.45 pattern scrolls
+bay 13.85 width 2.95 depth 0.85 rows 1 5 stone
+bay 20.8 width 2.95 depth 0.85 rows 1 5 stone
+courses none
+cornice yes
+corners yes
+grooves rows 0 0
+course 3.6 0.24 d5c6af
+course 7.95 0.18 d8c7aa
+course 14.65 0.18 d8c7aa
+course 17.5 0.15 d8c7aa
+pilaster 3.25 0.32 3.65 20.5
+clear
+dormers square width 1.55 at 5.65 9.05 17.05 24.05 27.55
+shop 2.81 5.44 d8cbb8 surround stone kind boutique
+shop 8.29 5.43 d8cbb8 surround stone kind boutique
+shop 13.53 4.86 c9bda9 surround stone kind boutique
+door 17.05 2.02 2.92 straight 393632
+shop 22.53 7.58 c9bda9 surround stone kind boutique
+door 28.05 2.12 2.92 straight 393632
+roof mansard 3.6
+
+# Golden limestone house with six axes, deep projecting sills, a carved carriage gate and two commercial fronts.
+front 141.547 914.524
+eaves -1.65
+wall ashlar d8c5a5
+ground 3.52
+floors 4 2.94 3.20 3.02 4.01
+row * at 2.23 4.99 7.71 11.52 14.30 17.17 width 1.30 height 2.12 sill 0.13 shutters open e9e5da joinery ece7dc panes yes balcony rail pattern scrolls frame none
+row 1 height 2.12 sill 0.12 above key
+row 2 height 2.22 sill 0.10 above key
+row 3 height 1.95 sill 0.08 balcony rail only 1 2 4 5 6
+row 4 height 1.76 sill 0.06 balcony none
+grooves rows 1 1
+courses none
+course 3.47 0.15
+course 6.46 0.21
+course 15.09 0.25
+relief frieze along 0.15 19.33 15.40 width 0.40
+cornice yes
+corners no
+pipe 0.12
+clear
+dormers none
+shop 2.46 4.81 60373b kind vacant
+shop 7.29 4.81 60373b kind vacant
+gate 11.49 2.36 2.83 arch 96643e carved
+shop 16.46 5.84 d8dbd3 kind boutique
+roof zinc
+
+# Two-bay limestone return with ornate iron balconies and square dormers. Tree obscures the left bay, ground partly guessed.
+front 136.165 926.387
+eaves -0.86
+wall ashlar d9cdb8
+ground 6.1
+floors 1 6.70
+base 1.06 c6bba8
+courses none
+cornice yes
+corners yes
+course 6.1 0.19
+course 12.05 0.12
+row * at 1.55 4.24 width 1.38 height 4.63 sill 0.42 head low frame stone above key joinery 928f81 panes yes balcony single pattern scrolls
+clear
+row 0 at 1.55 4.24 width 1.39 height 4.12 sill 1.36 head low frame stone above key joinery 928f81 panes yes bars yes
+vents
+relief mask at 1.55 11.77 width 0.4
+relief mask at 4.24 11.77 width 0.4
+relief mask at 1.55 6.1 width 0.38
+relief mask at 4.24 6.1 width 0.38
+dormers square width 1.51 at 1.55 4.24
+roof mansard 2.65
+
+# Interwar brick apartments with a tall projecting central bay, stepped terraces and a black iron entrance.
+front 149.583 927.429
+wall brick b87561
+base 3.6 d2c5b1
+ground 3.6
+floors 6 2.65 3.15 3.15 3.05 3.35 3.19
+courses none
+corners no
+cornice yes
+row * at 1.77x1.24 3.94x0.55 6.13x2.08 width 1.24 height 2.18 sill 0.72 shutters folding e3dfd5 joinery e7e3db frame none above flat balcony single only 1 3 pattern geometric
+row 1 at 1.77x1.28 3.88x0.48 6.2x1.57 height 2.04 sill 0.15 above none
+row 2 height 2.14 sill 0.72 at 1.77x1.24 3.83x0.40 6.13x2.08
+row 3 height 2.13 sill 0.73 at 1.77x1.24 3.83x0.40 6.13x2.08
+row 4 height 2.03 sill 0.73 at 1.77x1.24 3.83x0.40 6.13x2.08
+row 5 at 6.13x2.08 height 2.22 sill 0.42 above none balcony single pattern geometric
+row 6 at 6.13x1.91 height 1.96 sill 0.57 balcony single pattern bars
+bay 6.12 width 4.18 depth 0.88 rows 2 6 stone
+clear
+row 0 at 6.2 width 1.55 height 2.08 sill 0.91 shutters folding e3dfd5 joinery e7e3db frame none
+course 0.91 0.11 c9bda9
+course 5.91 0.54 d5c8b5
+course 15.38 0.19 d8ccbb
+course 16.49 0.27 d8ccbb
+course 17.52 0.48 d8ccbb
+course 20.48 0.22 d8ccbb
+course 21.12 0.23 d8ccbb
+dormers none
+gate 1.76 2.47 3.15 straight 222829
+roof flat 0.4
+
+# Narrow curved section of the brick corner with a shuttered side light and wrapping iron balconies.
+front 153.086 932.737
+wall brick b87561
+base 3.6 d2c5b1
+ground 3.6
+floors 6 2.65 3.15 3.15 3.05 3.35 3.19
+courses none
+corners no
+cornice yes
+row * at 0.43 width 0.78 height 2.37 sill 0.1 shutters folding e3dfd5 joinery e7e3db frame none balcony running pattern bars
+row 1 height 2.03 sill 0.12 pattern geometric
+row 2 height 2.43
+row 3 height 2.4
+row 4 height 2.32
+row 5 empty balcony running pattern bars
+row 6 empty balcony none
+clear
+row 0 at 0.43 width 0.78 height 2.05 sill 0.9 shutters folding e3dfd5 joinery e7e3db frame none
+panel 0 1.83 3.6 6.1 ashlar d2c5b1
+course 0.85 0.13 d5c8b5
+course 5.89 0.48 d5c8b5
+course 9.04 0.47 d8ccbb
+course 12.16 0.47 d8ccbb
+course 15.24 0.49 d8ccbb
+course 16.48 0.23 d8ccbb
+setback 2.10
+dormers none
+roof flat 0.4
+
+# Rounded brick corner with curved iron balconies, a pale stone base and a recessed roof terrace.
+front 155.399 933.165
+wall brick b87561
+base 3.6 d2c5b1
+ground 3.6
+floors 6 2.65 3.15 3.15 3.05 3.35 3.19
+courses none
+corners no
+cornice yes
+row * at 0.98x1.43 2.46x0.74 width 1.43 height 2.37 sill 0.1 shutters folding e3dfd5 joinery e7e3db frame none balcony running pattern bars
+row 1 height 2.03 sill 0.12 pattern geometric
+row 2 height 2.43
+row 3 height 2.4
+row 4 height 2.32
+row 5 empty balcony running pattern bars
+row 6 empty balcony none
+clear
+row 0 at 0.98x1.43 2.46x0.74 width 1.43 height 2.05 sill 0.9 shutters folding e3dfd5 joinery e7e3db frame none
+course 0.85 0.13 d5c8b5
+course 5.89 0.48 d5c8b5
+course 9.04 0.47 d8ccbb
+course 12.16 0.47 d8ccbb
+course 15.24 0.49 d8ccbb
+course 16.48 0.23 d8ccbb
+setback 2.10
+dormers none
+roof flat 0.4
+
+# Interwar red brick return with a pale stone lower storey and a projecting window stack beside the courtyard gate.
+front 158.428 931.845
+wall brick b87561
+base 3.6 d2c5b1
+ground 3.6
+floors 6 2.65 3.15 3.15 3.05 3.35 3.19
+courses none
+corners no
+cornice yes
+row * at 3.82 width 1.18 height 2.2 sill 0.18 shutters folding e3dfd5 joinery e7e3db frame none above flat balcony single pattern geometric
+row 1 at 3.62 height 2.05 sill 0.12 balcony rail
+row 2 sill 0.48 at 3.75x1.04 balcony rail
+row 3 sill 0.12 at 3.75x1.04 balcony rail
+row 4 sill 0.12 at 3.75x1.04 balcony rail
+row 5 height 2.12 sill 0.22 at 3.75x1.04 balcony rail
+row 6 height 1.65 sill 0.65 balcony none at 3.75x1.04
+clear
+row 0 empty
+course 5.88 0.54 d5c8b5
+course 15.4 0.28 d6c9b6
+course 17.15 0.5 d6c9b6
+course 19.85 0.28 d6c9b6
+dormers none
+roof flat 0.4
+
+# Brick and limestone entrance front behind an ornamental fence, upper storeys cropped and ground partly guessed.
+front 166.062 940.500
+wall ashlar dfcfb7
+ground 3.7
+floors 6 3.15 3.15 3.15 3.15 2.55 2.15
+base 0.85 b9aa95
+panel 0 4.95 3.7 18.85 brick b7795b
+courses none
+corners no
+cornice yes
+row * at 0.95x1.25 3.25 width 1.42 height 2.15 sill 0.25 frame none above flat joinery ece5d8 shutters folding e5d9c7 balcony single pattern geometric
+row 1 at 0.85x1.35 3.55x1.65 height 2.2 above none balcony rail pattern stone
+row 5 height 1.92 sill 0.18 balcony running pattern bars
+row 6 height 1.65 sill 0.2 above none balcony running pattern bars
+clear
+row 0 at 0.85 width 1.35 height 2.15 sill 0.85 shutters folding e5d9c7 joinery ece5d8
+course 16.3 0.25 d8c7ae
+dormers none
+door 3.65 1.65 2.95 low 382c28
+roof flat 0.35
+
+# Rounded limestone return with narrow windows, curved iron balconies and a brick attic, ground partly hidden by street furniture.
+front 162.341 943.076
+wall ashlar ddcfba
+ground 3.7
+floors 6 3.15 3.15 3.15 3.15 2.55 2.15
+base 0.85 b9ad9c
+panel 0 1.74 18.85 21 brick b98062
+courses none
+corners no
+cornice yes
+row * at 0.7 width 0.76 height 2.2 sill 0.22 frame none joinery ece6da shutters folding e6dece balcony running pattern geometric
+row 5 at 0.42 width 0.7 height 1.95 sill 0.15 balcony running pattern bars
+row 6 empty height 1.65 sill 0.15 balcony running pattern bars
+clear
+row 0 at 0.65 width 0.76 height 1.9 sill 0.95 shutters folding e6dece joinery ece6da
+course 16.3 0.28 d2c5b0
+course 18.85 0.18 d6cbb8
+dormers none
+roof flat 0.35
+
+# Rounded limestone corner with broad glazed openings and continuous curved iron balconies, brick attic above.
+front 161.268 944.390
+wall ashlar ddcfba
+ground 3.7
+floors 6 3.15 3.15 3.15 3.15 2.55 2.15
+base 0.85 b9ad9c
+panel 0 1.71 18.85 21 brick b98062
+courses none
+corners no
+cornice yes
+row * at 0.85 width 1.68 height 2.2 sill 0.22 frame none joinery ece6da shutters folding e6dece balcony running pattern geometric
+row 5 height 1.95 sill 0.15 balcony running pattern bars
+row 6 height 1.68 sill 0.15 balcony running pattern bars
+clear
+row 0 at 0.85 width 1.65 height 1.9 sill 0.95 shutters folding e6dece joinery ece6da
+course 16.3 0.28 d2c5b0
+course 18.85 0.18 d6cbb8
+dormers none
+roof flat 0.35
+
+# Curved limestone entrance flank with elaborate carving, partly obscured by signs and a streetlamp.
+front 150.971 953.611
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * empty
+clear
+row 0 empty
+panel 0.15 1.65 11.75 21.85 plaster d8c9ae
+course 2.25 0.22
+course 5.05 0.14
+course 11.12 0.32
+course 21.94 0.29
+relief mask at 1.34 5.92 width 0.67
+relief garland at 1.15 7.35 width 1.24
+relief frieze along 0 1.8 11.18 width 0.24
+roof flat 0.85
+
+# Limestone apartment front with a projecting bay, six window axes and recessed terraces, ground partly guessed behind cars.
+front 164.953 952.186
+wall ashlar d9cfbd
+ground 3.7
+floors 6 3.15 3.15 3.15 3.15 2.55 2.15
+base 0.85 b7afa3
+courses none
+corners no
+cornice yes
+row * at 0.7x0.85 3.95x1.8 6.6x0.82 8.55 11.2x0.83 14 width 1.6 height 2.15 sill 0.25 frame none joinery eae7de shutters folding e2ded3 balcony single only 1 2 4 6 pattern geometric
+row 1 at 0.7x0.85 3.65x1.6 6.6x0.82 8.55 11.2x0.83 14 height 2.05
+row 2 height 2.22
+row 3 height 2.18
+row 4 height 2.12
+row 5 height 1.95 sill 0.15 balcony running pattern geometric
+row 6 at 3.95x1.8 6.6x0.82 8.55 11.2x0.83 14 height 1.65 sill 0.2 balcony running pattern bars
+clear
+row 0 at 0.7x0.85 6.6x0.82 8.55 11.2x0.83 14 width 1.6 height 1.85 sill 0.95 frame none shutters folding e2ded3 joinery eae7de
+bay 3.95 width 3.95 depth 0.65 rows 2 4 stone
+course 6.8 0.18 cec2ae
+course 16.3 0.28 d2c5b0
+course 18.85 0.16 d6cbb8
+setback 1.10
+dormers none
+door 3.65 1.45 2.95 straight e7e3da
+roof flat 0.35
+
+# Grey plaster house with circular stair lights, white louvred shutters and a carved carriage entrance. Cars hide the pavement, ground partly guessed.
+front 172.719 964.674
+wall plaster cbc6bc
+ground 2.89
+floors 3 2.69 2.63 2.83
+row * at 1.37 4.03x0.79 6.49 9.11 11.89 width 1.24 height 2.02 sill 0.08 shutters open e4e1d8 joinery e7e4dc balcony rail only 1 3 4 5 pattern scrolls
+row 1 above flat
+row 2 height 1.98 sill 0.09
+row 3 height 1.62 sill 0.31 balcony rail only 4 5 pattern bars blind 2
+courses none
+course 2.89 0.14
+course 5.78 0.18
+course 8.61 0.23
+cornice yes
+corners no
+pipe 13.28
+clear
+row 0 at 1.37 8.96 11.89 width 1.33 height 1.73 sill 0.4 window blind joinery d2d0c8
+relief cartouche at 4.45 2.48 width 1.27
+dormers none
+gate 4.45 2.57 2.07 low 252522
+roof zinc
+
+# Plain plaster house with two white shuttered bays and a contrasting buff right bay. Cars obscure the entrance, ground partly guessed.
+front 178.488 973.950
+wall plaster e5e2da
+ground 3.69
+floors 5 2.95 2.68 2.69 1.99 2.37
+row * at 1.4 4.23 7.06 width 1.12 height 1.86 sill 0.15 joinery ece9e1 shutters open e6e3db balcony rail pattern bars
+row 1 height 2.1 sill 0.08 shutters none balcony rail only 2 3
+row 2 height 1.84 sill 0.06
+row 3 height 1.73 sill 0.13 balcony none
+row 4 height 1.31 sill 0.16 balcony rail only 3
+row 5 height 1.02 sill 0.29 balcony rail pattern bars
+courses none
+course 3.69 0.21
+course 14.48 0.29
+cornice yes
+corners no
+base 1.47 cfc4b2
+pipe 5.59
+clear
+row 0 at 4.23 7.06 width 1.15 height 1.91 sill 0.78 window blind joinery e4ded3
+dormers square width 1.45 at 7.06
+door 1.40 1.12 2.72 straight 895f3a
+roof zinc
+
+# Short limestone return with stacked iron balconies and a recessed top floor. Cars obscure the pavement.
+front 181.776 979.239
+wall ashlar d6cdbc
+ground 3.6
+floors 5 3.85 3.95 3.95 3.95 4.41
+row * at 1.42 width 1.82 height 2.55 sill 0.12 frame none joinery e6e4dc shutters folding e5e1d9 balcony running pattern geometric
+row 1 height 2.25 sill 0.15 balcony rail pattern geometric
+row 5 height 2.75
+setback 1.60
+clear
+row 0 at 1.42 width 1.82 height 2.05 sill 0.6 joinery e1dfd7 bars yes
+base 0.48 bdb5a7
+courses none
+corners no
+grooves
+course 3.5 0.18
+course 6.55 0.19
+course 7.28 0.22
+cornice yes
+dormers none
+roof flat 0.55
+
+# Narrow blind limestone return with alternating corner stones and a drainpipe.
+front 172.740 985.175
+wall ashlar d4c9b5
+ground 3.86
+floors 4 3.71 3.37 3.38 2.63
+cornice yes
+corners yes
+courses none
+row * empty balcony none
+clear
+row 0 empty
+pipe 1.79
+dormers none
+roof zinc
+
+# 1930s limestone apartments with recessed balconies and a setback top floor. Ground partly guessed behind hedges and cars.
+front 187.910 986.797
+wall ashlar d6cdbc
+ground 3.6
+floors 5 3.85 3.95 3.95 3.95 4.41
+row * at 2.15 6.4 10.55x1.95 13.15x1.15 15.85x1.25 width 1.65 height 2.65 sill 0.12 frame none joinery e6e4dc shutters folding e5e1d9 balcony rail only 1 2 pattern geometric
+row 1 height 2.25 sill 0.15 balcony rail only 1 2 3 pattern geometric
+row 2 balcony running 8.25 14.05 pattern geometric
+row 3 balcony running 8.25 14.05 pattern geometric
+row 4 balcony running 8.25 14.05 pattern geometric
+row 5 height 2.75 balcony running pattern geometric
+setback 1.60
+clear
+row 0 at 6.4 10.55x1.95 width 1.65 height 2.05 sill 0.6 joinery e1dfd7 shutters folding d8d5cc
+base 0.48 bdb5a7
+courses none
+corners no
+grooves
+course 3.5 0.18
+course 6.55 0.19
+course 7.28 0.22
+cornice yes
+pipe 17.32
+dormers none
+door 2.15 1.58 2.65 straight 292925
+gate 15.55 2.35 2.78 straight 252523
+roof flat 0.55
+
+# Limestone apartment house with a largely blind return above the adjoining low house.
+front 191.894 995.452
+wall ashlar d6cdbc
+ground 3.6
+floors 5 3.85 3.95 3.95 3.95 4.41
+row * empty
+clear
+row 0 empty
+cornice yes
+courses none
+corners no
+dormers none
+roof flat 0.55
+
+# Low white plaster house with unevenly spaced shuttered windows and a high parapet. Cars hide the foot of two doors.
+front 197.070 1003.704
+wall plaster e5e2db
+ground 3.58
+floors 1 3.93
+row * at 0.54x0.93 3.12x0.93 6.73 10.12 13.30 width 1.18 height 1.86 sill 0.16 shutters open e5e3dc joinery eae8e2 frame flat balcony rail only 5 pattern scrolls
+clear
+base 0.48 d1ccc2
+courses none
+course 3.58 0.15 d4d0c7
+course 6.05 0.37 d8d5cc
+cornice yes
+corners yes
+dormers none
+door 0.56 0.98 2.55 straight bbbab4
+gate 2.98 2.98 3.04 straight bbbab4
+door 6.97 1.38 2.23 straight 68272b
+door 9.98 0.96 2.79 straight 382c27
+shop 13.56 1.74 623536 awning 792e34 kind boutique
+roof flat 0.18
+
+# Two-axis plaster return with two narrow red shop windows and separate awnings.
+front 202.998 1013.180
+wall plaster e5e2db
+ground 3.52
+floors 4 2.56 2.59 2.68 2.92
+row * at 2.55 5.80 width 1.04 height 1.91 sill 0.05 frame flat shutters open e4e3df joinery e9e8e3 panes yes balcony rail pattern scrolls
+row 2 height 1.86
+row 3 height 1.71 sill 0.06
+row 4 width 0.94 height 1.32 sill 0.27 frame none shutters none
+courses none
+course 3.48 0.12
+course 6.12 0.20
+course 8.86 0.20
+course 11.59 0.29
+relief frieze along 0.10 6.98 11.59 width 0.30
+course 13.94 0.17
+cornice yes
+corners no
+base 0.48 d6d1c8
+clear
+dormers none
+shop 5.80 1.32 84232e awning 982b32 kind boutique
+roof zinc
+
+# Narrow cut corner with one axis and the red glazed entrance of the corner shop.
+front 206.341 1016.492
+wall plaster e5e2db
+ground 3.52
+floors 4 2.56 2.59 2.68 2.92
+row * at 1.53 width 1.10 height 1.91 sill 0.05 frame flat shutters open e4e3df joinery e9e8e3 panes yes balcony rail pattern scrolls
+row 2 height 1.86
+row 3 height 1.71 sill 0.06
+row 4 width 0.94 height 1.32 sill 0.27 frame none shutters none
+courses none
+course 3.48 0.12
+course 6.12 0.20
+course 8.86 0.20
+course 11.59 0.29
+relief frieze along 0.10 2.95 11.59 width 0.30
+course 13.94 0.17
+cornice yes
+corners no
+clear
+dormers none
+shop 1.53 2.36 81232e awning 902832 kind boutique
+roof zinc
+
+# Golden limestone mansion with two tall arched bays and carved keys. Garden wall hides the lower windows, ground partly guessed.
+front 127.528 913.916
+eaves -0.86
+wall ashlar dbcaad
+ground 6.1
+floors 1 6.70
+base 1.05 c6b697
+courses none
+cornice yes
+corners yes
+course 6.1 0.18
+course 12.35 0.13
+row * at 3.22 5.85 width 1.38 height 3.61 sill 1.88 head low frame stone above key joinery bcb5a5 panes yes balcony rail pattern bars
+clear
+row 0 at 3.22 5.85 width 1.38 height 3.55 sill 1.25 head low frame stone above key joinery bcb5a5 panes yes
+relief mask at 3.22 12.05 width 0.45
+relief mask at 5.85 12.05 width 0.45
+pipe 1.08
+dormers square width 1.45 at 3.18 5.8
+roof mansard 2.65
+
+# Long limestone mansion elevation with five unevenly spaced bays and individual wrought iron balconies.
+front 134.831 918.326
+eaves -0.86
+wall ashlar d7c9af
+ground 6.1
+floors 1 6.70
+base 0.95 c3b69f
+courses none
+cornice yes
+corners yes
+grooves rows 0 0
+course 6.1 0.21
+course 11.35 0.17
+row * at 1.68 5.42 7.51 9.65 11.77 width 1.19 height 3.83 sill 0.66 head low frame none joinery aaa99a panes yes balcony single pattern scrolls
+clear
+row 0 at 1.68 5.42 7.51 9.65 11.77 width 1.2 height 3.43 sill 1.86 head low frame flat joinery aaa99a panes yes
+vents
+pipe 14.02
+dormers round width 1.35 at 5.5 7.52 9.61 11.61
+roof mansard 2.65
+
+# Narrow garden return with a round-headed lower opening and carved garland. Fence hides the sill, ground partly guessed.
+front 133.196 929.511
+eaves -0.86
+wall ashlar d9cdb8
+ground 6.1
+floors 1 6.70
+base 1.06 c6bba8
+courses none
+cornice yes
+corners no
+course 6.1 0.19
+course 12.05 0.13
+row * at 1.61 width 1.72 height 4.18 sill 0.76 head straight frame moulded joinery 928f81 panes yes balcony rail pattern bars
+clear
+row 0 at 1.61 width 1.7 height 4.06 sill 1.32 head round frame stone above key joinery 928f81 panes yes
+relief garland at 1.61 11.42 width 1.79
+relief mask at 1.61 5.87 width 0.42
+pipe 2.83
+dormers none
+roof mansard 2.65
+
+# Monumental limestone frontage with four barred arches, buff upper panels and a high pierced parapet.
+front 145.239 942.713
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * at 3.76 8.12 12.62 17.08 width 1.78 height 2.85 sill 0.35 frame stone joinery e9e6de panes yes
+row 1 width 1.59 height 2.25 sill 0.2 above flat balcony single pattern scrolls
+row 2 height 2.85 sill 0.15 balcony rail pattern bars
+row 3 height 3.48 sill 0.05 above flat
+row 4 empty
+clear
+row 0 at 3.76 8.12 12.62 17.08 width 2.62 height 3.85 sill 2.55 head round frame moulded above key bars yes joinery bbbab0 panes yes
+vents
+course 2.25 0.22
+course 5.05 0.14
+course 11.12 0.32
+course 21.94 0.29
+panel 0.55 2.04 11.75 21.85 plaster d8c9ae
+panel 5.12 6.62 11.75 21.85 plaster d8c9ae
+panel 9.65 11.13 11.75 21.85 plaster d8c9ae
+panel 14.14 15.57 11.75 21.85 plaster d8c9ae
+panel 18.62 19.25 11.75 21.85 plaster d8c9ae
+relief frieze along 0 19.54 11.18 width 0.24
+relief console along 0.4 19.14 22.72 width 0.48
+pipe 15.44
+roof flat 0.85
+
+# Narrow curved stone return beside the sculpted entrance, seen very obliquely.
+front 149.649 951.480
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * empty
+clear
+row 0 empty
+panel 0.15 1.65 11.75 21.85 plaster d8c9ae
+course 2.25 0.22
+course 5.05 0.14
+course 11.12 0.32
+course 21.94 0.29
+relief mask at 0.46 5.92 width 0.67
+relief garland at 0.65 7.35 width 1.24
+relief frieze along 0 1.8 11.18 width 0.24
+roof flat 0.85
+
+# Grand recessed entrance up stone steps with a carved cartouche and a solid upper pier.
+front 149.546 953.024
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * empty
+clear
+row 0 empty
+course 7.56 0.24
+course 11.12 0.32
+course 21.94 0.29
+panel 0.3 2.21 11.75 21.85 plaster d8c9ae
+gate 1.25 2.45 6.65 arch 211e1b carved
+roof flat 0.85
+
+# Monumental stone arches below shallow iron balconies and two tall tiers between buff panels. Sloping perspective and cropped right jamb averaged across the four bays.
+front 157.258 962.025
+wall ashlar e2dacf
+ground 7.97
+floors 3 4.49 6.31 5.36
+dormers none
+courses none
+cornice yes
+corners no
+base 2.23 c8c0b4
+grooves rows 0 1
+row * at 3.08 7.89 12.92 18.29 width 1.95 height 4.02 sill 0.43 frame stone joinery e9e6de panes yes shutters none balcony none
+row 1 width 1.85 height 2.94 sill 0.23 above flat balcony single pattern bars
+row 2 height 4.73 sill 0.39 balcony rail pattern bars
+row 3 height 4.03 sill 0.43 above flat
+clear
+row 0 at 3.25 7.98 12.87 18.21 width 2.86 height 3.91 sill 2.54 head round frame moulded above key bars yes joinery 514b43 panes yes
+vents
+course 2.21 0.18
+course 5.02 0.14
+course 11.72 0.24
+course 12.03 0.19
+course 23.65 0.25
+panel 0.18 1.43 12.24 23.61 plaster d8c9ae
+panel 4.62 6.38 12.24 23.61 plaster d8c9ae
+panel 9.50 11.32 12.24 23.61 plaster d8c9ae
+panel 14.61 16.62 12.24 23.61 plaster d8c9ae
+panel 19.97 20.80 12.24 23.61 plaster d8c9ae
+relief frieze along 0.24 20.63 11.92 width 0.20
+relief console along 0.40 20.54 23.65 width 0.46
+pipe 0.29
+pipe 15.72
+roof flat 0.85
+
+# Single cut-corner bay with a barred round-headed window and tall stone-framed windows above.
+front 162.204 971.691
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * at 1.25 width 1.66 height 2.85 sill 0.35 frame stone joinery e9e6de panes yes
+row 1 width 1.52 height 2.25 sill 0.2 above flat balcony single pattern scrolls
+row 2 height 2.85 sill 0.15 balcony rail pattern bars
+row 3 height 3.48 sill 0.05 above flat
+row 4 empty
+clear
+row 0 at 1.25 width 2.28 height 3.85 sill 2.55 head round frame moulded above key bars yes joinery bbbab0 panes yes
+vents
+course 2.25 0.22
+course 5.05 0.14
+course 11.12 0.32
+course 21.94 0.29
+relief frieze along 0 2.5 11.18 width 0.24
+relief console along 0.3 2.2 22.72 width 0.42
+roof flat 0.85
+
+# Three-bay limestone wing with ochre panels, iron grilles and a plain left end beside the adjoining wall.
+front 167.547 978.594
+wall ashlar e2dacf
+ground 7.25
+floors 4 4.15 4.2 4.85 4.1
+dormers none
+courses none
+cornice yes
+corners no
+base 2.25 c8c0b4
+grooves rows 0 1
+row * at 4.18 9.04 14.03 width 1.83 height 2.85 sill 0.35 frame stone joinery e9e6de panes yes
+row 1 width 1.61 height 2.25 sill 0.2 above flat balcony single pattern scrolls
+row 2 height 2.85 sill 0.15 balcony rail pattern bars
+row 3 height 3.48 sill 0.05 above flat
+row 4 empty
+clear
+row 0 at 4.18 9.04 14.03 width 2.72 height 3.85 sill 2.55 head round frame moulded above key bars yes joinery bbbab0 panes yes
+vents
+course 2.25 0.22
+course 5.05 0.14
+course 11.12 0.32
+course 21.94 0.29
+panel 0.54 2.48 11.75 21.85 plaster d8c6a7
+panel 5.77 7.45 11.75 21.85 plaster d8c6a7
+panel 10.66 12.41 11.75 21.85 plaster d8c6a7
+panel 15.61 16.54 11.75 21.85 plaster d8c6a7
+relief frieze along 0 16.66 11.18 width 0.24
+relief console along 0.4 16.26 22.72 width 0.48
+pipe 0.22
+roof flat 0.85
+
+# Shuttered limestone house with a pediment over the left window and a continuous high balcony. Rightmost windows partly shaded.
+front 177.262 990.679
+wall ashlar d4c9b5
+ground 3.86
+floors 4 3.71 3.37 3.38 2.63
+cornice yes
+corners no
+courses none
+base 0.36 a99f90
+grooves rows 0 0
+row * at 1.93 6.43 9.52 12.60 width 1.35 height 2.57 sill 0.17 shutters open e5e3dc joinery e9e5db frame flat balcony rail pattern scrolls
+row 1 height 2.72 sill 0.15 above flat
+row 2 height 2.46 sill 0.14
+row 3 height 2.42 sill 0.13 balcony none
+row 4 height 1.86 sill 0.08 balcony running pattern bars
+clear
+row 0 at 1.93 6.43 9.52 12.60 width 1.33 height 2.13 sill 1.06 shutters open e5e3dc joinery e9e5db frame flat
+course 1.02 0.12
+course 3.83 0.19
+course 4.82 0.09
+course 7.15 0.12
+course 7.72 0.12
+course 11.21 0.17
+course 14.77 0.23
+crown pediment at 1.93 width 2.28
+pipe 3.84
+dormers gable width 1.38 at 6.43 9.52 12.60
+roof zinc
+
+# Carved limestone apartment house with four bays, ornate projecting balconies and a dark green carriage gate.
+front 184.446 1002.232
+wall ashlar d3c6b1
+ground 3.65
+floors 4 3.36 3.21 3.35 4.27
+courses thin
+cornice yes
+corners no
+grooves rows 0 1
+row * at 1.09 5.29 8.77 11.61 width 1.25 height 2.38 sill 0.19 frame stone above flat joinery e7e2d8 balcony single pattern scrolls
+row 1 height 2.48 sill 0.12
+row 2 height 2.32 sill 0.14 balcony single pattern scrolls
+row 3 height 2.13 sill 0.23 balcony rail pattern scrolls
+row 4 height 1.79 sill 0.38 balcony rail pattern bars
+clear
+row 0 at 1.09 5.29 11.61 width 1.27 height 2.08 sill 0.79 head low frame stone shutters folding e3e0d7 joinery e6e3da
+course 3.60 0.18
+course 7.08 0.13
+course 10.36 0.12
+course 13.78 0.14
+relief cartouche at 8.77 3.28 width 0.78
+relief garland along 1.09 11.61 9.87 width 0.86
+relief console along 0.32 12.78 17.39 width 0.35
+dormers none
+gate 8.77 2.28 2.93 low 172c26 carved
+roof zinc
+
+# Ornate limestone corner house with a rounded projecting bay and a green-awning restaurant.
+front 192.535 1015.240
+wall ashlar ddd4c3
+base 0.30 96938c
+ground 3.65
+floors 5 3.55 3.70 3.75 4.00 3.13
+row * at 4.87 7.81 11.92x1.65 15.08 width 1.18 height 2.43 sill 0.18 frame stone joinery e1ddd3 shutters folding d9d6cd balcony single pattern scrolls
+row 1 height 2.48 sill 0.15 balcony rail
+row 2 height 2.60 sill 0.15 balcony running 3.34 9.18 10.80 13.05 13.85 17.55
+row 3 height 2.50 sill 0.18
+row 4 height 2.48 sill 0.18
+row 5 height 2.14 sill 0.12 balcony running pattern scrolls
+bay 11.92 width 4.05 depth 0.85 rows 2 5 stone
+grooves rows 0 1
+courses none
+course 3.65 0.22
+course 7.20 0.24
+course 18.65 0.32
+relief console along 0.35 17.25 18.45 width 0.32
+cornice yes
+corners yes
+clear
+row 0 at 11.48 14.88 width 1.23 height 2.12 sill 0.70 frame stone joinery d9d6cf shutters folding d6d3cb
+dormers square
+crown gable at 11.92 width 4.20
+shop 3.35 6.62 695344 awning 167b70 kind restaurant
+door 8.30 1.65 2.91 straight 211f1c carved
+roof mansard 3.5
+
+# Rounded cut corner with broad windows, ornate iron balconies and a restaurant entrance.
+front 196.900 1024.149
+wall ashlar ddd4c3
+base 0.30 96938c
+ground 3.65
+floors 5 3.55 3.70 3.75 4.00 3.13
+row * at 1.48 width 2.15 height 2.65 sill 0.15 head low frame moulded joinery e1ddd3 balcony single pattern scrolls
+row 1 height 2.48 sill 0.12 balcony rail
+row 2 height 2.72 sill 0.12 balcony running
+row 3 height 2.55 sill 0.15
+row 4 height 2.65 sill 0.15
+row 5 height 2.13 sill 0.12 balcony running
+grooves rows 0 4
+courses none
+course 3.65 0.22
+course 7.20 0.24
+course 18.65 0.32
+relief garland at 1.48 10.33 width 1.65
+relief console along 0.20 2.76 18.45 width 0.32
+cornice yes
+corners no
+clear
+dormers round
+crown turret at 1.48 width 2.90
+shop 1.48 2.88 c9b7a1 surround stone kind restaurant
+roof mansard 3.5

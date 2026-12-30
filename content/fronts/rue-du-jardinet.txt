@@ -1,0 +1,212 @@
+# Rue du Jardinet. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Low rusticated stone gatehouse with a carriage passage and a barred oval opening above the pedestrian entrance.
+front 1572.925 387.612
+wall ashlar d5c8b2
+ground 3.28
+floors 1 2.61
+row 1 at 9.91 width 1.25 height 0.92 sill 0.91 head round frame moulded above key bars yes joinery 4c463b
+grooves
+courses none
+cornice yes
+corners no
+base 0.49 b9ac98
+course 5.82 0.19
+pilaster 8.92 0.23 0.49 5.73
+pilaster 10.91 0.23 0.49 5.73
+clear
+dormers none
+gate 3.15 2.53 2.39 straight 343636
+door 9.91 1.39 2.91 straight 393d3b carved
+roof flat 0.25
+
+# Long cream plaster house with irregular window spacing, oval stair lights and a recessed blue entrance.
+front 1587.874 400.668
+wall plaster e5ded1
+base 1.58 b9ac9d
+ground 5.78
+floors 3 4.30 4.10 3.11
+row * at 3.94 8.18x0.78 11.78 14.28x0.82 16.91 19.51 25.19 width 1.43 height 2.75 sill 0.45 joinery ece7dc frame none balcony rail only 1 3 5 6 7 pattern scrolls
+row 1 height 2.76 sill 0.38
+row 2 at 3.94 8.18x0.78 11.78 16.91 19.51 25.19 height 2.66 sill 0.39 balcony rail only 1 3 4 5 6 pattern bars
+row 3 at 11.78 16.91 19.51 25.19 width 1.4 height 1.91 sill 0.23 balcony rail pattern bars
+courses none
+cornice yes
+corners no
+course 5.76 0.24
+course 10.32 0.28
+course 14.62 0.25
+pipe 9.96
+pipe 18.13
+pipe 26.65
+clear
+row 0 at 3.94 8.18x0.81 11.78 19.66 25.32 width 1.5 height 3.03 sill 1.61 bars yes joinery d9d5c9
+vents
+dormers none
+door 16.72 2.43 4.71 straight 263c49
+roof zinc
+
+# Old warm plaster house with two deeply recessed window axes, a broad blind wall and a carved stone doorway.
+front 1602.822 415.905
+wall plaster cdb6a2
+ground 4.65
+floors 3 4.13 3.93 3.01
+base 0.85 bda995
+courses none
+cornice yes
+corners yes
+course 4.57 0.16 c5b7a3
+course 8.91 0.21 d2c4af
+course 13.02 0.28 e0d2bb
+panel 0.01 15.88 13.15 16.01 plaster e8dfcd
+row * at 3.65 6.99 width 1.11 height 2.73 sill 0.65 frame stone joinery e8e4d8 panes yes balcony rail pattern bars
+row 1 height 3.3 sill 0.52
+row 2 height 2.62 sill 0.65
+row 3 at 3.1 7.25 9.23 width 1.01 height 1.35 sill 0.24 frame none balcony none
+clear
+row 0 at 1.57x0.78 6.85x1.32 9.49x1.2 width 1.2 height 2.26 sill 1.02 joinery 493a32 panes yes bars yes
+panel 11.98 15.41 0.83 3.19 ashlar c9bcaa
+course 3.15 0.16 b5a592
+relief cartouche at 12.67 1.98 width 1.02
+relief cartouche at 14.68 1.98 width 1.03
+pipe 7.95
+dormers gable width 1.35 at 2.95 7.4 9.8
+door 3.63 1.22 2.34 straight 715749
+door 13.65 0.91 2.95 straight 382e29 carved
+roof mansard 3.3
+
+# Three-storey school pavilion with paired segmental windows, brick aprons and barred ground windows, ground partly guessed.
+front 1550.392 376.232
+wall ashlar d6c7af
+ground 4.48
+floors 2 3.90 4.59
+row * at 2.72 6.85 width 1.78 height 2.48 sill 1.02 head low frame stone above key joinery e5e1d3 panes yes balcony none
+row 2 height 2.35 sill 0.96
+clear
+row 0 at 2.72 6.85 width 1.15 height 1.92 sill 1.82 head low above key joinery d9d6c8 bars yes
+base 1.72 b8a78c
+courses none
+course 4.45 0.24
+panel 1.89 3.55 4.83 5.36 brick b78568
+panel 6.02 7.68 4.83 5.36 brick b78568
+panel 1.89 3.55 8.95 9.48 brick b78568
+panel 6.02 7.68 8.95 9.48 brick b78568
+cornice yes
+corners yes
+pipe 0.67
+pipe 9.23
+dormers none
+roof zinc
+
+# Low institutional frontage with a pale blockwork base, recessed entrance and a continuous mesh-screened upper gallery.
+front 1562.372 386.399
+wall ashlar cbc2ae
+ground 3.80
+floors 1 3.17
+base 1.80 bbb29f
+courses none
+corners no
+cornice no
+course 3.77 0.13 a69e8c
+course 6.98 0.16 777a70
+panel 1.05 21.00 3.88 6.89 curtain bcb79c
+row 1 at 1.77x1.32 3.12x1.32 4.75x1.78 6.48x1.38 7.76x1.02 9.20x1.61 11.00x1.74 12.86x1.76 14.35x0.98 15.86x1.84 17.37x1.03 18.70x1.39 20.18x1.38 width 1.40 height 2.78 sill 0.10 window ribbon frame none joinery 78877b bars yes
+clear
+dormers none
+door 4.77 1.55 3.55 straight 57594d
+roof flat 0.20
+
+# Limestone school wing with two broad upper windows, barred lower openings and a rough stone plinth.
+front 1573.181 395.563
+wall ashlar cfc3ad
+ground 6.45
+floors 1 6.52
+row 1 at 1.86 4.85 width 1.7 height 3.42 sill 1.48 window studio joinery d9d8ce frame none panes no balcony none
+clear
+row 0 at 1.86 4.85 width 1.65 height 3.48 sill 1.72 joinery dddbd0 bars yes panes yes frame none
+base 1.35 9e9381
+vents
+courses none
+course 6.38 0.32 bdb19c
+cornice yes
+corners no
+pipe 6.27
+panel 0.08 0.78 11.22 11.84 brick a77760
+panel 3.06 3.76 11.22 11.84 brick a77760
+dormers none
+roof zinc
+
+# Old cream plaster courtyard house with three dark carriage gates, an oval grille and contrasting open and closed shutters.
+front 1579.871 401.812
+wall plaster dcd3c3
+ground 3.38
+row * at 1.52 4.47 7.49 10.47 width 1.16 height 1.86 sill 0.14 joinery e5e0d3 balcony none
+row 1 shutters folding e1dfd5
+row 2 height 1.79 sill 0.12
+row 3 height 1.55 sill 0.1 shutters open eae7df
+clear
+row 0 at 7.49 width 0.76 height 0.84 sill 2.14 head round bars yes joinery 36332e
+base 0.36 b7ac9c
+grooves rows 0 0
+courses none
+course 3.35 0.15 c9bdaa
+course 6.03 0.17 cbbfac
+course 9.05 0.15 d3c7b5
+cornice yes
+corners no
+dormers none
+gate 1.52 2.46 2.8 low 292b2a
+gate 4.47 2.40 2.8 low 272827
+gate 10.47 2.34 2.8 low 3c4140
+roof zinc
+
+# Pale plaster house with four tall bays, barred ground windows and cellar lights.
+front 1589.755 411.555
+wall plaster e5dfd2
+ground 9.55
+floors 2 5.92 6.28
+row * at 1.55 5.98 10.6 14.15 width 2.05 height 4.35 sill 0.18 frame moulded joinery ece8df shutters open e9e7df balcony rail pattern scrolls
+row 2 height 4.95 sill 0.2 frame flat
+clear
+row 0 at 2.58 6.32 11.03 14.2 width 2.72 height 4.4 sill 2.85 bars yes joinery d9d6cc
+vents
+base 1.05 cbc3b4
+courses none
+course 8.35 0.36
+course 9.48 0.28
+course 14.95 0.28
+course 20.8 0.35
+cornice yes
+corners no
+dormers square width 2.05 at 1.85 6.25 10.55 14.05
+roof mansard
+
+# Restrained stone return with barred lower windows and a recessed upper storey, partly washed out above.
+front 1600.802 422.943
+eaves 2.85
+wall ashlar cbc4b7
+ground 3.25
+floors 6 3.85 3.45 3.55 3.35 4.16 2.85
+row * at 2.95 6.95 12.1 15.05x1.55 width 1.85 height 2.55 sill 0.45 joinery e9e6dc frame flat balcony rail pattern bars
+row 1 at 2.95x2.45 6.95x2.5 12.1x1.85 15.05x1.55 height 3.35 sill 0.15 bars yes balcony none
+row 2 at 2.95x2.1 6.95x2.1 12.1x1.85 15.05x1.55 height 2.43 sill 0.27
+row 3 height 2.51 sill 0.28
+row 4 height 2.36 sill 0.26
+row 5 height 1.85 sill 1.2
+row 6 height 2.05 sill 0.25 balcony none
+clear
+row 0 at 6.95x2.5 12.1 15.05x1.55 width 1.85 height 2.4 sill 0.45 bars yes joinery 777873
+base 0.85 b6afa3
+grooves rows 0 1
+courses thin
+course 3.15 0.22
+course 7.05 0.22
+course 8.35 0.32
+course 11.85 0.25
+course 15.15 0.22
+course 18.45 0.22
+cornice yes
+corners no
+dormers none
+door 2.95 2.35 3.1 straight 414344
+roof zinc

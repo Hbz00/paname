@@ -1,0 +1,138 @@
+# Elsewhere. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Ornate pale limestone return with two window axes. Foliage covers much of the upper wall, ground partly guessed.
+front -79.582 1121.546
+wall ashlar e1d6c2
+ground 4.07
+floors 5 4.31 4.36 4.04 4.12 3.64
+row * at 2.98 6.38 width 1.35 height 2.75 sill 0.32 frame moulded above flat joinery eae5dc shutters folding e8e1d4 balcony rail pattern scrolls
+row 1 height 2.49 sill 0.82 balcony single pattern scrolls
+row 2 height 2.94 sill 0.12 balcony running pattern scrolls
+row 3 height 2.74 sill 0.16 above triangle balcony running pattern scrolls
+row 4 height 2.45 sill 0.6 above key balcony rail pattern scrolls
+row 5 height 2.49 sill 0.15 balcony running pattern scrolls
+base 0.79 c4b9a6
+grooves rows 0 1
+courses bands
+cornice yes
+corners no
+course 4.04 0.15
+course 8.22 0.26
+course 12.6 0.23
+course 20.74 0.31
+relief console along 0.45 7.05 8.12 width 0.44
+clear
+row 0 at 2.98 6.38 width 1.36 height 2.05 sill 1.14 frame stone joinery e8e3da
+dormers gable width 1.42 at 2.98 6.38
+roof mansard 3.45
+
+# Rounded limestone corner with one axis, continuous iron balconies and a pedimented dormer. Leaves obscure the middle floors.
+front -76.747 1117.657
+wall ashlar e1d6c2
+ground 4.07
+floors 5 4.31 4.36 4.04 4.12 3.64
+row * grid 1 width 1.27 height 2.68 sill 0.35 frame moulded above flat joinery eae5dc shutters folding e8e1d4 balcony rail pattern scrolls
+row 1 height 2.52 sill 0.78 balcony single pattern scrolls
+row 2 height 2.91 sill 0.12 balcony running pattern scrolls
+row 3 height 2.73 sill 0.13 above triangle balcony running pattern scrolls
+row 4 height 2.45 sill 0.57 above key balcony rail pattern scrolls
+row 5 height 2.46 sill 0.13 balcony running pattern scrolls
+base 0.98 c4b9a6
+grooves rows 0 1
+courses bands
+cornice yes
+corners no
+course 4.02 0.15
+course 8.23 0.25
+course 12.6 0.23
+course 20.73 0.3
+clear
+row 0 grid 1 width 1.24 height 1.98 sill 1.76 frame stone joinery e7e3db
+vents
+dormers gable width 1.46 count 1
+roof mansard 3.45
+
+# Cream plaster cut corner with three guarded windows and a narrow fourth opening. Cars obscure the pharmacy and adjacent shop bases, ground partly guessed.
+front 68.979 1227.302
+wall plaster e1dbd0
+ground 3.75
+floors 2 2.57 2.42
+row * at 1.78 3.78 6.39 8.43x0.38 width 0.96 height 1.86 sill 0.22 frame flat joinery ece8de balcony rail only 1 2 3 pattern bars
+row 2 height 1.75 sill 0.26
+courses none
+course 3.75 0.14 d2cabd
+course 6.47 0.12 d2cabd
+cornice yes
+corners yes
+pipe 8.84
+clear
+dormers none
+shop 2.29 4.52 202936 kind pharmacy
+shop 6.81 4.39 4c5669 kind boutique
+roof tile 0.65
+
+# Narrow passage with a low curved arch, pale stonework and broad glazed windows behind oval iron rails. Higher floors are cropped in both views.
+front 1499.722 384.697
+wall ashlar dccdbb
+ground 5.28
+floors 4 2.81 2.71 2.58 2.42
+row * at 1.38 3.95 width 2.23 height 2.03 sill 0.28 window ribbon frame none joinery e2ded3 balcony running pattern rings
+row 3 height 1.88
+row 4 height 1.73
+courses thin
+corners no
+course 4.57 0.46 d4c9b7
+course 5.19 0.17 c9bba9
+clear
+gate 2.66 5.09 4.08 low 443b32
+roof zinc 2.25
+
+# Ornate limestone passage entrance with wrought iron balconies. Trees obscure the right and upper windows, ground partly guessed.
+front 1522.265 397.352
+wall ashlar d6cbb9
+ground 8.05
+floors 4 3.55 3.20 3.35 2.84
+row * at 2.38 5.99 8.70 width 1.28 height 2.46 sill 0.12 frame moulded joinery e5e1d7 balcony rail pattern scrolls
+row 1 balcony running height 2.53
+row 2 balcony single height 2.27 above flat
+row 3 height 2.08 above flat
+row 4 height 1.45 balcony running pattern scrolls frame flat
+courses bands
+cornice yes
+corners no
+grooves rows 0 0
+clear
+course 6.16 0.16 ddd1bd
+course 7.03 0.18 ccbfab
+course 14.62 0.17 cdbfac
+relief cartouche at 1.72 6.10 width 0.60
+relief frieze at 1.92 6.74 width 3.70
+relief console along 0.30 9.66 7.68 width 0.40
+dormers round width 1.05 at 2.38 5.99 8.70
+gate 1.75 3.46 5.88 arch 39332b
+shop 6.66 5.48 373c38 awning d9d4c6 kind cafe
+roof mansard
+
+# Ornate limestone courtyard front with four window axes and a broad iron entrance. Ground partly guessed behind trees and railings.
+front -69.988 1129.613
+wall ashlar d9c8ae
+ground 6.65
+floors 5 3.25 3.5 3.65 3.15 3.24
+row * at 0.95 3.05 6.95 9.55 width 1.12 height 2.42 sill 0.18 frame moulded joinery e9e2d5 shutters folding ded7c9 balcony rail pattern scrolls
+row 1 height 2.15 sill 0.24 above flat
+row 2 height 2.53 sill 0.12 balcony running
+row 3 height 2.24 sill 0.14 balcony single above triangle
+row 4 height 1.95 sill 0.18 above flat
+row 5 height 2.02 sill 0.13 balcony running
+clear
+row 0 at 0.95 width 1.15 height 2.65 sill 1.05 frame stone joinery e4dccd
+grooves rows 0 4
+courses thin
+course 6.57 0.18
+course 9.77 0.22
+course 19.98 0.3
+relief console along 0.55 9.95 9.72 width 0.44
+cornice yes
+dormers gable
+gate 6.18 7.45 6.35 straight 292923
+roof mansard

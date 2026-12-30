@@ -1,0 +1,176 @@
+# Rue des Bourdonnais. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Monumental limestone commercial frontage with tall iron glazing and a continuous ornate upper balcony. Cars and road signs obscure several entrances, ground partly guessed.
+front 1840.233 -272.470
+eaves -1.50
+wall ashlar d2c9ba
+ground 5.95
+floors 4 4.65 3.5 4.95 3.31
+base 2.35 bfb6a7
+courses none
+cornice yes
+corners no
+grooves rows 0 1
+row * at 1.75x3.45 9.1 16.4 23.45 30.8 38.05 45.2 52.45 59.7 67.15 74.05 79.35x2.65 width 5.35 height 3.15 sill 0.12 window studio joinery 414442 shutters none balcony rail pattern bars frame none
+row 1 height 3.18 sill 0.58 window ribbon
+row 2 height 3.25 sill 0.1
+row 3 height 4.05 sill 0.08 head low frame moulded above key
+row 4 empty height 1.65 sill 0.18 balcony running pattern scrolls
+course 5.95 0.2 555450
+course 10.32 0.32
+course 10.65 0.16
+course 14.02 0.18 494a47
+course 18.35 0.22
+course 18.85 0.32
+course 20.82 0.2
+pilaster 5.25 1.22 10.6 18.35
+pilaster 12.75 1.22 10.6 18.35
+pilaster 19.95 1.22 10.6 18.35
+pilaster 27.12 1.22 10.6 18.35
+pilaster 34.42 1.22 10.6 18.35
+pilaster 41.62 1.22 10.6 18.35
+pilaster 48.82 1.22 10.6 18.35
+pilaster 56.08 1.22 10.6 18.35
+pilaster 63.42 1.22 10.6 18.35
+pilaster 70.6 1.22 10.6 18.35
+pilaster 77.38 0.95 10.6 18.35
+relief console along 5.25 77.38 18.35 width 1.05
+clear
+dormers round width 1.8 count 22
+shop 1.85 3.58 474b46 kind vacant
+gate 9.10 5.35 5.15 straight 383a38
+shop 16.40 5.33 535752 kind vacant
+gate 23.45 5.25 5.15 straight 292b2a
+door 30.80 2.25 5.05 straight 343533
+shop 38.05 5.28 424642 kind vacant
+shop 45.20 5.28 414340 kind vacant
+shop 52.45 5.28 464743 kind vacant
+shop 59.70 5.28 424440 kind vacant
+shop 67.15 5.28 424440 kind vacant
+shop 74.05 4.93 424440 kind vacant
+door 79.35 2.35 5.05 straight 454540
+roof mansard 3.5
+
+# Limestone return with two shuttered shops and a projecting iron balcony wrapping around the corner.
+front 1834.056 -237.422
+eaves -2.20
+wall ashlar d9d0bf
+ground 4.4
+floors 4 2.43 4.50 3.52 3.39
+row * at 1.17 4.12 6.91 9.15 width 1.19 height 2.45 sill 0.54 frame moulded joinery e9e7df shutters folding e6e3d8
+row 1 at 1.08 2.55x0.55 4.26 6.85 8.89 width 1.2 height 1.19 sill 0.81 frame flat shutters none balcony rail only 1 3 4 5 pattern bars
+row 2 height 2.75 sill 0.8 above flat balcony running pattern scrolls
+row 3 height 2.14 sill 0.54 balcony none
+row 4 height 2.03 sill 0.4 above flat balcony running pattern scrolls
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 6.86 0.23
+course 11.48 0.13
+course 14.64 0.3
+course 15.08 0.2
+pilaster 5.58 0.56 7.7 14.55
+pilaster 10.5 0.55 7.7 14.55
+relief frieze along 0.2 10.7 14.56 width 0.48
+clear
+dormers round width 1.65 at 1.17 4.12 6.91 9.15
+shop 2.63 5.00 333436 kind vacant
+shop 8.03 3.99 404445 kind vacant
+roof mansard
+
+# Limestone corner house with a long upper balcony and a shorter balcony on the right, upper masonry partly lost in glare.
+front 1839.042 -249.548
+wall ashlar d8cebd
+ground 4.42
+floors 5 3.15 3.52 3.38 3.27 2.48
+row * at 2.15 4.67 6.76 9.69 12.43 14.62 width 1.16 height 2.15 sill 0.19 frame stone joinery e4ded3 balcony rail pattern scrolls
+row 1 at 2.15 4.67 6.76 9.69x2.15 12.43 14.62 height 1.99 sill 0.16
+row 2 height 2.38 sill 0.14 above key balcony running 8.72 15.30
+row 3 height 2.24 sill 0.19 above flat
+row 4 height 2.14 sill 0.17
+row 5 height 1.63 sill 0.15 balcony running
+courses bands
+grooves rows 0 1
+cornice yes
+corners no
+pipe 7.87
+pilaster 8.27 0.45 4.42 17.74
+clear
+dormers square width 1.10 at 2.15 4.67 6.76 9.69 12.43
+shop 1.46 2.74 383936 surround stone kind vacant
+gate 4.88 1.86 3.42 straight 393936
+shop 9.74 2.42 424340 surround stone kind vacant
+shop 12.43 1.98 444442 surround stone kind vacant
+shop 14.50 1.52 444442 surround stone kind vacant
+roof mansard
+
+# Narrow limestone cut corner with a street plaque and continuous upper ironwork, seen very obliquely.
+front 1844.242 -256.678
+wall ashlar d8cebd
+ground 4.42
+floors 5 3.15 3.52 3.38 3.27 2.48
+row * grid 1 width 1.16 height 2.15 sill 0.19 frame stone joinery e4ded3 balcony rail pattern scrolls
+row 1 height 1.99 sill 0.16
+row 2 height 2.38 sill 0.14 above key
+row 3 height 2.24 sill 0.19
+row 4 height 2.14 sill 0.17
+row 5 height 1.63 sill 0.15 balcony running
+courses bands
+grooves rows 0 1
+cornice yes
+corners no
+clear
+dormers none
+shop 1.49 2.29 343533 surround stone kind vacant
+roof mansard
+
+# Long cream plaster apartment block with alternating paired bays, red doors and shuttered premises. Bicycles obscure the lower sills.
+front 1859.762 -283.281
+wall plaster e2dccf
+ground 3.70
+floors 4 3.13 3.11 3.10 4.60
+courses none
+cornice yes
+corners no
+row * at 0.75x1.42 4.67 6.00 8.93x1.40 10.57x1.40 14.68 16.01 17.73 19.06 22.60x1.38 25.87 27.20 30.10x1.38 34.30x1.38 width 1.08 height 2.30 sill 0.53 frame none joinery e2e1da shutters folding e4e0d6 balcony rail pattern geometric
+row 1 at 0.75x1.42 4.67 6.00 8.93x1.40 10.57x1.40 14.68 16.01 17.73 19.06 22.60x1.38 26.50x2.90 30.10x1.38 34.30x1.38
+row 3 at 0.75x1.42 4.67 6.00 8.93x1.40 10.57x1.40 15.77x1.40 17.84x1.40 22.60x1.38 25.87 27.20 30.10x1.38 34.30x1.38 height 2.22 sill 0.55
+row 4 at 0.75x1.42 4.67 6.00 8.93x1.40 10.57x1.40 15.77x1.40 17.84x1.40 22.60x1.38 26.50x2.90 30.10x1.38 34.30x1.38 height 2.17 sill 0.57
+clear
+row 0 at 10.57 width 1.35 height 2.82 sill 0.15 bars yes joinery 56483e
+course 3.70 0.055 cbc4b6
+pipe 13.32
+pipe 20.18
+pipe 32.34
+dormers round width 1.05 at 1.82 5.40 7.02 10.30 15.95 17.80 22.40 29.40
+gate 5.45 2.20 3.24 low 693731
+door 8.93 1.16 3.06 straight 7a2936
+shop 15.40 2.36 654638 kind vacant
+shop 18.34 2.35 68453b kind vacant
+shop 22.75 1.71 624139 kind vacant
+shop 26.55 2.86 61413a kind vacant
+shop 30.02 1.81 62443a kind vacant
+shop 34.20 2.27 75564a kind atelier
+roof zinc 2.1
+
+# Plain modern limestone front with recessed windows and a broad grey garage gate.
+front 1869.013 -302.777
+wall ashlar cbc3b6
+ground 4.45
+floors 4 3.35 3.46 3.68 5.99
+courses none
+cornice yes
+corners no
+row * at 2.36x0.75 4.95x1.26 6.48x0.66 width 0.75 height 2.35 sill 0.68 frame none joinery 94958f shutters folding b9b6ac balcony none
+row 1 height 2.12 sill 0.64
+row 2 height 2.35 sill 0.36
+row 3 height 2.48 sill 0.22
+row 4 height 2.18 sill 0.85
+course 4.32 0.18 c5bcad
+course 15.7 0.22 c9c1b4
+clear
+pipe 7.92
+dormers square width 2.12 at 5.36
+gate 4.40 6.68 3.28 straight 555654
+roof zinc

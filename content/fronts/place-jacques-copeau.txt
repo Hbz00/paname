@@ -1,0 +1,65 @@
+# Place Jacques Copeau. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# One decorated facet of the rounded limestone corner, with a curtained bank window.
+front 1136.180 302.543
+wall ashlar d9d0bf
+ground 4.65
+floors 5 3.05 3.45 3.05 3.50 2.24
+row * grid 1 width 1.10 height 2.18 sill 0.18 frame moulded joinery e8e5da shutters folding e4e1d6 balcony rail pattern scrolls
+row 1 width 1.03 height 1.72 sill 0.25 head low above key frame stone shutters none balcony none
+row 2 height 2.40 sill 0.10 above flat balcony running pattern scrolls
+row 3 height 2.05 sill 0.12 balcony single pattern scrolls
+row 4 height 2.03 sill 0.40 above key balcony rail pattern scrolls
+row 5 height 1.60 sill 0.08 frame none shutters open e6e5da balcony running pattern rings
+setback 1.15
+dormers square width 1.18 count 1
+courses bands
+cornice yes
+corners no
+grooves rows 1 2
+course 4.55 0.18
+course 7.55 0.24
+course 11.05 0.20
+course 14.10 0.15
+course 17.48 0.30
+pilaster 0.40 0.45 11.15 17.25
+pilaster 2.56 0.45 11.15 17.25
+relief frieze at 1.48 13.85 width 1.23
+relief mask at 1.48 10.66 width 0.43
+relief console along 0.15 2.81 17.25 width 0.22
+clear
+row 0 grid 1 width 1.82 height 2.65 sill 0.65 frame flat joinery 48453f
+base 0.45 aaa395
+roof mansard 3.1
+
+# Central facet of the rounded corner with carved capitals, iron balconies and a narrow bank display. Cars hide the base.
+front 1136.465 305.343
+wall ashlar d9d0bf
+ground 4.65
+floors 5 3.05 3.45 3.05 3.50 2.24
+row * grid 1 width 1.10 height 2.18 sill 0.18 frame moulded joinery e8e5da shutters folding e4e1d6 balcony rail pattern scrolls
+row 1 width 1.03 height 1.72 sill 0.25 head low above key frame stone shutters none balcony none
+row 2 height 2.40 sill 0.10 above flat balcony running pattern scrolls
+row 3 height 2.05 sill 0.12 balcony single pattern scrolls
+row 4 height 2.03 sill 0.40 above key balcony rail pattern scrolls
+row 5 height 1.60 sill 0.08 frame none shutters open e6e5da balcony running pattern rings
+setback 1.15
+dormers square width 1.18 count 1
+courses bands
+cornice yes
+corners no
+grooves rows 1 2
+course 4.55 0.18
+course 7.55 0.24
+course 11.05 0.20
+course 14.10 0.15
+course 17.48 0.30
+pilaster 0.43 0.45 11.15 17.25
+pilaster 2.63 0.45 11.15 17.25
+relief frieze at 1.53 13.85 width 1.23
+relief mask at 1.53 10.66 width 0.43
+relief console along 0.15 2.91 17.25 width 0.22
+clear
+row 0 grid 1 width 1.28 height 2.65 sill 0.65 frame flat joinery 48453f
+base 0.45 aaa395
+roof mansard 3.1

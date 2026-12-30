@@ -1,0 +1,70 @@
+# Rue de Babylone. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Ornate limestone boulevard house with five bays, paired central balconies, a broad bank frontage and a café at the right.
+front 570.837 483.048
+wall ashlar d9c9af
+ground 4.2
+floors 4 4.3 4.55 3.93 4.23
+row * at 0.85 3.75 6.79 9.76 12.92 width 1.43 height 2.7 sill 0.15 frame moulded above key shutters folding e4dfd3 joinery eae5db balcony rail pattern scrolls
+row 1 height 2.81 sill 0.1 balcony rail
+row 2 height 2.78 sill 0.12 balcony running
+row 3 height 2.53 sill 0.12 balcony running
+row 4 height 2.3 sill 0.14 balcony running 0.00 1.85 5.36 11.45 above triangle
+clear
+grooves rows 0 1
+courses bands
+course 4.19 0.18
+course 8.49 0.25
+course 13.04 0.2
+course 16.97 0.2
+cornice yes
+corners yes
+relief garland along 0.85 12.92 11.81 width 1.4
+dormers square width 1.45 at 3.75 6.79 9.76 12.92
+shop 2.87 5.67 a9b5b4 kind bank
+shop 8.56 5.67 a9b5b4 kind bank
+shop 12.85 2.82 242823 awning 393832 kind cafe
+roof mansard 4.5
+
+# Cut limestone corner with two bays, elaborate iron balconies and a striped café awning. Street signs obscure the lower windows.
+front 579.723 481.005
+wall ashlar d9c9af
+ground 4.2
+floors 4 4.3 4.55 3.93 4.23
+row * at 1.37 3.94 width 1.45 height 2.7 sill 0.15 frame moulded above key shutters open e4dfd3 joinery eae5db balcony running pattern scrolls
+row 1 height 2.84 sill 0.13 balcony rail
+row 2 height 2.86 sill 0.12 balcony running
+row 3 height 2.59 sill 0.14 balcony running
+row 4 height 2.42 sill 0.13 balcony running
+clear
+grooves rows 0 1
+courses bands
+course 4.19 0.18
+course 8.49 0.25
+course 13.04 0.2
+course 16.97 0.2
+cornice yes
+corners yes
+relief garland at 1.37 11.83 width 1.52
+relief garland at 3.94 11.83 width 1.52
+dormers square width 1.35 at 1.37 3.94
+shop 2.56 5.03 242823 awning 393832 kind cafe
+roof mansard 4.5
+
+# Café corner with shuttered French windows and a continuous wrought-iron balcony, upper façade partly cropped.
+front 581.716 476.368
+eaves 6.53
+wall ashlar d9cbb6
+ground 3.45
+floors 4 2.63 2.97 2.58 2.48
+row * grid 1 width 1.04 height 1.89 sill 0.29 frame moulded joinery e8e1d5 shutters folding e2dbcf balcony rail pattern scrolls
+row 1 height 1.71 sill 0.16
+row 2 height 2.13 sill 0.12 balcony running above arch
+row 3 height 1.80 sill 0.19 balcony single above triangle
+row 4 height 1.68 sill 0.15 balcony running
+grooves rows 0 1
+courses bands
+cornice yes
+clear
+shop 0.77 1.47 202528 awning 333333 kind cafe
+roof mansard

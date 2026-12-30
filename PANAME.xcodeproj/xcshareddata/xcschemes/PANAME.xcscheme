@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme version="1.7">
+    <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="NO">
+        <BuildActionEntries>
+            <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES"
+                buildForArchiving="NO" buildForAnalyzing="YES">
+                <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A00000000000000000000003"
+                    BuildableName="PANAME" BlueprintName="PANAME" ReferencedContainer="container:PANAME.xcodeproj"/>
+            </BuildActionEntry>
+        </BuildActionEntries>
+    </BuildAction>
+    <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB"
+        selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO"
+        ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" allowLocationSimulation="NO">
+        <PathRunnable runnableDebuggingMode="0" FilePath="$(SRCROOT)/.out/xcode/PANAME.app/Contents/MacOS/Paname"/>
+        <MacroExpansion>
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A00000000000000000000003"
+                BuildableName="PANAME" BlueprintName="PANAME" ReferencedContainer="container:PANAME.xcodeproj"/>
+        </MacroExpansion>
+    </LaunchAction>
+</Scheme>

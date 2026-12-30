@@ -1,0 +1,305 @@
+# Rue Corneille. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Three-bay limestone bookshop with tall round-headed displays, iron window guards and a dentilled cornice.
+front 1500.479 726.469
+wall ashlar d9cbb8
+ground 7.85
+floors 3 4.15 4.05 4.05
+row * at 1.34 4.68 8.02 width 1.48 height 2.96 sill 0.2 frame none joinery c7ccc7 panes yes balcony single pattern rings
+row 1 height 2.93 sill 0.12 balcony rail pattern bars
+row 2 height 2.95 sill 0.14
+row 3 height 2.19 sill 0.12
+clear
+base 0.48 bdb19f
+grooves rows 0 0
+courses none
+course 6.65 0.3
+course 7.85 0.18
+course 19.35 0.16
+relief frieze along 0.1 10.11 19.47 width 0.18
+cornice yes
+corners no
+dormers square width 1.59 at 1.34 4.68 8.02
+shop 1.34 2.30 302f2b surround stone kind books arch
+shop 4.68 2.34 302f2b surround stone kind books arch
+shop 8.02 2.34 302f2b surround stone kind books arch
+roof mansard 2.85
+
+# Classical pale limestone frontage with five upper axes, individual iron balconies and a tall blue-grey carriage gate.
+front 1500.964 738.525
+wall ashlar d9cbb8
+ground 7.85
+floors 3 4.15 4.05 4.05
+row * at 1.08 4.02 7.06 10.12 13.02 width 1.48 height 2.96 sill 0.2 frame none joinery c7ccc7 panes yes balcony single pattern rings
+row 1 height 2.93 sill 0.12 pattern scrolls
+row 2 height 2.95 sill 0.14
+row 3 height 2.19 sill 0.12
+clear
+row 0 at 4.02 width 1.39 height 1.33 sill 4.63 joinery 777a72 panes yes
+base 0.61 bdb19f
+grooves rows 0 0
+courses none
+course 6.65 0.3
+course 7.85 0.18
+course 19.35 0.16
+relief frieze along 0.15 14.4 19.47 width 0.18
+relief frieze at 7.06 11.46 width 1.92
+pilaster 6.13 0.15 7.9 11.42
+pilaster 7.99 0.15 7.9 11.42
+cornice yes
+corners no
+dormers square width 1.59 at 1.08 4.02 7.06 10.12 13.02
+shop 1.43 1.92 464741 surround stone kind books
+gate 7.06 2.72 5.88 arch 425763
+shop 11.85 5.32 97958d surround timber kind books
+roof mansard 2.85
+
+# Interwar pale stone house with deep rectangular reveals, geometric iron guards and a diamond-grille entrance.
+front 1501.139 751.259
+wall ashlar d8d2c6
+ground 5.45
+floors 4 3.35 3.45 3.55 4.81
+row * at 0.86 4.50 8.14 width 1.55 height 2.42 sill 0.10 frame none joinery e7e4d9 shutters folding dddbd2 balcony rail pattern geometric
+row 1 height 2.35 sill 0.10
+row 2 height 2.40 sill 0.10
+row 3 height 2.42 sill 0.10
+row 4 height 2.42 sill 0.10
+courses none
+cornice yes
+corners no
+base 1.02 bbb6ad
+grooves rows 0 0
+course 5.33 0.20 bfb9ae
+course 18.65 0.25
+pilaster 2.68 1.40 5.45 18.75
+pilaster 6.32 1.40 5.45 18.75
+pilaster 9.94 1.30 5.45 18.75
+clear
+row 0 at 4.50 8.14 width 1.52 height 2.42 sill 1.68 frame flat joinery e6e1d5 shutters folding d8d5ca bars yes
+vents
+dormers none
+door 0.86 1.65 4.05 straight 292724
+roof flat 0.55
+
+# White plaster house with louvred shutters and a navy bistro. Proof picture unavailable, upper cornice band lowered slightly.
+front 1501.263 764.165
+wall plaster e7e4dc
+ground 4.78
+floors 4 3.9 3.98 3.58 4.43
+row * at 4.01 8.52 13.04 width 1.88 height 2.81 sill 0.12 joinery ece9df shutters open d5d4cb balcony rail pattern geometric
+row 1 height 2.9 sill 0.04 shutters folding cbc7bb
+row 2 height 2.91 sill 0.1
+row 3 height 2.7 sill 0.08
+row 4 height 2.44 sill 0.14
+courses none
+corners no
+cornice yes
+course 4.73 0.16 d1c9bb
+course 8.68 0.19 d1c9bb
+course 12.66 0.18 d1c9bb
+course 16.24 0.2 d1c9bb
+course 18.94 0.2 d1c9bb
+course 20.4 0.24 ded6c7
+relief console along 0.15 14.74 19.88 width 0.32
+clear
+dormers square width 1.76 at 4.01 8.52 13.04
+gate 0.73 1.42 3.48 straight 896444 carved
+shop 4.93 6.59 354149 awning 20394d kind brasserie
+shop 11.56 6.59 354149 awning 20394d kind brasserie
+roof zinc
+
+# Three-window limestone return with individual iron guards, a cheese shop and the burgundy corner brasserie.
+front 1501.385 776.207
+eaves 1.35
+wall ashlar e2d7c4
+ground 4.7
+floors 5 2.89 3.09 3.10 2.96 2.15
+row * at 1.82 4.57 7.34 width 1.18 height 2.18 sill 0.13 frame moulded head low above key joinery e7e4d9 balcony rail pattern scrolls
+row 1 height 2.06 head straight
+row 2 height 2.21
+row 3 height 2.14
+row 4 height 1.96
+row 5 height 1.72 sill 0.12 frame none head straight above none balcony running pattern bars
+clear
+grooves rows 1 1
+courses bands
+course 4.65 0.18
+course 7.63 0.22
+course 10.79 0.24
+course 13.96 0.24
+course 16.95 0.35
+cornice yes
+pipe 0.12
+setback 1.50
+dormers none
+shop 3.29 6.42 68675e awning 424546 surround stone kind cheese
+shop 7.89 2.54 52202a awning 762b3c kind brasserie
+roof flat 0.25
+
+# Open return of the limestone portico with paired columns, stepped bases and circular frieze panels.
+front 1487.104 717.910
+eaves 1.96
+wall ashlar d8cebc
+base 1.91 bfb6a7
+ground 6.03
+floors 2 6.41 4.96
+dormers none
+courses none
+cornice no
+corners no
+row * empty
+clear
+row 0 empty
+pilaster 0.45 0.78 1.91 8.46
+pilaster 2.65 0.85 1.91 8.46
+course 2.33 0.16
+course 8.37 0.23
+course 8.78 0.16
+relief frieze along 0.12 3.91 9.12 width 0.47
+course 9.62 0.28
+course 10.05 0.20
+course 10.55 0.23
+roof zinc 1.5
+
+# Classical limestone theatre return with a gated arch and an oculus.
+front 1489.102 719.881
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * at 1.43 width 1.18 height 2.24 sill 1.05 joinery b4b9b2 panes yes shutters none balcony none frame stone above key
+row 2 empty height 1.53 sill 0.17
+row 3 width 1.02 height 1.02 sill 0.72 head round above none
+row 4 empty height 1.59 sill 0.18
+clear
+base 0.85 c9bdab
+grooves rows 0 3
+courses none
+course 5.27 0.24
+course 6.02 0.15
+course 9.10 0.16
+course 10.62 0.42
+course 12.15 0.17
+course 14.65 0.32
+cornice yes
+corners no
+dormers none
+gate 1.43 1.82 5.18 arch 292724
+roof zinc 1.5
+
+# Narrow rusticated limestone corner pier with bicycles at its foot.
+front 1491.121 720.650
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * empty
+clear
+base 0.85 c9bdab
+grooves rows 0 3
+courses none
+course 5.27 0.24
+course 6.02 0.15
+course 9.10 0.16
+course 10.62 0.42
+course 12.15 0.17
+course 14.65 0.32
+cornice yes
+corners no
+dormers none
+roof zinc 1.5
+
+# Three-bay limestone pavilion with a broad central lunette and flanking oculi, ground partly guessed behind cars.
+front 1491.548 726.401
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * at 2.48 5.29x1.48 8.10 width 1.23 height 2.30 sill 1.00 joinery b4b9b2 panes yes shutters none balcony none frame stone above key
+row 2 empty height 1.53 sill 0.17
+row 3 at 2.48 5.29x2.35 8.10 width 1.15 height 1.15 sill 0.94 head round above none
+row 4 empty height 1.59 sill 0.18
+clear
+base 0.88 c9bdab
+grooves rows 0 3
+courses none
+course 5.15 0.23
+course 5.90 0.16
+course 9.04 0.17
+course 10.62 0.45
+course 12.18 0.20
+course 14.62 0.35
+relief frieze along 0.15 10.43 9.15 width 0.42
+cornice yes
+corners no
+dormers none
+gate 2.48 1.57 5.16 arch 302e29
+gate 5.29 2.04 5.16 arch 302e29
+gate 8.10 1.57 5.16 arch 302e29
+roof zinc 1.5
+
+# Eleven-bay limestone theatre flank with iron-gated arcades and oculi, ground partly guessed behind vehicles.
+front 1491.492 751.013
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * at 4.12 7.19 10.34 13.54 16.80 20.12 23.51 26.99 30.59 34.27 38.03 width 1.32 height 2.33 sill 0.61 joinery b4b9b2 panes yes shutters none balcony none frame stone above key
+row 2 width 0.72 height 0.61 sill 0.46 frame none above none panes no
+row 3 width 1.22 height 1.22 sill 1.05 head round frame stone above none
+row 4 empty height 1.59 sill 0.18
+clear
+base 1.02 c9bdab
+grooves rows 0 3
+courses none
+course 5.05 0.21
+course 5.84 0.17
+course 9.10 0.14
+course 10.63 0.42
+course 11.43 0.17
+course 14.73 0.36
+relief frieze along 0.20 39.23 9.12 width 0.43
+cornice yes
+corners no
+pipe 39.26
+dormers none
+gate 4.12 2.04 4.34 arch 302d28
+gate 7.19 2.04 4.50 arch 302d28
+gate 10.34 2.06 4.50 arch 302d28
+gate 13.54 2.08 4.50 arch 302d28
+gate 16.80 2.10 4.50 arch 302d28
+gate 20.12 2.12 4.50 arch 302d28
+gate 23.51 2.14 4.50 arch 302d28
+gate 26.99 2.17 4.50 arch 302d28
+gate 30.59 2.20 4.50 arch 302d28
+gate 34.27 2.23 4.50 arch 302d28
+gate 38.03 2.26 4.50 arch 302d28
+roof zinc 1.5
+
+# Single-bay cut corner opening into the vaulted passage, with a recessed oculus above.
+front 1491.216 772.591
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * at 2.73 width 1.37 height 2.38 sill 0.22 joinery b4b9b2 panes yes shutters none balcony none frame stone above key
+row 2 width 0.74 height 0.62 sill 0.10 frame none above none panes no
+row 3 width 1.22 height 1.22 sill 0.54 head round above none
+row 4 empty height 1.59 sill 0.18
+clear
+base 0.53 c9bdab
+grooves rows 0 3
+courses none
+course 4.62 0.25
+course 5.39 0.16
+course 8.98 0.14
+course 10.60 0.42
+course 11.43 0.17
+course 14.73 0.36
+relief frieze along 0.15 4.48 9.02 width 0.43
+cornice yes
+corners no
+pipe 4.55
+dormers none
+gate 2.73 2.30 3.94 arch 51483e
+roof zinc 1.5

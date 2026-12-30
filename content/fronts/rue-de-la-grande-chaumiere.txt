@@ -1,0 +1,164 @@
+# Rue de la Grande Chaumiere. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Limestone frontage with a glazed projecting bay, bank and florist. The oblique view obscures the middle bays, ground partly guessed.
+front 820.322 1564.412
+wall ashlar dccdb7
+ground 4.25
+floors 5 2.52 2.93 2.93 2.93 3.08
+dormers square width 1.23 at 1.05 4.12 7.45 10.48 13.62
+cornice yes
+corners yes
+courses bands
+grooves rows 0 1
+row * at 1.05x0.83 4.12x1.65 7.45 10.48 13.62 width 1.18 height 2.15 sill 0.34 frame moulded above flat joinery e6dfd2 shutters folding d9d3c8 balcony single pattern scrolls
+row 1 height 1.88 sill 0.28 frame stone above none balcony rail pattern rings
+row 2 height 2.24 sill 0.16 balcony running pattern scrolls
+row 3 height 2.15 sill 0.39 balcony single pattern scrolls
+row 4 height 2.15 sill 0.25 balcony single pattern scrolls
+row 5 height 2.13 sill 0.17 frame flat above none balcony running pattern rings
+bay 4.12 width 3.34 depth 0.68 rows 2 4 iron
+course 4.25 0.19
+course 6.87 0.23
+course 12.97 0.18
+course 16.02 0.25
+clear
+shop 2.98 5.88 35486a surround stone kind bank
+shop 8.90 5.88 35486a surround stone kind bank
+shop 13.45 3.12 b99a70 awning e2d3bd kind flowers
+roof mansard
+
+# Single-bay cut limestone corner with the florist wrapping beneath ornate iron balconies.
+front 827.995 1567.807
+wall ashlar dccdb7
+ground 4.25
+floors 5 2.52 2.93 2.93 2.93 3.08
+dormers square width 1.18 count 1
+cornice yes
+corners yes
+courses bands
+grooves rows 0 1
+row * at 0.98 width 1.13 height 2.15 sill 0.34 frame moulded above flat joinery e6dfd2 shutters folding d9d3c8 balcony single pattern scrolls
+row 1 height 1.88 sill 0.28 frame stone above none balcony rail pattern rings
+row 2 height 2.24 sill 0.16 balcony running pattern scrolls
+row 3 height 2.15 sill 0.39 balcony single pattern scrolls
+row 4 height 2.15 sill 0.25 balcony single pattern scrolls
+row 5 height 2.13 sill 0.17 frame flat above none balcony running pattern rings
+course 4.25 0.19
+course 6.87 0.23
+course 12.97 0.18
+course 16.02 0.25
+clear
+shop 0.97 1.87 b99a70 awning e2d3bd kind flowers
+roof mansard
+
+# Ornate limestone house with continuous iron balconies and a florist. The neighbouring wall hides the last bay, ground partly guessed.
+front 833.557 1565.056
+wall ashlar dccdb7
+ground 4.25
+floors 5 2.52 2.93 2.93 2.93 3.08
+dormers square width 1.23 at 1.32 4.62 7.91 9.61
+cornice yes
+corners yes
+courses bands
+grooves rows 0 1
+row * at 1.32 4.62x1.63 7.91 9.61 width 1.16 height 2.15 sill 0.34 frame moulded above flat joinery e6dfd2 shutters folding d9d3c8 balcony single pattern scrolls
+row 1 height 1.88 sill 0.28 frame stone above none balcony rail pattern rings
+row 2 height 2.24 sill 0.16 balcony running pattern scrolls
+row 3 height 2.15 sill 0.39 balcony single pattern scrolls
+row 4 height 2.15 sill 0.25 balcony single pattern scrolls
+row 5 height 2.13 sill 0.17 frame flat above none balcony running pattern rings
+course 4.25 0.19
+course 6.87 0.23
+course 12.97 0.18
+course 16.02 0.25
+relief frieze along 0.3 10.36 15.78 width 0.34
+clear
+shop 4.48 8.88 b99a70 awning e2d3bd kind flowers
+door 9.72 1.35 3.55 straight 493c33 carved
+roof mansard
+
+# Narrow cut corner of the brick and stone bank building, seen at a steep angle.
+front 840.402 1573.495
+wall ashlar d9ceba
+ground 4.18
+floors 6 3.15 3.15 3.04 2.98 2.76 2.37
+row * grid 1 width 1.2 height 2.07 sill 0.4 frame stone joinery e4dfd4 balcony single pattern bars
+row 1 height 1.77 sill 0.64 balcony rail
+row 2 height 2.39 sill 0.15 balcony running pattern scrolls
+row 3 height 2.13 sill 0.35
+row 4 height 2.1 sill 0.34
+row 5 height 1.93 sill 0.32
+row 6 height 1.53 sill 0.19 balcony running pattern scrolls
+grooves rows 0 1
+courses none
+course 4.18 0.16 c6baa5
+course 7.33 0.23 c9bba4
+course 13.52 0.32 ddd2be
+course 19.26 0.26 d4c7b0
+cornice yes
+clear
+dormers square width 1.1 count 1
+shop 1.03 2.00 d7d5c9 surround stone kind bank
+roof mansard 3.2
+
+# Red brick panels framed in pale stone, with a bank below. Oblique view through branches, ground partly guessed.
+front 846.873 1577.806
+wall ashlar d9ceba
+ground 4.18
+floors 6 3.15 3.15 3.04 2.98 2.76 2.37
+row * at 1.78 5.42 9.06 12.7 width 1.28 height 2.07 sill 0.4 frame stone joinery e4dfd4 balcony rail pattern bars
+row 1 height 1.77 sill 0.64 frame flat
+row 2 height 2.39 sill 0.15 balcony running pattern scrolls
+row 3 height 2.13 sill 0.35
+row 4 height 2.1 sill 0.34
+row 5 height 1.93 sill 0.32
+row 6 height 1.53 sill 0.19 balcony running pattern scrolls
+panel 0.12 0.86 7.55 13.32 brick 9d6555
+panel 2.68 4.52 7.55 13.32 brick a16555
+panel 6.34 8.14 7.55 13.32 brick 9e6151
+panel 9.96 11.8 7.55 13.32 brick a16555
+panel 13.62 14.36 7.55 13.32 brick 9d6555
+panel 0.12 0.86 13.69 18.99 brick 9d6555
+panel 2.68 4.52 13.69 18.99 brick a16555
+panel 6.34 8.14 13.69 18.99 brick 9e6151
+panel 9.96 11.8 13.69 18.99 brick a16555
+panel 13.62 14.36 13.69 18.99 brick 9d6555
+grooves rows 0 1
+courses none
+course 4.18 0.16 c6baa5
+course 7.33 0.23 c9bba4
+course 13.52 0.32 ddd2be
+course 19.26 0.26 d4c7b0
+cornice yes
+relief cartouche along 3.6 10.88 10.42 width 0.55
+relief cartouche along 3.6 10.88 16.34 width 0.55
+clear
+dormers square width 1.17 count 4
+shop 3.03 5.89 d7d5c9 surround stone kind bank
+shop 8.94 5.89 d7d5c9 surround stone kind bank
+door 13.16 1.85 3.35 straight 302b25
+roof mansard 3.2
+
+# Ornate nineteenth-century stone frontage with a long iron balcony and shops. Both views very oblique, ground partly guessed.
+front 845.904 1569.127
+wall ashlar d8c8ae
+ground 4.65
+floors 5 3.8 3.65 3.4 3.2 2.93
+row * grid 4 3.14 width 1.45 height 2.56 sill 0.22 frame moulded shutters folding e4daca joinery e9e2d5 balcony rail pattern scrolls
+row 1 height 2.77 sill 0.3 above flat
+row 2 height 2.82 sill 0.12 balcony running pattern scrolls
+row 3 height 2.58 balcony single pattern scrolls above flat
+row 4 height 2.39 balcony single pattern scrolls
+row 5 height 2.17 sill 0.14 balcony running pattern scrolls
+grooves rows 0 1
+course 4.58 0.24
+course 8.39 0.27
+course 12.05 0.16
+course 15.43 0.15
+cornice yes
+relief console along 0.55 12.35 8.39 width 0.43
+clear
+dormers square width 1.18 count 4
+shop 3.36 6.40 343e51 kind bank
+shop 9.72 6.00 514638 awning 416566 kind cafe
+roof mansard 3.2

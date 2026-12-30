@@ -1,0 +1,100 @@
+# Boulevard de Port Royal. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Four paired axes on a broad limestone bank frontage with elaborate continuous ironwork. Dense tree canopy hides the upper floors.
+front 1349.830 1874.996
+wall ashlar ddd2bf
+ground 4.45
+floors 5 2.99 3.23 2.89 2.79 2.58
+row * at 3.05 5.87 10.47 13.28 width 1.19 height 2.16 sill 0.24 frame moulded joinery e9e5dc shutters folding ddd9ce balcony rail pattern scrolls
+row 1 height 1.94 sill 0.27 frame stone above key
+row 2 height 2.43 sill 0.12 above triangle balcony running
+row 3 height 2.12 sill 0.23 above flat
+row 4 height 1.85 sill 0.27
+row 5 height 1.89 sill 0.15 balcony running
+clear
+base 0.65 bcb3a3
+grooves rows 0 1
+courses thin
+course 4.4 0.22
+course 7.4 0.22
+course 10.72 0.13
+course 13.65 0.15
+pilaster 8.16 0.65 9.45 16.05
+pilaster 15.77 0.65 9.45 16.05
+cornice yes
+setback 0.65
+dormers square width 1.05 at 3.05 5.87 10.47 13.28
+shop 3.52 6.98 779e99 surround stone kind bank
+shop 11.91 4.97 779e99 surround stone kind bank
+roof mansard 2.65
+
+# Narrow cut corner of the limestone bank. Oblique view and foliage hide the corner openings, ground partly guessed.
+front 1339.885 1872.191
+wall ashlar ddd2bf
+ground 4.45
+floors 5 2.99 3.23 2.89 2.79 2.58
+row * grid 1 width 1.18 height 2.16 sill 0.24 frame moulded joinery e9e5dc shutters folding ddd9ce balcony rail pattern scrolls
+row 1 height 1.94 sill 0.27 frame stone above key
+row 2 height 2.43 sill 0.12 above triangle balcony running
+row 3 height 2.12 sill 0.23 above flat
+row 4 height 1.85 sill 0.27
+row 5 height 1.89 sill 0.15 balcony running
+clear
+base 0.65 bcb3a3
+grooves rows 0 1
+courses thin
+course 4.4 0.22
+course 7.4 0.22
+course 10.72 0.13
+course 13.65 0.15
+cornice yes
+setback 0.65
+dormers square width 1.05 count 1
+shop 1.45 2.23 779e99 surround stone kind bank
+roof mansard 2.65
+
+# Pale plaster house with two window axes, ornamental guards and two distinct shopfronts below a roof terrace.
+front 1374.737 1847.445
+wall plaster e6ddd2
+ground 4.12
+floors 4 2.61 2.79 2.96 3.59
+row * at 2.32 5.85 width 1.2 height 1.88 sill 0.19 frame moulded above flat joinery e9e6dc shutters folding e2dfd6 balcony rail pattern scrolls
+row 1 height 1.83 sill 0.04 pattern bars
+row 2 height 1.88 sill 0.19
+row 3 height 1.85 sill 0.29
+row 4 height 1.81 sill 0.25
+courses bands
+cornice yes
+corners no
+pilaster 0.25 0.46 4.12 15.35
+pilaster 7.91 0.48 4.12 15.35
+course 6.80 0.16 d1c6b8
+course 9.66 0.19 d1c6b8
+course 12.69 0.21 d1c6b8
+course 15.35 0.23 d8cdbf
+clear
+dormers square width 1.23 at 2.55
+chimney left 1.2
+shop 2.42 4.76 79523e awning a5ac9a surround timber kind jeweller
+shop 6.49 3.28 414442 surround timber kind hair
+roof zinc 1.35
+
+# Historic station entrance with cream glazed doors, brown iron posts and a broad glass canopy, railings to the right.
+front 1340.340 1828.299
+wall plaster e2dacc
+ground 2.85
+floors 0
+courses none
+corners no
+cornice no
+dormers none
+clear
+row 0 at 0.61x1.14 8.55x1.35 width 1.3 height 1.60 sill 0.46 window studio panes yes frame flat joinery e5dfd1
+panel 1.28 1.65 0 2.84 plaster 79584b
+panel 7.48 7.82 0 2.84 plaster 79584b
+panel 9.25 9.48 0 2.84 plaster 79584b
+course 2.71 0.13 78584a
+door 2.76 1.96 2.16 straight ddd7c9 canopy
+door 4.76 1.86 2.19 straight ddd7c9 canopy
+door 6.68 1.78 2.22 straight ddd7c9 canopy
+roof zinc 1.55

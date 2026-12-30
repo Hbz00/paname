@@ -1,0 +1,240 @@
+# Rue Rotrou. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow cut corner with a round-headed dark entrance and one window on each floor.
+front 1445.612 772.502
+eaves -2.65
+wall ashlar d6cabb
+ground 4.15
+floors 3 3.27 3.95 4.65
+row * at 1.57 width 1.44 height 2.78 sill 0.15 joinery e5e3d9 balcony rail pattern bars
+row 1 height 2.06 sill 0.12 shutters open d8d6c5 panes yes
+row 2 height 2.81 sill 0.08 panes yes pattern scrolls
+row 3 height 2.45 sill 0.42
+clear
+base 0.58 c6bbae
+courses none
+course 4.15 0.24
+course 7.50 0.39
+course 11.35 0.46
+relief frieze along 0.05 3.09 11.35 width 0.39
+cornice yes
+corners no
+dormers square width 1.38 at 1.57
+door 1.57 1.69 3.31 round 292c2b
+roof mansard 2.65
+
+# Classical limestone corner house with nine shuttered bays and dark glazed ground-floor openings.
+front 1446.681 759.020
+eaves -2.65
+wall ashlar d6cabb
+ground 4.15
+floors 3 3.27 3.95 4.65
+row * at 0.86 3.83 6.49 8.73 12.23 14.51 17.15 20.00 23.93 width 1.38 height 2.48 sill 0.15 shutters open d8d6c5 joinery e5e3d9 balcony rail pattern bars
+row 1 height 2.02 sill 0.16 panes yes
+row 2 height 2.72 sill 0.24 panes yes
+row 3 height 2.44 sill 1.13
+clear
+row 0 at 0.87x1.65 3.72x1.78 6.48x1.78 9.28x1.72 11.97x1.64 14.61x1.78 17.43x2.08 20.62x2.25 23.99x1.82 width 1.70 height 2.48 sill 1.40 joinery 302f2b
+base 1.38 c6bbae
+courses none
+course 4.15 0.24
+course 7.50 0.39
+course 12.22 0.46
+relief frieze along 0.12 24.84 12.22 width 0.39
+cornice yes
+corners no
+pipe 10.53
+dormers square width 1.48 at 1.75 4.32 7.05 9.52 12.01 14.43 17.03 19.91 23.17
+roof mansard 2.65
+
+# Five-bay limestone frontage with a burgundy timber shopfront, carved corner door and arched mezzanine windows. Ground partly guessed behind cars.
+front 1446.419 739.158
+eaves -1.80
+wall ashlar d8cebc
+ground 4.72
+floors 4 3.08 3.86 3.96 4.50
+row * at 1.00 4.00 7.28 10.62 13.86 width 1.40 height 2.96 sill 0.12 shutters open a5afa7 joinery b7beb6 balcony rail pattern scrolls frame none
+row 1 at 1.00x1.30 4.00x2.12 7.28x2.12 10.62x2.12 13.86x1.30 height 1.30 sill 0.08 head round shutters none balcony rail pattern bars
+row 2 height 2.46 sill 0.06
+row 3 height 2.85 sill 0.08 balcony rail only 1 2
+row 4 height 2.65 sill 0.08
+courses none
+course 6.95 0.35
+course 7.72 0.24
+cornice yes
+corners no
+clear
+dormers square width 1.46 at 1.00 4.00 7.28 10.62 13.86
+chimney left 5.9
+shop 3.16 6.24 632431 surround timber kind boutique
+shop 9.44 6.24 632431 surround timber kind boutique
+door 14.00 1.49 2.84 straight 60232b carved
+roof mansard
+
+# Three-bay limestone return with a central shop entrance and closed shutters on the middle floor. Ground partly guessed behind cars.
+front 1446.653 727.048
+eaves -1.80
+wall ashlar d8cebc
+ground 8.10
+floors 3 3.82 3.69 4.21
+row * at 2.05 5.48 8.20 width 1.42 height 2.85 sill 0.10 shutters open a5afa7 joinery b7beb6 balcony rail pattern scrolls frame none
+row 1 height 2.72 sill 0.06
+row 2 height 3.04 sill 0.08 balcony rail only 3
+row 3 height 2.43 sill 0.12
+courses none
+grooves rows 0 0
+base 0.91 c1b6a4
+course 7.43 0.36
+course 8.04 0.25
+cornice yes
+corners no
+relief frieze along 0.12 10.05 18.82 width 0.22
+clear
+dormers square width 1.52 at 2.05 5.48 8.20
+shop 2.05 2.08 414849 surround stone kind fashion arch
+shop 5.13 2.21 414849 surround stone kind fashion arch
+shop 8.20 2.08 414849 surround stone kind fashion arch
+roof mansard
+
+# Single-bay cut corner with steps into the vaulted arcade, a small frieze opening and an oculus.
+front 1456.961 773.005
+eaves 1.96
+wall ashlar ddceba
+ground 5.35
+floors 4 3.46 2.15 4.20 2.24
+row * at 1.73 width 1.34 height 2.28 sill 0.55 joinery b4b9b2 panes yes shutters none balcony none frame stone above key
+row 2 width 0.72 height 0.61 sill 0.68 frame none above none panes no
+row 3 width 1.20 height 1.20 sill 1.46 head round above none
+row 4 empty height 1.59 sill 0.18
+clear
+base 0.75 c9bdab
+grooves rows 0 3
+courses none
+course 5.12 0.25
+course 5.90 0.16
+course 9.10 0.14
+course 10.62 0.42
+course 11.43 0.17
+course 14.73 0.36
+relief frieze along 0.15 4.48 9.12 width 0.43
+cornice yes
+corners no
+pipe 0.10
+dormers none
+gate 1.73 2.22 4.35 arch 51483e
+roof zinc 1.5
+
+# Rusticated limestone theatre flank with ten arched bays, three stepped entrances and a deep carved cornice.
+front 1456.210 751.462
+eaves 1.96
+wall ashlar d8cebc
+base 1.22 bfb6a7
+ground 5.15
+floors 2 6.65 5.60
+dormers none
+courses none
+cornice yes
+corners no
+grooves
+row * at 1.25 5.38 9.55 13.68 17.73 21.76 25.75 29.65 33.48 37.22 width 1.28 height 2.04 sill 2.25 frame stone above key joinery 9da5a0 panes yes shutters none balcony none
+row 2 width 1.12 height 1.12 sill 0.49 head round frame stone above none
+clear
+row 0 at 1.25 5.38 9.55 25.75 29.65 33.48 37.22 width 2.45 height 3.32 sill 1.21 head round frame stone above key bars yes joinery 393a35
+course 1.18 0.14 c9bead
+course 5.08 0.18
+course 5.64 0.19
+course 7.31 0.14
+course 9.64 0.18
+course 10.18 0.16
+relief frieze along 0.15 39.31 10.62 width 0.56
+course 11.12 0.34
+course 13.83 0.17
+relief frieze along 0.15 39.31 14.18 width 0.37
+course 14.70 0.18
+gate 13.68 2.48 4.53 round 353631
+gate 17.73 2.48 4.53 round 353631
+gate 21.76 2.48 4.53 round 353631
+roof zinc 1.5
+
+# Limestone pavilion with a stepped central arch, grilled side openings and a recessed bay at right.
+front 1455.611 725.972
+eaves 1.96
+wall ashlar d8cebc
+base 1.25 bfb6a7
+ground 5.15
+floors 2 6.65 5.60
+dormers none
+courses none
+cornice yes
+corners no
+grooves
+row * at 2.25 5.54 8.83 11.35 width 1.39 height 2.03 sill 1.00 frame stone above key joinery 9da5a0 panes yes shutters none balcony none
+row 2 at 2.25 5.54 8.83 width 1.12 height 1.12 sill 0.55 head round frame stone above none
+clear
+row 0 at 2.25 8.83 width 2.01 height 3.15 sill 1.36 head round frame stone above key bars yes joinery 363732
+course 1.28 0.14
+course 5.08 0.18
+course 5.64 0.19
+course 8.28 0.14
+course 8.68 0.16
+relief frieze along 0.15 12.02 9.12 width 0.53
+course 9.64 0.18
+course 11.12 0.34
+course 13.83 0.17
+relief frieze along 0.15 12.02 14.18 width 0.35
+course 14.70 0.18
+gate 5.54 2.42 4.54 round 343530
+roof zinc 1.5
+
+# Single rusticated theatre bay with a tall grilled arch and a circular attic opening.
+front 1457.694 719.858
+eaves 1.96
+wall ashlar d8cebc
+base 1.85 bfb6a7
+ground 6.03
+floors 2 6.41 4.96
+dormers none
+courses none
+cornice yes
+corners no
+grooves
+row * at 2.09 width 1.23 height 2.04 sill 0.78 frame stone above key joinery a4aaa3 panes yes shutters none balcony none
+row 2 width 1.07 height 1.07 sill 0.72 head round frame stone above none
+clear
+course 2.41 0.13
+course 5.99 0.15
+course 6.70 0.16
+course 9.36 0.13
+course 9.72 0.15
+relief frieze along 0.08 4.25 10.12 width 0.51
+course 10.68 0.16
+course 11.12 0.24
+course 11.92 0.12
+course 13.86 0.16
+relief frieze along 0.08 4.25 14.27 width 0.30
+course 14.70 0.18
+gate 2.09 1.89 5.48 round 33342f
+roof zinc 1.5
+
+# Open stone portico return with broad steps, a monumental column and a carved entablature.
+front 1459.829 717.995
+eaves 1.96
+wall ashlar d8cebc
+base 1.91 bfb6a7
+ground 6.03
+floors 2 6.41 4.96
+dormers none
+courses none
+cornice no
+corners no
+row * empty
+clear
+row 0 empty
+pilaster 2.61 0.83 1.91 8.46
+course 2.33 0.16
+course 8.37 0.23
+course 8.78 0.16
+relief frieze along 0.12 3.56 9.12 width 0.47
+course 9.62 0.28
+course 10.05 0.20
+roof zinc 1.5

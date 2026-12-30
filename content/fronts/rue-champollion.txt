@@ -1,0 +1,155 @@
+# Rue Champollion. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow stone return with ornate iron guards above the pale shopfront, upper storeys cropped.
+front 1755.596 751.728
+eaves 4.97
+wall ashlar e3dac8
+ground 6.1
+floors 4 3.72 5.18 4.95 3.35
+row * grid 1 width 1.28 height 2.41 sill 0.24 frame moulded joinery eae9e2 shutters folding e5e1d7 balcony rail pattern scrolls
+row 1 height 2.43 sill 0.13 frame flat
+row 2 height 3.47 sill 0.08 above triangle balcony running pattern scrolls
+row 3 height 2.39 sill 0.07 above flat
+row 4 width 1.18 height 1.83 sill 0.05 frame flat balcony rail pattern bars
+courses none
+cornice yes
+corners no
+grooves rows 0 1
+course 6.1 0.14
+course 9.82 0.29
+course 15 0.13
+course 18.28 0.21
+course 19.38 0.42
+course 19.95 0.17
+clear
+dormers none
+shop 0.70 1.32 d4d7d3 kind vacant
+roof zinc
+
+# Low cream plaster house with four shuttered windows and an arched entrance, adjoining a bank with three dark grilled openings and a plain right end.
+front 1782.757 702.900
+wall plaster e2d4bb
+ground 4.51
+floors 0
+courses none
+cornice yes
+corners no
+base 0.38 c9b99f
+clear
+row 0 at 2.78 5.42 10.48 13.12 width 1.25 height 2.62 sill 0.57 head low frame stone above arch joinery e5dcc8 shutters folding e2d8c4
+panel 14.49 33.22 0.38 4.49 plaster e9dfce
+pilaster 14.49 0.46 0.38 4.35
+course 4.28 0.2 d2c1a6
+dormers none
+door 7.95 1.32 3.18 low 897362
+shop 17.93 3.72 342e2c surround stone kind bank
+shop 22.75 3.66 342e2c surround stone kind bank
+shop 27.55 3.66 342e2c surround stone kind bank
+roof flat 0.28
+
+# Cut limestone bank corner with a single raised, dark-framed boarded window.
+front 1788.217 685.933
+wall ashlar dfcfb6
+ground 4.51
+floors 0
+base 0.75 c8bbaa
+courses none
+cornice yes
+corners no
+clear
+course 4.32 0.19 e3d5bf
+row 0 at 1.62 width 1.76 height 2.38 sill 1.03 frame flat joinery 403735
+roof flat 0.28
+
+# Light plaster house over a tobacco café with a continuous dark green awning. Dense foliage hides most windows, ground partly guessed.
+front 1723.660 856.732
+wall plaster dedbd1
+ground 5.35
+floors 5 2.99 2.92 2.85 2.75 2.55
+row * at 1.4 4.34 7.3 10.25 width 1.2 height 2.06 sill 0.5 frame flat joinery e4e1d8
+row 1 height 2.12 sill 0.32 balcony rail pattern bars
+row 5 height 1.65 sill 0.55
+courses thin
+grooves rows 1 1
+clear
+shop 2.96 5.78 273c39 awning 304744 kind tobacco
+shop 8.76 5.78 273c39 awning 304744 kind tobacco
+
+# Narrow limestone shopfront with ornate iron balconies. Sharply oblique photograph and partly obscured shop.
+front 1765.418 743.114
+eaves 1.65
+wall ashlar ded2be
+ground 4.55
+floors 5 3.69 3.72 3.41 3.22 2.93
+row * at 1.85 width 2.05 height 2.52 sill 0.16 frame moulded joinery ece7dc shutters folding d9d5cc balcony rail pattern scrolls
+row 1 height 2.63 balcony rail pattern scrolls
+row 2 height 2.78 sill 0.10 balcony running pattern scrolls
+row 5 height 2.02 sill 0.14
+clear
+grooves rows 1 1
+courses thin
+course 4.47 0.20
+cornice yes
+shop 1.85 3.62 777773 kind boutique
+roof mansard 1.85
+
+# Narrow cream cinema return with a windowless grooved wall and projecting marquee. Car hides the entrance, ground partly guessed.
+front 1781.738 723.343
+wall plaster e4d5bb
+ground 4.15
+floors 3 3.12 3.05 2.95
+row * empty
+grooves
+courses none
+corners no
+clear
+pipe 2.61
+shop 1.36 2.66 66503e awning 594234 surround timber kind gallery
+
+# Late nineteenth-century stone house with cinema display cases and ornate iron balconies. Right side obscured, ground partly guessed.
+front 1792.796 698.586
+wall ashlar dccbb5
+ground 4.35
+floors 5 2.56 3.19 2.70 2.53 2.69
+base 0.71 302b2a
+courses thin
+cornice yes
+corners no
+course 4.28 0.22
+course 6.92 0.23
+course 12.98 0.26
+course 15.72 0.22
+row * at 1.57 4.3 7.04 9.78 12.52 width 1.12 height 2.06 sill 0.39 head low frame moulded above key shutters folding d8cfbf joinery e5dfd3 balcony rail pattern scrolls
+row 1 empty
+row 2 height 2.36 sill 0.19 head straight above triangle balcony rail pattern scrolls
+row 3 height 2.01 sill 0.43 balcony single pattern scrolls
+row 4 height 1.76 sill 0.48
+row 5 height 1.96 sill 0.17 head straight above none balcony running pattern scrolls
+clear
+panel 0 14.97 0.72 2.32 plaster 393332
+panel 1.55 2.91 3.01 3.75 plaster 413936
+panel 3.32 4.68 3.01 3.75 plaster 413936
+panel 5.09 6.45 3.01 3.75 plaster 413936
+course 2.93 0.15 694b42
+grooves rows 0 1
+
+# Cut limestone cinema corner with a tall pale display wall and a pedimented balcony window. Upper storeys cropped.
+front 1796.977 691.120
+wall ashlar dccbb5
+ground 4.55
+floors 5 3.11 3.01 2.87 2.25 2.24
+row * grid 1 width 1.06 height 1.93 sill 0.38 frame moulded joinery e6ded2 shutters folding ded5c8 balcony rail pattern scrolls
+row 1 empty
+row 2 height 2.25 sill 0.1 above triangle balcony running pattern scrolls
+row 3 height 2.04 sill 0.24 head low above key
+row 4 height 1.75 sill 0.18
+row 5 height 1.55 sill 0.15
+courses thin
+cornice yes
+corners no
+course 7.68 0.2 d8c7af
+course 13.83 0.23 d4c3aa
+panel 0.01 3.10 0 7.57 plaster e8dfd0
+base 0.75 342629
+clear
+door 1.55 1.38 3.85 straight 292326

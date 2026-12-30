@@ -1,0 +1,22 @@
+# Rue de l'Arrivée. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Modern glass office block with vertical metal fins, a dark louvred podium and a pale stone street floor. Reflections obscure the glazing.
+front 311.108 1386.711
+wall curtain 77899a
+ground 7.55
+floors 7 4.12 4.15 3.18 3.16 3.14 3.12 3.10
+row * grid 8 1.39 width 1.31 height 3.02 sill 0.07 window ribbon frame none joinery a5adb2 panes no balcony none
+row 1 empty
+row 2 empty
+row 7 height 2.91 sill 0.07
+course 7.52 0.18 8d8b83
+course 9.02 0.16 393e40
+course 15.82 0.23 343a40
+pilaster 4.55 0.98 0 7.55
+clear
+row 0 at 2.27x3.38 8.49x5.46 height 1.53 sill 4.83 window ribbon frame none joinery 454747 panes no
+courses none
+cornice no
+corners no
+dormers none
+roof flat

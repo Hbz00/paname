@@ -1,0 +1,136 @@
+# Rue Cujas. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cut limestone corner with one tall window per floor, diamond lattice balconies and a dark clothing shop.
+front 1689.241 878.520
+eaves 2.20
+wall ashlar e0d5c4
+ground 5.24
+floors 5 2.71 3.4 3.18 3.05 2.77
+row * at 1.5 width 1.19 height 2.22 sill 0.12 frame moulded shutters folding e9e5dc joinery ece9e1 balcony rail pattern rings
+row 1 height 1.98 sill 0.08 frame flat
+row 2 height 2.34 sill 0.17 above key balcony running
+row 3 height 2.15 sill 0.04 frame stone
+row 4 height 2.01 sill 0.04 frame flat
+row 5 height 1.92 sill 0.05 frame flat shutters open f1eee5 balcony running pattern bars
+grooves rows 0 1
+courses thin
+course 5.18 0.2
+course 7.87 0.2
+course 11.3 0.2
+course 14.4 0.29
+course 17.5 0.24
+cornice yes
+clear
+dormers none
+shop 1.50 2.94 444847 awning 454948 kind fashion
+roof zinc
+
+# Pale limestone with seven principal axes, a short corner balcony and a green restaurant. A van hides the left frontage, ground partly guessed.
+front 1696.726 886.369
+eaves 2.20
+wall ashlar e0d5c4
+ground 5.24
+floors 5 2.71 3.4 3.18 3.05 2.77
+row * at 1.48 4.34 6.34 9.18 12.03 14.05 16.88 width 1.16 height 2.22 sill 0.12 frame moulded shutters folding e9e5dc joinery ece9e1 balcony rail pattern rings
+row 1 height 1.98 sill 0.08 frame flat
+row 2 height 2.34 sill 0.17 above key balcony running 0.00 3.05
+row 3 height 2.15 sill 0.04 frame stone
+row 4 height 2.01 sill 0.04 frame flat
+row 5 at 1.35 4.12 6.15 8.96 11.79 13.83 16.61 18.55x0.65 height 1.92 sill 0.05 frame flat shutters open f1eee5 balcony running pattern bars
+grooves rows 0 1
+courses thin
+course 5.18 0.2
+course 7.87 0.2
+course 11.3 0.2
+course 14.4 0.29
+course 17.5 0.24
+cornice yes
+clear
+pipe 18.98
+dormers none
+shop 1.77 3.46 444847 awning 454948 kind fashion
+shop 7.45 7.78 36564b kind restaurant
+shop 15.25 7.78 36564b kind restaurant
+roof zinc
+
+# Pale stone commercial building with eight window axes and dark shopfronts. Upper floors cut off, ground partly guessed.
+front 1711.772 899.915
+wall ashlar e4dac8
+ground 4.45
+floors 5 2.59 3.03 2.96 2.82 2.68
+row * at 1.28 3.85 6.49 9.18 11.93 14.77 17.48 20.04 width 1.26 height 2.04 sill 0.45 frame flat joinery e5dfd3
+row 1 height 1.48 sill 0.48
+row 2 height 2.18 sill 0.32 balcony running pattern bars
+row 3 balcony rail pattern bars
+row 4 balcony rail pattern bars
+row 5 height 1.65 sill 0.48
+grooves rows 2 2
+courses bands
+course 7.06 0.19 d0c6b5
+course 10.12 0.23 d8cebd
+pipe 15.95
+clear
+shop 2.65 5.02 423832 kind cafe
+shop 7.71 5.02 514b45 kind vacant
+shop 13.14 5.33 49443f kind vacant
+shop 18.43 5.20 49443f kind vacant
+
+# Cut limestone corner with one central axis, ornate iron balconies and a recessed shop entrance.
+front 1684.761 890.491
+wall ashlar d9cebc
+ground 4.25
+floors 5 3.15 3.4 3.35 3.2 2.37
+row * at 1.51 width 1.12 height 2.14 sill 0.24 frame moulded joinery ece7dc shutters folding e1dcd1 balcony rail pattern scrolls
+row 1 height 2.02 sill 0.28 frame stone
+row 2 height 2.23 sill 0.12 balcony running pattern scrolls
+row 3 height 2.19 sill 0.18 balcony single pattern scrolls above triangle
+row 4 height 2.02 sill 0.24 above flat
+row 5 height 1.83 sill 0.12 frame flat shutters open e8e3d8 balcony running pattern rings
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 4.25 0.18
+course 10.8 0.22
+course 17.35 0.28
+relief garland at 1.51 10.46 width 0.98
+relief cartouche at 0.31 10.8 width 0.34
+relief cartouche at 2.71 10.8 width 0.34
+relief cartouche at 0.31 16.83 width 0.34
+relief cartouche at 2.71 16.83 width 0.34
+clear
+dormers square width 0.95 at 1.51
+shop 1.51 2.94 98877b kind boutique
+roof mansard 2.45
+
+# Four widely spaced limestone bays with balconies extending around the right corner. A lorry and advertising board obscure the lower façade, ground partly guessed.
+front 1693.910 897.177
+wall ashlar d9cebc
+ground 4.25
+floors 5 3.15 3.4 3.35 3.2 2.37
+row * at 2.28 6.98 11.12 16.04 width 1.24 height 2.13 sill 0.25 frame moulded joinery ece7dc shutters folding e1dcd1 balcony rail pattern scrolls
+row 1 height 2.02 sill 0.28 frame stone
+row 2 height 2.23 sill 0.12 balcony running 11.75 20.75 pattern scrolls
+row 3 height 2.19 sill 0.18 balcony single only 4 pattern scrolls above flat
+row 4 height 2.02 sill 0.24 above flat
+row 5 height 1.83 sill 0.12 frame flat shutters open e8e3d8 balcony running pattern rings
+courses bands
+cornice yes
+corners yes
+grooves rows 0 1
+course 4.25 0.18
+course 10.8 0.22
+course 17.35 0.28
+pilaster 4.53 0.61 4.25 17.35
+pilaster 13.32 0.61 4.25 17.35
+relief cartouche at 4.53 10.8 width 0.39
+relief cartouche at 13.32 10.8 width 0.39
+relief cartouche at 4.53 16.85 width 0.39
+relief cartouche at 13.32 16.85 width 0.39
+clear
+pipe 12.86
+dormers square width 1.05 at 1.32 3.57 6.01 9.34 11.98 14.26 17.47
+shop 4.48 8.88 393b35 kind restaurant
+shop 11.04 4.16 83776a kind boutique
+shop 16.98 7.58 98877b kind boutique
+roof mansard 2.45

@@ -1,0 +1,182 @@
+# Rue Paul Sejourne. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow cut corner of a golden limestone block with a projecting iron balcony and a shop continuing around the bend.
+front 959.652 1634.458
+wall ashlar d6c5aa
+ground 4.31
+floors 5 3.72 3.94 3.97 4.16 3.35
+courses thin
+cornice yes
+corners yes
+grooves rows 0 1
+row * grid 1 width 1.28 height 2.46 sill 0.27 frame moulded joinery e1ded5 shutters folding cfc6b8 balcony rail pattern scrolls
+row 1 height 2.22 sill 0.38 head low above key
+row 2 width 1.40 height 2.70 sill 0.15 balcony single pattern scrolls above arch
+row 3 height 2.50 sill 0.28 above flat
+row 4 height 2.54 sill 0.24 above key
+row 5 height 2.14 sill 0.17 balcony running pattern scrolls
+course 4.31 0.17
+course 8.03 0.22
+course 20.10 0.24
+relief cartouche at 1.44 11.33 width 0.66
+clear
+dormers square width 1.45 count 1
+shop 1.44 2.82 29282a surround stone kind boutique
+roof mansard
+
+# Pale limestone corner house with ornate iron balconies and an estate agency. Tree and van obscure the frontage, ground partly guessed.
+front 966.123 1624.112
+wall ashlar e5d8c0
+ground 5.75
+floors 5 4.55 3.46 3.4 3.23 3.06
+row * at 2.87 6.93 10.77 14.86 19.15 width 1.37 height 2.65 sill 0.24 frame moulded joinery ece5d6 balcony single pattern scrolls
+row 1 width 1.43 height 2.72 sill 1.05 head low above key balcony rail pattern scrolls
+row 2 height 2.76 sill 0.19 above flat
+row 3 height 2.57 sill 0.22 above flat
+row 4 height 2.42 sill 0.24
+row 5 height 2.16 sill 0.23
+clear
+grooves rows 0 1
+courses thin
+course 5.75 0.17 d1c1a6
+course 10.3 0.25 d7c6aa
+course 13.76 0.18 d8c8ae
+relief console at 6.93 10.08 width 0.42
+relief console at 10.77 10.08 width 0.42
+relief frieze at 6.93 12.05 width 1.92
+relief frieze at 10.77 12.05 width 1.92
+cornice yes
+pipe 12.74
+shop 3.39 6.42 423c39 surround stone kind bank
+shop 9.95 6.58 423c39 surround stone kind bank
+door 14.86 2.02 3.59 straight 393431
+shop 19.36 5.89 423c39 surround stone kind bank
+roof mansard
+
+# Belle Époque limestone hotel with individual iron balconies and a stone balcony on corbels. Right half unseen and vans below, ground partly guessed.
+front 977.517 1601.893
+wall ashlar dfcfb7
+ground 2.95
+floors 5 3.2 3.5 3.35 3.4 3.87
+row * at 2.12 5.67 9.82x2.06 13.55 17.28 21.43x2.06 25.15 width 1.52 height 2.55 sill 0.17 shutters folding e5ddcd joinery ece5d8 frame stone balcony rail pattern scrolls
+row 1 height 2.27 sill 0.24 balcony none
+row 2 head low above key height 2.55
+row 3 height 2.5 balcony running 6.65 12.05 pattern stone
+row 4 height 2.58 balcony single pattern scrolls
+row 5 height 2.47 balcony single pattern scrolls
+grooves rows 0 2
+course 6.1 0.18
+course 9.57 0.32
+course 12.95 0.2
+relief console at 7.52 9.57 width 0.85
+relief console at 11.17 9.57 width 0.85
+cornice yes
+pipe 0.16
+clear
+row 0 at 2.12 5.67 9.82x2.06 13.55 17.28 21.43x2.06 25.15 width 1.52 height 1.82 sill 0.4 frame stone joinery e5dece
+dormers square width 1.24
+roof mansard
+
+# Belle Époque limestone apartment house with a broad central bay and wrought iron balconies. Trees obscure much of the frontage, ground partly guessed.
+front 979.728 1645.717
+wall ashlar d0c2aa
+ground 2.2
+floors 5 4.35 4.15 4.25 4.28 4.31
+base 0.45 a99f92
+courses thin
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 1.95 4.95 8.95x2.65 13.15 15.75 18.25 width 1.35 height 2.85 sill 0.62 frame moulded joinery e5e1d6 shutters folding dcd9cf balcony rail pattern scrolls
+row 1 height 2.65 sill 0.65 head low above key frame stone
+row 2 height 2.8 sill 0.48 above flat balcony single pattern scrolls
+row 3 height 2.8 sill 0.55 above flat
+row 4 height 2.75 sill 0.48 head low above key
+row 5 height 2.55 sill 0.45 frame flat balcony running pattern scrolls
+clear
+row 0 at 1.95 4.95 13.15 15.75 18.25 width 1.35 height 0.87 sill 0.48 frame stone joinery 665f54 bars yes
+course 2.18 0.18
+course 6.52 0.24
+course 19.18 0.32
+pilaster 7.15 0.44 2.2 19.18
+pilaster 10.78 0.44 2.2 19.18
+relief cartouche at 8.95 3.85 width 0.65
+relief garland at 8.95 10.48 width 2.15
+relief mask at 8.95 18.55 width 0.53
+dormers square width 1.32 at 1.95 4.95 8.95 13.15 15.75 18.25
+door 8.95 2.05 1.45 low 433329 carved
+roof mansard 3.8
+
+# Narrow cut corner with ornate stonework and projecting iron balconies. The lower opening is partly obscured.
+front 970.451 1639.809
+wall ashlar d0c2aa
+ground 2.2
+floors 5 4.35 4.15 4.25 4.28 4.31
+base 0.45 a99f92
+courses thin
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 1.53 width 1.32 height 2.85 sill 0.62 frame moulded joinery e5e1d6 shutters folding dcd9cf balcony rail pattern scrolls
+row 1 height 2.65 sill 0.65 head low above key frame stone
+row 2 height 2.8 sill 0.48 above arch balcony single pattern scrolls
+row 3 height 2.8 sill 0.55 above flat balcony single pattern scrolls
+row 4 height 2.75 sill 0.48 above flat balcony single pattern scrolls
+row 5 height 2.55 sill 0.45 frame flat balcony running pattern scrolls
+clear
+row 0 at 1.53 width 1.32 height 1.08 sill 0.48 frame stone joinery 665f54 bars yes
+course 2.18 0.18
+course 6.52 0.24
+course 19.18 0.32
+relief mask at 1.53 10.35 width 0.62
+relief console at 1.53 14.65 width 0.56
+dormers round width 1.35 at 1.53
+roof mansard 3.8
+
+# Rusticated limestone return with iron balconies. Much of the upper wall is outside the photograph, ground partly guessed.
+front 974.732 1629.004
+wall ashlar d0c2aa
+ground 2.2
+floors 5 4.35 4.15 4.25 4.28 4.31
+base 0.45 a99f92
+courses thin
+cornice yes
+corners yes
+grooves rows 0 1
+row * at 1.8 4.55 7.3x2.52 11.05 14.05 17.05 19.55 width 1.35 height 2.85 sill 0.62 frame moulded joinery e5e1d6 shutters folding dcd9cf balcony rail pattern scrolls
+row 1 height 2.65 sill 0.65 head low above key frame stone
+row 2 height 2.8 sill 0.48 above flat balcony single pattern scrolls
+row 3 height 2.8 sill 0.55 above flat
+row 4 height 2.75 sill 0.48 head low above key
+row 5 height 2.55 sill 0.45 frame flat balcony running pattern scrolls
+clear
+row 0 at 1.8 4.55 7.3x2.1 11.05 14.05 17.05 19.55 width 1.35 height 1.08 sill 0.48 frame stone joinery 665f54 bars yes
+course 2.18 0.18
+course 6.52 0.24
+course 19.18 0.32
+dormers square width 1.32 at 1.8 4.55 7.3 11.05 14.05 17.05 19.55
+roof mansard 3.8
+
+# Interwar buff stone house with six axes, two projecting stone bays and geometric ironwork. Upper floors hidden, ground partly guessed behind cars.
+front 984.406 1610.086
+wall ashlar d5c5ad
+ground 3.15
+floors 7 3.05 3.25 3.3 3.2 3.15 3.05 2.94
+row * at 2.11 5.61 9.15 12.46 15.86 19.29 width 1.78 height 2.32 sill 0.28 frame none joinery d9d2c5 shutters folding cec5b7 balcony single pattern geometric
+row 1 height 2.29 sill 0.31 balcony rail pattern geometric
+row 2 height 2.44 sill 0.22 balcony rail pattern geometric
+row 3 height 2.48 sill 0.18
+row 4 height 2.42 sill 0.18
+bay 3.94 width 7.65 depth 1.16 rows 3 5 stone
+bay 15.98 width 4.16 depth 1.12 rows 3 5 stone
+courses none
+cornice yes
+corners no
+course 6.2 0.16
+course 9.45 0.14
+base 0.45 b7a995
+clear
+row 0 at 2.11 5.61 9.15 12.46 19.29 width 2.04 height 1.36 sill 0.27 frame none bars yes joinery 504940
+pipe 7.92
+door 15.86 1.83 1.95 straight 352d27
+roof mansard 2.8

@@ -1,0 +1,71 @@
+{
+  "about": "The hum of the town by place and hour. Still missing: a boulevard, a side street by day, and quiet nights.",
+  "sources": {
+    "seine": {
+      "file": "aporee_52829_60350/sound.wav",
+      "title": "Quai Voltaire, Paris, France - (384) Waves of the Seine",
+      "author": "Piotrek Zyla",
+      "page": "https://archive.org/details/aporee_52829_60350",
+      "licence": "Public domain"
+    },
+    "playground": {
+      "file": "aporee_71522_83441/sound.wav",
+      "title": "París, Illa de França, França - Playground at Luxemburg Jardins of Paris",
+      "author": "Pau Monfort (paumm)",
+      "page": "https://archive.org/details/aporee_71522_83441",
+      "licence": "Public domain"
+    },
+    "noon": {
+      "file": "aporee_54480_62312/sound.wav",
+      "title": "Jardin du Luxembourg - St Sulpice bells from the Roseraie garden",
+      "author": "charles.debeugny",
+      "page": "https://archive.org/details/aporee_54480_62312",
+      "licence": "Public domain"
+    },
+    "fountain": {
+      "file": "aporee_57096_65325/sound.mp3",
+      "title": "Hotest day in Paris so far in 2022 fountain, people chatting on benches in this green square, 22 Rue Clotaire, 75005 Paris, France - Morning atmosphere on the hotest day so far in 2022",
+      "author": "Peter Cusack",
+      "page": "https://archive.org/details/aporee_57096_65325",
+      "licence": "Public domain"
+    },
+    "vosges": {
+      "file": "aporee_55707_63672/sound.wav",
+      "title": "13 Pl. des Vosges, 75004 Paris, France - AMB_PARIS_EVENING_PLACE DES VOSGES_FOUNTAINS_MS SCHOEPS MATRICED",
+      "author": "henry.yohann",
+      "page": "https://archive.org/details/aporee_55707_63672",
+      "licence": "Public domain"
+    },
+    "evening1": {
+      "file": "aporee_55704_63669/sound.wav",
+      "title": "14 Rue Roger Verlomme, 75003 Paris, France - AMB_PARIS_EVENING_RUE ROGER VERLOMME_MS SCHOEPS MATRICED",
+      "author": "henry.yohann",
+      "page": "https://archive.org/details/aporee_55704_63669",
+      "licence": "Public domain"
+    },
+    "evening2": {
+      "file": "aporee_55706_63671/sound.wav",
+      "title": "2 Rue de Béarn, 75004 Paris, France - AMB_PARIS_EVENING_RUE DE BÉARN_MS SCHOEPS MATRICED",
+      "author": "henry.yohann",
+      "page": "https://archive.org/details/aporee_55706_63671",
+      "licence": "Public domain"
+    },
+    "yard": {
+      "file": "aporee_46366_52668/sound.wav",
+      "title": "6 Rue de Fürstenberg, 75006 Paris, France - In the Garden at the Delacroix Museum",
+      "author": "William Denton",
+      "page": "https://archive.org/details/aporee_46366_52668",
+      "licence": "CC BY 3.0"
+    }
+  },
+  "entries": [
+    { "from": "seine", "reel": "city.quay", "start": 3.7, "end": 156.1, "highpass": 45 },
+    { "from": "playground", "reel": "city.garden.day", "start": 3.7, "end": 77.9, "highpass": 60 },
+    { "from": "noon", "reel": "city.garden.noon", "start": 3.7, "end": 97.1, "highpass": 60 },
+    { "from": "fountain", "reel": "city.square.day", "start": 112.0, "end": 201.4, "highpass": 60 },
+    { "from": "vosges", "reel": "city.square.evening", "start": 3.7, "end": 224.2, "highpass": 50 },
+    { "from": "evening1", "reel": "city.street.evening", "start": 185.4, "end": 268.0, "highpass": 50 },
+    { "from": "evening2", "reel": "city.street.evening.2", "start": 110.5, "end": 147.6, "highpass": 50 },
+    { "from": "yard", "reel": "city.courtyard.day", "start": 358.5, "end": 549.6, "highpass": 60 }
+  ]
+}

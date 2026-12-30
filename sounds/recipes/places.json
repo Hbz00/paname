@@ -1,0 +1,111 @@
+{
+  "about": "Cafes, the metro, rain and thunder",
+  "sources": {
+    "voltigeur": {
+      "file": "aporee_44371_50460/sound.mp3",
+      "title": "Rue de La Jonquiere, Paris - Le Voltigeur Cafe",
+      "author": "Richard Bentley",
+      "page": "https://archive.org/details/aporee_44371_50460",
+      "licence": "Public domain"
+    },
+    "place": {
+      "file": "s0526/sound.wav",
+      "title": "Pedestrian place",
+      "author": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/s0526.html",
+      "licence": "CC0 1.0"
+    },
+    "talk": {
+      "file": "s2969/sound.wav",
+      "title": "Outside talks 2",
+      "author": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/s2969.html",
+      "licence": "CC0 1.0"
+    },
+    "bars": {
+      "file": "aporee_57097_65326/sound.mp3",
+      "title": "Restaurant La Dédicace, water discharge in the street, crowds at other bars, 10pm chimes, 7 Rue Laplace, 75005 Paris, France - Restaurant La Dédicace, water discharge in the street, crowds at bars 10pm chimes",
+      "author": "Peter Cusack",
+      "page": "https://archive.org/details/aporee_57097_65326",
+      "licence": "Public domain"
+    },
+    "capucins": {
+      "file": "s2561/sound.wav",
+      "title": "Coffee shop at the capucins",
+      "author": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/s2561.html",
+      "licence": "CC0 1.0"
+    },
+    "restaurant": {
+      "file": "s3542/sound.wav",
+      "title": "Small restaurant conversations",
+      "author": "Joseph Sardin & Axeline T.",
+      "page": "https://bigsoundbank.com/s3542.html",
+      "licence": "CC0 1.0"
+    },
+    "lunch": {
+      "file": "aporee_62693_72129/sound.wav",
+      "title": "7 Av. du Trône, 75011 Paris, France - Restaurant - Lunchtime - Jan2024",
+      "author": "raphaelr",
+      "page": "https://archive.org/details/aporee_62693_72129",
+      "licence": "Public domain"
+    },
+    "group": {
+      "file": "s0684/sound.wav",
+      "title": "Walla group averages discussions",
+      "author": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/s0684.html",
+      "licence": "CC0 1.0"
+    },
+    "vent": {
+      "file": "aporee_32671_37553/sound.mp3",
+      "title": "Folie-Méricourt, 75011 Paris, France - Underground Ventilation, Paris",
+      "author": "Carlo Patrao",
+      "page": "https://archive.org/details/aporee_32671_37553",
+      "licence": "Public domain"
+    },
+    "cluny": {
+      "file": "aporee_65058_75149/sound.wav",
+      "title": "Cluny La Sorbonne, 75005 Paris, France - Metro station Cluny La Sorbonne",
+      "author": "Josue Amador",
+      "page": "https://archive.org/details/aporee_65058_75149",
+      "licence": "Public domain"
+    },
+    "rain": {
+      "file": "s1019/sound.wav",
+      "title": "Summer rain on terrace",
+      "author": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/s1019.html",
+      "licence": "CC0 1.0"
+    },
+    "umbrella": {
+      "file": "s2679/sound.wav",
+      "title": "Rain under an umbrella",
+      "author": "Pierre Sibanarco",
+      "page": "https://bigsoundbank.com/s2679.html",
+      "licence": "CC0 1.0"
+    },
+    "thunder": {
+      "file": "s3115/sound.wav",
+      "title": "Thunder 4",
+      "author": "Joseph Sardin & Axeline T.",
+      "page": "https://bigsoundbank.com/s3115.html",
+      "licence": "CC0 1.0"
+    }
+  },
+  "entries": [
+    { "from": "voltigeur", "reel": "cafe.terrace", "start": 8.5, "end": 70.5, "highpass": 120, "mono": true },
+    { "from": "place", "reel": "cafe.terrace.2", "start": 4.7, "end": 90.6, "highpass": 120, "mono": true },
+    { "from": "talk", "reel": "cafe.terrace.3", "start": 24.2, "end": 103.2, "highpass": 120, "mono": true },
+    { "from": "bars", "reel": "cafe.terrace.evening", "start": 48.5, "end": 283.8, "highpass": 120, "mono": true },
+    { "from": "capucins", "reel": "cafe.inside", "start": 3.7, "end": 60.5, "highpass": 80, "mono": true },
+    { "from": "restaurant", "reel": "cafe.inside.2", "start": 57.4, "end": 99.2, "highpass": 80, "mono": true },
+    { "from": "lunch", "reel": "cafe.inside.3", "start": 24.0, "end": 189.1, "highpass": 80, "mono": true },
+    { "from": "group", "reel": "cafe.inside.4", "start": 3.7, "end": 92.5, "highpass": 80, "mono": true },
+    { "from": "vent", "reel": "metro.grating", "start": 3.7, "end": 172.1, "highpass": 30, "mono": true },
+    { "from": "cluny", "reel": "metro.entrance", "start": 76.8, "end": 197.8, "highpass": 40, "mono": true },
+    { "from": "rain", "reel": "rain.street", "start": 3.7, "end": 153.0, "highpass": 100 },
+    { "from": "umbrella", "reel": "rain.awning", "start": 1.0, "end": 30.0, "highpass": 80 },
+    { "from": "thunder", "reel": "thunder", "start": 0.0, "end": 17.1, "highpass": 25, "loop": false, "fade": [0.02, 1.5], "mono": true }
+  ]
+}

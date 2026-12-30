@@ -1,0 +1,79 @@
+# Rue Henry de Jouvenel. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Blind limestone enclosure with a recessed blue arched gate. The coping stands well above the mapped eaves.
+front 1122.837 651.358
+wall ashlar d9c9b3
+row * empty
+base 1.32 bfae97
+courses none
+cornice yes
+corners no
+course 1.32 0.12 c9b99f
+course 1.91 0.10 c9b99f
+clear
+row 0 empty
+dormers none
+gate 6.32 3.04 4.15 arch 304b52
+roof flat 0.18
+
+# Broad carved limestone frontage with two individual balcony axes and three sharing long iron balconies. Cars obscure the shop bases, ground partly guessed.
+front 1134.718 653.509
+eaves 1.58
+wall ashlar ddcfb9
+ground 4.05
+floors 5 3.00 3.30 3.55 3.65 2.25
+row * at 1.20 5.55 10.03 12.76 15.47 width 1.27 height 2.28 sill 0.16 frame moulded shutters folding e9e3d5 joinery e9e4da balcony running 0.15 2.25 4.50 6.60 8.95 17.52 pattern scrolls
+row 1 height 2.19 sill 0.12 balcony rail frame flat
+row 2 height 2.23 above key
+row 3 height 2.30 above flat
+row 4 height 2.25 sill 0.12
+row 5 height 1.75 sill 0.08 balcony running frame flat shutters none
+setback 0.78
+courses bands
+cornice yes
+corners yes
+grooves rows 1 2
+course 4.05 0.16
+course 7.05 0.19
+course 10.35 0.28
+pipe 7.90
+relief cartouche at 1.20 9.69 width 0.63
+relief cartouche at 5.55 9.69 width 0.63
+relief garland at 1.20 13.48 width 0.94
+relief garland at 5.55 13.48 width 0.94
+relief garland at 10.03 13.48 width 0.88
+relief garland at 12.76 13.48 width 0.88
+relief garland at 15.47 13.48 width 0.88
+relief console along 0.22 18.92 17.40 width 0.26
+clear
+dormers gable width 1.46 at 1.75 5.83 10.03 12.76 15.47
+shop 4.18 8.28 393936 surround timber kind boutique
+shop 11.04 5.35 403e39 surround timber kind boutique
+shop 16.43 5.35 403e39 surround timber kind boutique
+roof mansard
+
+# Limestone return with three axes and paired balconies. Dense foliage conceals most of the upper floors and roof, ground partly guessed.
+front 1139.949 643.250
+eaves 1.58
+wall ashlar ddcfb9
+ground 4.05
+floors 5 3.00 3.30 3.55 3.65 2.25
+row * at 2.12 5.15 8.34 width 1.27 height 2.28 sill 0.16 frame moulded shutters folding e9e3d5 joinery e9e4da balcony running 0.65 6.60 7.27 9.41 pattern scrolls
+row 1 height 2.19 sill 0.12 balcony rail frame flat
+row 2 height 2.23 above key
+row 3 height 2.30 above flat
+row 4 height 2.25 sill 0.12
+row 5 height 1.75 sill 0.08 balcony running frame flat shutters none
+setback 0.78
+courses bands
+cornice yes
+corners yes
+grooves rows 1 2
+course 4.05 0.16
+course 7.05 0.19
+course 10.35 0.28
+clear
+dormers gable width 1.46 at 2.12 5.15 8.34
+shop 2.85 5.61 393936 surround timber kind boutique
+shop 8.50 5.61 393936 surround timber kind boutique
+roof mansard

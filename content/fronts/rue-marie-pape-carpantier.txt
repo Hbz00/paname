@@ -1,0 +1,202 @@
+# Rue Marie Pape-Carpantier. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Old cream plaster corner house with a curved iron balcony and round dormers. Right half hidden, ground partly guessed.
+front 904.592 592.235
+wall plaster e5d8bd
+ground 4.43
+floors 2 3.28 4.14
+cornice yes
+corners no
+courses none
+row * at 1.50x1.12 5.82x0.70 8.02x1.08 10.22 12.42 14.62 16.82 19.02 width 1.08 height 2.22 sill 0.62 frame none joinery e8e0cf panes yes balcony none
+row 1 at 1.50x1.12 5.82x0.60 8.02x1.08 10.22 12.42 14.62 16.82 19.02 height 2.12 sill 0.78 balcony single only 1 pattern scrolls bars yes
+row 2 height 2.28 sill 0.55 balcony rail only 3 pattern bars
+clear
+row 0 at 10.22 12.42 14.62 16.82 19.02 width 1.08 height 2.20 sill 1.02 frame none joinery e8e0cf panes yes bars yes
+panel 0.73 2.48 0 5.42 ashlar c6b599
+panel 7.11 8.79 0 6.12 ashlar cbb99e
+base 0.74 c8b79d
+pipe 2.54
+dormers round width 1.12 at 1.50 5.82 10.22 14.62 19.02
+door 3.73 0.73 4.26 straight 88877a
+door 7.98 1.02 4.00 straight 514138 carved
+roof mansard
+
+# Low warm plaster enclosure with a small pedestrian door and a broad recessed entrance. Pavement appears well above the plotted zero.
+front 921.290 594.504
+eaves 1.32
+wall plaster d8c3aa
+ground 4.12
+floors 0
+base 0.67 c7b49e
+courses none
+cornice no
+corners no
+clear
+door 1.54 0.73 2.38 straight 514037
+gate 9.94 2.55 3.17 straight 584640
+roof flat 0.12
+
+# Old rubble stone enclosure with dressed limestone piers, left end outside the photographs.
+front 934.835 593.325
+wall ashlar b9a58e
+ground 5.53
+floors 0
+clear
+base 0.32 a79581
+courses none
+cornice no
+corners no
+panel 0 7.01 0.32 5.36 ashlar c5b098
+pilaster 7.32 0.72 0 5.44
+pilaster 10.65 0.48 0 5.44
+course 5.35 0.14 d0bda5
+dormers none
+roof zinc 1.42
+
+# Rubble limestone end wall with one small low opening by the right corner. The cropped upper left is assumed blank.
+front 946.002 595.106
+wall ashlar b7a58e
+ground 2.65
+floors 1 3.17
+row * empty
+clear
+row 0 at 10.78 width 0.59 height 0.96 sill 1.04 frame stone bars yes joinery 56463b
+courses none
+cornice no
+corners no
+dormers none
+roof zinc
+
+# Weathered rubble limestone wall with one deeply recessed wooden window and an exposed drain.
+front 953.427 594.256
+wall ashlar b7a58e
+ground 2.65
+floors 1 3.17
+row 1 at 0.65 width 0.94 height 1.40 sill 0.15 frame stone joinery 59473b panes no
+clear
+courses none
+cornice no
+corners no
+pipe 2.00
+dormers none
+roof zinc
+
+# Cut limestone corner with a tall arched passage and carved surrounds. Tree branches obscure the upper openings.
+front 896.965 599.027
+wall ashlar d8c7ad
+ground 6.15
+floors 4 2.00 3.40 3.44 3.44
+row * at 2.05 width 1.55 height 2.45 sill 0.35 frame moulded joinery e7dfcf balcony single pattern scrolls
+row 1 empty height 1.42 sill 0.16
+row 2 height 2.55 balcony running pattern scrolls
+row 3 height 2.5 above flat balcony rail
+row 4 height 2.25 above flat
+courses bands
+cornice yes
+course 8.2 0.25
+course 11.75 0.15
+course 15.25 0.14
+clear
+pilaster 0.38 0.34 0.25 6.65
+pilaster 3.72 0.34 0.25 6.65
+dormers round width 1.65 at 2.05
+gate 2.05 2.45 5.95 arch 393933
+roof mansard
+
+# Stone institutional frontage with square piers, large divided windows and a low mezzanine. Upper floors obscured by overlapping views, ground partly guessed.
+front 909.926 599.482
+wall ashlar d6c8b3
+ground 1.65
+floors 5 2.65 3.70 3.70 3.60 3.42
+row * at 1.48 4.83 8.2 11.87 15.84 19.81 width 1.46 height 2.24 sill 0.53 frame none joinery e5ded1 balcony rail pattern scrolls
+row 1 at 4.83x1.96 8.2 11.87 15.84 19.81 width 2.34 height 1.43 sill 0.09 window studio balcony none
+row 2 at 1.48x2.15 4.83x1.96 8.2 11.87 15.84 19.81 width 2.38 height 1.82 sill 0.55 window studio balcony none
+clear
+row 0 at 5.29 7.38 8.59 11.03 12.48 15.01 16.47 18.98 20.44 width 0.87 height 1.40 sill 0.13 bars yes joinery 51483e
+base 0.72 b9aa98
+courses none
+course 1.56 0.18
+course 4.24 0.13
+course 7.59 0.22
+course 7.95 0.33
+corners no
+pilaster 3.18 0.88 1.58 7.65
+pilaster 6.42 0.95 1.58 7.65
+pilaster 13.81 1.04 1.58 7.65
+pilaster 17.78 1.04 1.58 7.65
+door 1.61 2.08 1.63 straight 49372d
+roof mansard
+
+# Interwar limestone apartments with shallow arched windows, geometric balcony guards and a wide glazed bay at the right. Glare hides upper floors and a car hides the left entrance, ground partly guessed.
+front 932.306 603.072
+wall ashlar d9cbb5
+ground 4.15
+floors 5 3.74 3.55 3.53 3.50 3.49
+row * at 2.25 5.52 8.58 11.24 14.43 17.71 20.51 width 1.47 height 2.43 sill 0.39 frame none joinery e5ded1 shutters folding ded7c9 balcony single pattern geometric
+row 1 at 2.25 5.52 8.58 11.24 14.43 19.27x4.05 width 1.55 height 2.55 sill 0.23 head low balcony rail only 1 2 3 4 5 pattern geometric
+row 2 height 2.48 sill 0.26 balcony running 7.40 16.04 pattern geometric
+row 5 height 2.24 sill 0.40
+clear
+row 0 at 2.24x1.33 11.21x1.10 19.28x4.02 width 1.28 height 1.92 sill 1.31 frame none joinery d5cbbb
+vents
+base 0.84 b9aa96
+courses none
+course 4.05 0.23
+course 1.52 0.14
+cornice yes
+corners no
+pipe 16.89
+pipe 21.97
+dormers none
+door 5.47 1.73 3.72 straight 49382e carved
+gate 8.47 1.86 2.96 straight 554438
+door 14.42 1.76 3.72 straight 40332d carved
+roof flat 0.52
+
+# Pale concrete building with four paired bays behind netting. Fire engine obscures the frontage, ground partly guessed.
+front 950.893 606.047
+wall concrete e5dfd2
+ground 3.05
+floors 4 2.96 3.16 3.13 3.65
+row * at 1.14 2.86 5.00 6.72 8.86 10.58 12.72 14.44 width 1.28 height 2.32 sill 0.32 frame none joinery 514b43 panes no balcony none
+row 4 head low height 2.44 sill 0.34
+courses none
+cornice no
+corners no
+course 3.05 0.24 d8d1c3
+course 6.08 0.32 90897e
+course 9.31 0.45 90897e
+course 12.51 0.33 90897e
+clear
+row 0 at 2.00 5.86 9.72 13.58 width 3.08 height 2.48 sill 0.22 window ribbon frame none joinery 393733 panes no
+pilaster 0.18 0.36 0 3.05
+pilaster 3.93 0.43 0 3.05
+pilaster 7.79 0.43 0 3.05
+pilaster 11.65 0.43 0 3.05
+pilaster 15.34 0.34 0 3.05
+dormers none
+roof flat 0.35
+
+# Cut corner with two paired concrete bays and a recessed entrance. Lorries obscure the lower wall, ground partly guessed.
+front 961.017 610.341
+wall concrete e5dfd2
+ground 3.05
+floors 4 2.96 3.16 3.13 3.65
+row * at 1.14 2.86 5.00 6.72 width 1.28 height 2.32 sill 0.32 frame none joinery 514b43 panes no balcony none
+row 4 head low height 2.44 sill 0.34
+courses none
+cornice no
+corners no
+course 3.05 0.24 d8d1c3
+course 6.08 0.32 90897e
+course 9.31 0.45 90897e
+course 12.51 0.33 90897e
+clear
+row 0 at 1.30 width 1.76 height 2.37 sill 0.23 window ribbon frame none joinery 393733 panes no
+panel 4.97 7.34 0.15 2.84 concrete 665348
+pilaster 0.17 0.30 0 3.05
+pilaster 7.56 0.45 0 3.05
+dormers none
+gate 3.70 2.46 2.54 straight 39352f
+roof flat 0.35

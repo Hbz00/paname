@@ -1,0 +1,67 @@
+# Place Alphonse Deville. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Carved limestone hotel wing with four window axes, a stone balcony and ornate iron balconies above.
+front 638.979 604.535
+wall ashlar e5d8c3
+ground 5.15
+floors 6 4.10 2.55 2.70 3.70 3.35 3.29
+row * at 1.08 5.16 9.29 13.4 width 1.65 height 2.35 sill 0.25 joinery e8e5da frame stone balcony single pattern rings
+row 1 width 2.45 height 2.91 sill 0.32 head low balcony running pattern stone at 1.16x2.28 5.16 9.29 13.40
+row 2 width 1.65 height 1.85 sill 0.12 balcony rail pattern bars
+row 3 height 1.85 sill 0.15 pattern scrolls
+row 4 height 2.65 sill 0.25 pattern scrolls
+row 5 height 2.15 sill 0.65 pattern scrolls
+row 6 height 1.95 sill 0.45 pattern rings
+clear
+row 0 at 5.16 9.29 13.4 width 2.52 height 3.32 sill 0.65 joinery 303331 bars yes frame stone
+courses none
+cornice yes
+corners no
+course 5.1 0.38
+course 6.58 0.16
+course 9.25 0.12
+course 20.85 0.13
+course 23.75 0.35
+relief frieze along 0.1 14.85 7.75 width 1.35
+relief console along 0.1 14.85 4.38 width 0.55
+relief garland along 0.1 14.85 22.4 width 1.85
+pipe 14.83
+dormers square width 1.65 at 1.08 5.16 9.29 13.4
+chimney right 1.1
+roof mansard
+
+# Sculpted limestone shopping frontage with a three-window balcony, projecting bays and open roof loggias. Cars hide the right shop bases, ground partly guessed.
+front 654.212 620.064
+wall ashlar d9cbb6
+ground 4.55
+floors 5 3.85 4.15 3.85 3.65 4.04
+row * at 0.78x1.30 5.47 8.83 12.22 15.85x0.62 18.35x2.45 21.22x0.56 24.51 27.62x0.56 width 1.48 height 2.61 sill 0.54 frame stone joinery eae6dc shutters folding e3ded2 balcony single only 1 2 3 4 6 8 pattern bars
+row 1 at 0.78x1.30 5.47 8.83 12.22 17.76x2.10 21.22x0.56 24.51 27.62x0.56 height 2.54 sill 0.48 balcony rail only 1 2 4 5 7
+row 2 height 3.16 sill 0.63 balcony running 0.02 1.46 3.68 13.88 15.30 20.54 23.03 26.79 pattern rings
+row 3 height 2.64 sill 0.65 balcony rail
+row 4 height 2.28 sill 0.92 balcony rail
+row 5 at 0.78x1.30 5.47 8.83 12.22 18.35x2.45 24.51 width 1.78 height 2.60 sill 0.20 balcony rail pattern bars
+bay 18.35 width 3.78 depth 0.78 rows 2 5 stone
+bay 24.51 width 4.30 depth 0.56 rows 2 5 stone
+clear
+courses thin
+course 4.88 0.21
+course 8.42 0.23
+course 20.02 0.22
+cornice yes
+corners no
+relief garland at 4.14 17.98 width 0.82
+relief garland at 7.15 17.98 width 0.92
+relief garland at 10.52 17.98 width 0.92
+relief garland at 13.75 17.98 width 0.82
+relief garland at 22.48 17.98 width 0.87
+relief garland at 26.52 17.98 width 0.87
+relief cartouche at 18.35 23.15 width 1.15
+dormers square width 2.42 at 5.47 8.83 12.22 24.51
+crown pediment at 18.35 width 3.64
+shop 3.14 6.20 343637 awning 4b4b48 kind fashion
+gate 8.89 2.55 3.71 straight 292722 carved
+shop 13.51 5.20 243642 awning 24272a kind fashion
+shop 18.73 5.20 243642 awning 24272a kind fashion
+shop 24.35 5.67 e0d9ce awning 68635e kind jeweller
+roof mansard

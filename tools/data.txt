@@ -1,0 +1,8 @@
+# file tag asset bytes sha256 licence
+# After uploading a new asset, take its bytes with stat -f %z and its SHA-256 with shasum -a 256, and change its line here.
+# The scan credits are kept as downloaded. The build adds the movement credits to its own copy.
+plans/sixth-1.plan data-1 sixth-1.plan 4496607 e970ac7b38a7992fb37ba90de9d8ecd6b495c9216a6072bfbcf30b8b3f11e199 ODbL-1.0+LO-2.0
+scans/scans.pack scans-2 scans.pack 227433232 d85586e05a3af32733870a962939d87cdf135f739df79343af67048cb9b84d2d CC0+MIT+CC-BY-4.0
+scans/CREDITS.txt scans-2 CREDITS.txt 1883 85d8a92a26a5a42eae35411c4d184596cd8b8a6e61deb073c43300559b87e847 see-CREDITS.txt
+sounds/sounds.pack sounds-1 sounds.pack 81707367 88d37d32a96ece9dfb14c6c6aa93f5d8d7eb096a2ab4e85024f54b765a2322c6 CC0+PD+CC-BY-3.0
+sounds/SOUND-CREDITS.txt sounds-1 SOUND-CREDITS.txt 6656 3c888319e33d98ceb5c5889f9f90a5d338a06993359d7e5d28f47d24eecdfa88 see-SOUND-CREDITS.txt

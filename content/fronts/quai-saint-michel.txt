@@ -1,0 +1,34 @@
+# Quai Saint-Michel. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Ornate limestone brasserie with tall pilasters, stone balconies and a curved zinc roof, ground partly guessed behind cars.
+front 1919.580 299.597
+eaves -2.31
+wall ashlar d7cbb5
+ground 4.50
+floors 4 2.41 4.12 3.85 2.51
+row * at 2.20 5.58 width 1.35 height 2.55 sill 0.15 frame moulded joinery e6e3d8 balcony rail pattern scrolls
+row 1 width 2.53 height 1.58 sill 0.00 head round frame stone above key balcony none
+row 2 width 1.42 height 2.78 sill 0.08 above flat balcony single pattern stone
+row 3 width 1.32 height 2.12 sill 0.20 above key balcony rail
+row 4 width 1.20 height 1.57 sill 0.10 frame flat above none shutters folding e1dfd3 balcony running pattern scrolls
+clear
+grooves rows 0 1
+courses bands
+course 4.50 0.18 c6b89f
+course 6.93 0.25 c8bba5
+course 14.78 0.32 cbbda7
+course 15.10 0.16 d6c8b2
+pilaster 0.48 0.57 7.05 13.04
+pilaster 3.91 0.58 7.05 13.04
+pilaster 7.34 0.58 7.05 13.04
+relief garland at 2.20 10.28 width 1.65
+relief garland at 5.58 10.28 width 1.65
+relief console at 0.48 12.69 width 0.77
+relief console at 3.91 12.69 width 0.77
+relief console at 7.34 12.69 width 0.77
+cornice yes
+corners no
+pipe 7.83
+dormers square width 1.42 at 2.20 5.58
+shop 3.98 7.87 292e2d awning a51e40 surround timber kind brasserie
+roof mansard 1.83

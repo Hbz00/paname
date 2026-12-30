@@ -1,0 +1,162 @@
+# Boulevard des Invalides. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Cream Belle Époque corner house with ornate balconies and a wider right bay. Ground partly guessed behind trees.
+front -154.126 969.885
+wall ashlar e3d6bf
+ground 3.32
+floors 6 2.93 3.36 3.33 3.35 3.39 4.61
+row * at 2.98 6.04 9.86x1.92 width 1.12 height 2.35 sill 0.35 frame moulded above flat joinery ece7dd shutters folding e4ded2 balcony rail pattern scrolls
+row 1 height 2.18 sill 0.32
+row 2 height 2.44 balcony single
+row 3 height 2.43 balcony single
+row 4 height 2.42 balcony single
+row 5 height 2.46 balcony running pattern scrolls
+row 6 height 2.52 sill 0.42 balcony single pattern scrolls
+courses thin
+cornice yes
+corners no
+grooves rows 0 1
+course 3.26 0.19
+course 6.19 0.16
+course 16.24 0.19
+course 19.63 0.22
+clear
+row 0 at 2.98x1.45 9.62x1.38 width 1.28 height 1.8 sill 0.82 frame flat joinery e7e1d7
+pipe 11.67
+dormers square width 1.08 at 2.98 6.04 9.86
+gate 5.98 1.52 2.82 straight 302921
+door 11.15 0.69 2.16 straight 382b28
+roof mansard 2.35
+
+# Golden limestone frontage with twin pedimented bays, central iron entrance and red corner wine shop. Trees hide the middle storeys.
+front -149.166 984.041
+wall ashlar e2d3b9
+ground 3.45
+floors 6 3.23 3.28 3.28 3.32 3.41 3.29
+row * at 2.08x1.08 5.56x1.75 9.18x1.55 12.93x1.75 16.8x1.27 width 1.5 height 2.14 sill 0.42 frame moulded joinery e8e3d9 shutters folding e1dacb balcony rail pattern scrolls
+row 1 height 2.13 sill 0.31 head low above key
+row 2 height 2.25 sill 0.32 balcony single pattern scrolls
+row 3 height 2.21 sill 0.39
+row 4 height 2.2 sill 0.39
+row 5 height 2.21 sill 0.38 balcony single pattern scrolls
+row 6 height 2.18 sill 0.24 balcony running pattern scrolls
+courses thin
+cornice yes
+corners yes
+grooves rows 0 2
+course 3.42 0.21 d1bea1
+course 6.64 0.23 d5c3a6
+course 9.94 0.16 d9c9af
+course 19.95 0.25 d3c1a4
+bay 5.56 width 3.45 depth 0.57 rows 2 6 stone
+bay 12.93 width 3.45 depth 0.57 rows 2 6 stone
+relief cartouche at 9.18 3.15 width 0.72
+clear
+row 0 at 5.56 width 1.66 height 1.47 sill 1.14 frame stone joinery e4dfd4
+dormers square width 1.46 at 2.08 9.18 16.8
+crown pediment at 5.56 width 3.35
+crown pediment at 12.93 width 3.35
+door 1.06 0.84 2.86 straight 443b32
+gate 9.16 1.86 2.89 straight 393832 carved
+shop 14.50 6.78 8b302b awning 923a30 kind wine
+roof mansard 3.25
+
+# Rounded limestone corner connecting the wine shop fronts. Both views are oblique and largely hidden by trees, ground partly guessed.
+front -145.457 993.482
+wall ashlar e2d3b9
+ground 4.15
+floors 5 3.78 3.86 3.83 3.85 3.79
+row * at 1.13 width 1.32 height 2.43 sill 0.43 frame moulded joinery e8e3d9 shutters folding e1dacb balcony rail pattern scrolls
+row 1 height 2.32 sill 0.32 head low above key balcony rail
+row 2 height 2.5 sill 0.33 balcony running pattern scrolls
+row 4 balcony single pattern scrolls
+row 5 height 2.38 sill 0.27 balcony running pattern scrolls
+courses thin
+cornice yes
+corners no
+grooves rows 0 2
+course 4.14 0.2 d0bfa5
+course 7.92 0.27 d5c5ac
+course 19.45 0.24 d6c5aa
+clear
+dormers none
+crown dome at 1.13 width 2.26
+roof mansard 3.25
+
+# Ornate limestone corner house with projecting stone bays and a wine shop. Foliage conceals most upper openings.
+front -135.825 995.772
+wall ashlar e2d3b9
+ground 4.15
+floors 5 3.78 3.86 3.83 3.85 3.79
+row * at 2.55x1.48 8.31x1.85 12.98x1.4 15.83x1.27 17.45x0.72 width 1.4 height 2.43 sill 0.43 frame moulded joinery e8e3d9 shutters folding e1dacb balcony rail pattern scrolls
+row 1 height 2.32 sill 0.32 head low above key balcony rail pattern scrolls
+row 2 height 2.5 sill 0.33 balcony single only 1 3 pattern scrolls
+row 3 height 2.39 sill 0.4 balcony rail
+row 4 height 2.38 sill 0.43 balcony single only 1 3
+row 5 height 2.38 sill 0.27 balcony running pattern scrolls
+courses thin
+cornice yes
+corners yes
+grooves rows 0 2
+course 4.14 0.2 d0bfa5
+course 7.92 0.27 d5c5ac
+course 11.77 0.15 d8c9b0
+course 19.45 0.24 d6c5aa
+bay 8.3 width 3.46 depth 0.53 rows 2 5 stone
+bay 15.8 width 2.45 depth 0.38 rows 2 5 stone
+relief console at 7.2 7.65 width 0.55
+relief console at 9.44 7.65 width 0.55
+relief mask at 11.82 7.67 width 0.48
+relief mask at 14.14 7.67 width 0.48
+relief garland at 4.91 17.96 width 1.32
+clear
+dormers square width 1.48 at 2.55 8.31 12.98 15.83
+shop 3.58 4.69 78342d kind wine
+shop 8.29 4.69 78342d kind wine
+shop 13.24 5.04 d8cdbb kind perfume
+shop 16.83 2.04 993e39 awning d97770 kind pastry
+roof mansard 3.25
+
+# Ochre classical building with three shuttered axes and arched lower windows. Courtyard wall conceals the ground, ground partly guessed.
+front -192.960 993.048
+wall plaster d8c39f
+ground 5.98
+floors 2 3.80 4.00
+row * at 1.68 6.52 11.36 width 1.55 height 2.35 sill 0.25 frame flat above flat shutters open e5ded1 joinery e7e1d6 panes yes balcony rail pattern bars
+row 2 height 2.31 sill 0.27
+clear
+row 0 at 1.68 6.52 11.36 width 1.67 height 3.02 sill 1.7 head round frame stone joinery e5dfd1 panes yes
+panel 0 13.68 0 5.83 ashlar c6b292
+courses thin
+course 5.91 0.22 c6b393
+course 9.88 0.17 cbb99a
+cornice yes
+corners yes
+dormers square width 1.43 at 6.52
+roof zinc
+
+# Narrow rounded limestone corner with ornate iron guards and a domed attic. Ground partly guessed behind cars.
+front -155.626 963.357
+wall ashlar e3d6bf
+ground 3.32
+floors 6 2.93 3.36 3.33 3.35 3.39 4.61
+row * at 1.04 width 1.32 height 2.35 sill 0.35 frame moulded above flat joinery ece7dd shutters folding e4ded2 balcony single pattern scrolls
+row 1 height 2.18 sill 0.32 balcony rail
+row 2 height 2.44
+row 3 height 2.43
+row 4 height 2.42 above key
+row 5 height 2.46 balcony running pattern scrolls
+row 6 height 2.52 sill 0.42
+courses thin
+cornice yes
+corners no
+grooves rows 0 1
+course 3.26 0.19
+course 6.19 0.16
+course 16.24 0.19
+course 19.63 0.22
+relief garland at 1.04 19.63 width 1.45
+clear
+row 0 at 1.04 width 1.38 height 1.85 sill 0.79 frame flat joinery e7e1d7
+dormers round width 1.05 at 1.04
+roof mansard 2.35

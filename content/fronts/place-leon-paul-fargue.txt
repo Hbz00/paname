@@ -1,0 +1,64 @@
+# Place Leon Paul Fargue. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Art Deco limestone frontage with twin projecting bays and recessed central balconies, trees and kiosk obscure shops, ground partly guessed.
+front -107.733 1028.129
+wall ashlar d9cbb4
+ground 4.35
+floors 8 3.05 3.15 3.15 3.1 3 2.9 2.75 2.57
+dormers none
+courses none
+cornice no
+corners no
+row * at 2.18x2.42 6.01 9.22 12.39 16.34x2.43 19.6x1.17 21.81x1.17 24.05x1.17 width 1.47 height 1.83 sill 0.7 frame none joinery e3dfd4 panes no balcony none
+row 1 at 2.49x2.35 6.01 9.22x1.54 12.39 15.98x2.25 19.6x1.17 21.81x1.17 24.05x1.17 height 1.71 sill 0.49
+row 2 height 1.9 sill 0.56
+row 3 height 1.92 sill 0.58
+row 4 height 1.88 sill 0.63
+row 5 height 1.91 sill 0.37
+row 6 height 2.2 sill 0.18 balcony running 4.65 13.94 pattern modern
+row 7 at 2.18x2.42 6.01 9.22 12.39 16.34x2.43 height 2.1 sill 0.16 balcony running 4.65 13.94 pattern modern
+row 8 at 2.18x2.25 6.01 9.22 12.39 16.34x2.25 height 1.68 sill 0.42 balcony running 4.65 13.94 pattern modern
+bay 2.31 width 4.45 depth 0.8 rows 2 7 stone
+bay 16.34 width 4.68 depth 0.8 rows 2 7 stone
+course 4.23 0.13
+course 7.32 0.14
+course 19.8 0.17
+course 22.7 0.17
+pipe 4.73
+pipe 13.73
+clear
+shop 2.20 4.32 39342d awning 655848 kind bakery
+shop 6.12 2.98 918c80 kind boutique
+door 9.11 1.74 3.45 straight 302a25
+shop 11.76 3.20 343632 kind boutique
+shop 16.52 5.77 25352f awning 34453b kind cafe
+shop 22.32 5.77 25352f awning 34453b kind cafe
+roof flat 0.65
+
+# 1930s limestone corner block with a projecting bay and a café, upper right behind leaves, ground partly guessed.
+front -102.564 1045.724
+wall ashlar d9cbb4
+ground 4.35
+floors 8 3.05 3.15 3.15 3.1 3 2.9 2.75 2.57
+dormers none
+courses none
+cornice no
+corners no
+row * at 0.95x1.12 4.93x2.82 9.86x2.04 14.07x2.04 width 2.04 height 1.87 sill 0.72 frame none joinery e1dfd7 panes no balcony none
+row 1 height 1.8 sill 0.53
+row 2 height 1.96 sill 0.48
+row 3 height 1.91 sill 0.55
+row 4 height 1.86 sill 0.61
+row 5 height 1.95 sill 0.54
+row 6 height 1.87 sill 0.53
+row 7 at 1.04x1.2 4.93x2.82 9.86 14.07 height 1.76 sill 0.46
+row 8 at 4.93x2.76 9.86 14.07 height 1.5 sill 0.48
+bay 4.93 width 5.45 depth 0.83 rows 2 7 stone
+course 4.28 0.14
+course 7.3 0.16
+course 25.48 0.16
+pipe 15.96
+clear
+shop 4.14 8.15 25352f awning 34453b kind cafe
+shop 12.30 8.15 25352f awning 34453b kind cafe
+roof flat 0.65

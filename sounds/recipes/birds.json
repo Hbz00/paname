@@ -1,0 +1,23 @@
+{
+  "about": "A blackbird at dawn and dusk, sparrows by day",
+  "sources": {
+    "blackbird": {
+      "file": "aporee_51997_59371/sound.wav",
+      "title": "16 Rue Sedaine, 75011 Paris, France - Black bird",
+      "author": "Laurent Vu The",
+      "page": "https://archive.org/details/aporee_51997_59371",
+      "licence": "Public domain"
+    },
+    "sparrows": {
+      "file": "aporee_66054_76367/sound.wav",
+      "title": "Rue Saint-Jean Népomucène 13, 1000 Bruxelles, Belgique - Sparrows - Moineaux",
+      "author": "Flavien Gillié",
+      "page": "https://archive.org/details/aporee_66054_76367",
+      "licence": "Public domain"
+    }
+  },
+  "entries": [
+    { "from": "blackbird", "sound": "note", "sub": 0, "cuts": [[16.757, 17.69], [20.922, 22.06], [39.804, 41.227], [42.204, 44.888], [49.537, 50.471], [56.377, 56.876], [69.736, 70.974], [73.408, 73.917], [78.282, 79.574], [91.148, 92.675], [104.717, 105.79], [110.359, 111.557], [115.288, 117.304], [119.987, 120.905], [122.302, 123.445], [125.799, 126.333], [134.155, 135.413], [146.796, 147.879], [150.258, 151.691], [164.202, 165.539], [175.99, 177.362], [184.096, 185.199]], "highpass": 1200, "clean": true, "fade": [0.02, 0.1] },
+    { "from": "sparrows", "reel": "birds.sparrows", "start": 3.7, "end": 215.9, "highpass": 1800, "mono": true }
+  ]
+}

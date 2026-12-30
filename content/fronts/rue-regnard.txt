@@ -1,0 +1,135 @@
+# Rue Regnard. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Warm limestone corner house with three window axes, a recessed top floor and two clothing shop windows beside the entrance.
+front 1426.239 703.863
+wall ashlar d4c5b3
+ground 4.25
+floors 5 3.1 3.65 3.25 3.25 2.82
+row * at 1.22 4.85 8.58 width 1.38 height 2.35 sill 0.32 frame moulded joinery e9e5da panes yes balcony rail pattern scrolls
+row 1 width 1.28 height 1.85 sill 0.35 head low frame stone above key
+row 2 height 2.48 sill 0.38
+row 3 height 2.25 sill 0.12 above flat
+row 4 height 2.08 sill 0.12 above flat
+row 5 width 1.22 height 1.65 sill 0.35 frame none balcony none
+setback 0.85
+courses none
+cornice yes
+corners no
+grooves rows 1 1
+course 4.12 0.2
+course 7.28 0.23
+course 10.92 0.2
+course 17.32 0.38
+pipe 9.84
+clear
+relief cartouche at 8.57 3.78 width 0.52
+dormers none
+shop 1.24 2.39 4c4934 awning 49472f surround stone kind fashion
+shop 4.91 2.61 4c4934 awning 49472f surround stone kind fashion
+door 8.57 1.65 3.30 arch 302b26 carved
+roof zinc
+
+# Two-bay limestone return with a barred ground window, dark display and pale louvred shutters.
+front 1434.410 705.749
+wall ashlar d8c8b4
+ground 4.32
+floors 4 2.87 3.54 3.45 4.84
+row * at 1.68 5.06 width 1.4 height 2.42 sill 0.4 shutters open e8e7dc joinery eae7dc balcony rail pattern geometric
+row 1 width 1.47 height 1.58 sill 0.47 head low shutters none balcony none above key frame stone
+row 2 height 2.24 sill 0.64 pattern bars
+row 3 height 2.5 sill 0.39
+row 4 height 2.27 sill 0.39
+clear
+row 0 at 1.68 width 1.43 height 2.08 sill 1.83 bars yes joinery 827e73
+base 1.16 bfb09e
+grooves rows 0 1
+courses none
+course 7.14 0.28 d6c6af
+course 7.95 0.14 dfcfba
+course 17.28 0.15 d7c5af
+cornice yes
+corners no
+pipe 0.15
+dormers square width 1.46 at 1.68 5.06
+shop 5.06 2.10 373632 surround stone kind boutique
+roof mansard 3.15
+
+# Four plaster window axes beside a shuttered stone wing with a high arched opening. A car hides the lower left, ground partly guessed.
+front 1428.341 714.296
+wall plaster e1d7c9
+ground 3.12
+floors 5 3.02 3.04 3.55 3.23 3.32
+row * at 5.78 8.30 11.27 14.51 width 1.27 height 2.28 sill 0.12 frame none joinery bbbcb2 balcony rail pattern bars
+row 1 height 1.96 sill 0.07
+row 2 height 1.92 sill 0.12
+row 3 at 2.46x1.40 5.78 8.30 11.27 14.51 height 2.39 sill 0.04
+row 4 at 2.46x1.40 5.78 8.30 11.27 14.51 height 2.35 sill 0.08
+row 5 at 2.46x1.40 5.78 8.30 11.27 14.51 height 2.08 sill 0.10
+courses none
+cornice yes
+corners yes
+panel 0 4.75 0 19.25 ashlar d3c8b7
+panel 4.75 16.73 0 3.07 ashlar c6b9a5
+course 3.10 0.14 c4b8a6
+course 9.15 0.18 cfc3b0
+course 8.12 0.16 c7bba9
+clear
+row 0 at 2.36x2.35 8.24x1.08 width 1.08 height 1.99 sill 0.22 head low frame stone bars yes
+pipe 4.79
+dormers square width 1.36 at 2.34 7.06 11.12 14.42
+shop 10.72 2.25 393833 surround stone kind cafe
+shop 13.80 2.36 393833 surround stone kind cafe
+door 15.67 1.08 2.61 straight 292924
+roof mansard 2.65
+
+# Narrow limestone hotel with paired shuttered windows, a rusticated mezzanine and two dormers.
+front 1436.495 718.816
+wall ashlar d5cbbb
+ground 3.83
+floors 4 3.91 3.88 3.87 3.79
+row * at 1.62 4.10 width 1.29 height 2.55 sill 0.10 frame flat shutters open a6aea7 joinery c9cbc0 balcony rail pattern scrolls
+row 1 at 1.43x1.23 3.85x1.22 height 1.38 sill 0.80 shutters none balcony none frame stone
+row 2 height 2.55 sill 0.08
+row 3 height 2.55 sill 0.08
+row 4 height 2.42 sill 0.08 balcony none
+courses none
+cornice yes
+corners no
+grooves rows 0 1
+course 6.75 0.16 bfb4a1
+course 7.63 0.20 c9beab
+course 18.48 0.20 c9beab
+relief frieze along 0.12 5.79 18.48 width 0.16
+clear
+pipe 5.78
+dormers square width 1.53 at 1.62 4.10
+door 1.43 1.37 2.56 straight 312d27
+shop 3.88 2.15 575448 surround stone kind hotel
+roof mansard 2.65
+
+# Three-bay limestone corner house with grey-green shutters, rusticated arches and fashion displays.
+front 1441.539 721.866
+eaves -1.80
+wall ashlar d8cebc
+ground 8.10
+floors 3 3.82 3.69 4.21
+row * at 2.46 5.52 8.55 width 1.43 height 2.95 sill 0.10 shutters open a3ada6 joinery b9c1b9 balcony rail pattern scrolls frame none
+row 1 height 2.60 sill 0.08
+row 2 height 2.88 sill 0.08
+row 3 height 2.40 sill 0.10
+courses none
+grooves rows 0 0
+base 0.86 bdb4a5
+course 7.26 0.36
+course 8.03 0.23
+cornice yes
+corners no
+relief frieze along 0.18 10.04 18.72 width 0.22
+clear
+pipe 10.08
+dormers square width 1.54 at 2.46 5.52 8.55
+chimney right 1.1
+shop 2.46 2.30 42494a surround stone kind fashion arch
+shop 5.52 2.30 42494a surround stone kind fashion arch
+gate 8.55 2.26 6.32 round 343d40
+roof mansard

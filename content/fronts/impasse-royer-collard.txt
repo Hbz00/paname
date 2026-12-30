@@ -1,0 +1,109 @@
+# Impasse Royer-Collard. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Pale plaster apartment house with four main window axes, iron guards and a zinc mansard.
+front 1606.073 1204.783
+wall plaster e3ded4
+ground 3.48
+floors 5 3.37 3.19 3.21 3.05 2.23
+courses none
+cornice yes
+corners no
+base 0.43 999288
+row * at 1.49 5.34 9.45 13.45 width 1.29 height 2.22 sill 0.18 frame flat joinery e8e5dc panes yes shutters open e3e1d9 balcony rail pattern scrolls
+row 1 height 2.38 sill 0.12
+row 2 height 2.22
+row 3 height 2.23
+row 4 height 2.21
+row 5 height 1.75 sill 0.12 balcony none
+course 3.48 0.1 ccc7bc
+course 6.85 0.15 d5cfc3
+course 10.04 0.15 d5cfc3
+course 13.25 0.17 d5cfc3
+course 16.3 0.18 d5cfc3
+clear
+row 0 at 1.49 8.55 12.25 width 1.23 height 1.57 sill 0.93 frame flat bars yes joinery 514e46
+pipe 2.95
+pipe 11.6
+pipe 14.83
+dormers square width 1.43 at 2.34 5.34 8.37 11.2 14.03
+door 4.25 1.13 2.57 straight d6d0be
+roof mansard 2.85
+
+# White shuttered apartment house with broad central balconies and a planted setback terrace. Cars hide the basement, ground partly guessed.
+front 1612.496 1191.056
+wall plaster e5e0d5
+ground 2.30
+floors 5 2.38 3.55 3.48 3.47 3.53
+row * at 2.02 4.62 7.30 10.05 13.12 width 1.12 height 2.15 sill 0.32 frame flat above key joinery e8e4da shutters open dddbd0 balcony rail pattern scrolls
+row 1 height 1.76 sill 0.05 head low balcony rail only 3 4
+row 2 height 2.13 sill 0.35 balcony rail only 3
+row 3 height 2.02 sill 0.25 balcony running 2.95 11.80 pattern bars
+row 4 height 2.03 sill 0.23 balcony running 2.95 11.80 pattern bars
+row 5 height 1.95 sill 0.14 shutters none frame none above none balcony running pattern bars
+setback 1.45
+courses bands
+course 1.60 0.16
+course 2.33 0.11
+course 4.68 0.19
+course 8.22 0.18
+course 11.70 0.18
+cornice yes
+corners no
+pipe 0.16
+pipe 15.10
+base 1.50 bcab94
+clear
+row 0 at 2.02 4.62 10.05 13.12 width 1.20 height 1.12 sill 0.15 bars yes frame flat joinery 494740
+dormers none
+door 7.30 1.10 2.13 straight 45494a
+roof flat 0.38
+
+# Low interwar house with taupe render, ribbon windows, pale green panels and a recessed terrace. Ground partly guessed behind cars.
+front 1618.852 1177.408
+wall plaster b3a08e
+ground 3.35
+floors 2 3.57 2.41
+row * at 3.85x2.75 8.45x2.1 11.65x3.55 width 2.65 height 1.25 sill 1.42 window ribbon frame none joinery 656c65 shutters none balcony none
+row 1 at 0.95x0.75 3.85x2.75 8.45x2.1 11.65x3.55 height 1.25 sill 1.42
+row 2 at 2.25x2.65 5.25x2.7 8.25x2.8 11.3x2.8 height 1.1 sill 0.7
+clear
+row 0 at 3.78x2.9 6.98x2 8.82x0.95 10.4x1.45 width 2 height 1.23 sill 1.85 window ribbon bars yes joinery 505954
+panel 0.01 14.74 0 3.35 concrete 8c8b80
+panel 5.02 7.42 4.76 6.05 concrete a9bdaf
+panel 9.65 13.6 4.7 6.3 concrete a8b8aa
+courses none
+course 3.33 0.09 9b8d7b
+course 6.58 0.18 a4917e
+course 7.42 0.08 9e8c78
+cornice yes
+corners no
+dormers none
+door 0.87 0.80 3.18 straight 38504d
+door 12.25 1.55 3.1 straight 878e82
+roof flat 0.25
+
+# Red-brown brick residence with pale stone window surrounds and a planted roof terrace. Cars obscure the basement, ground partly guessed.
+front 1623.358 1167.736
+eaves -1.65
+wall brick 957568
+base 1.55 998d7f
+ground 4.35
+floors 4 2.90 2.84 2.85 2.88
+row * at 0.73 3.43 5.86 width 1.04 height 2.18 sill 0.35 frame stone above key joinery e5e1d8 shutters folding e3dfd5 balcony rail pattern scrolls
+row 1 height 2.2 sill 0.45
+row 2 height 2.05 sill 0.6
+row 3 height 2.05 sill 0.55
+row 4 height 1.92 sill 0.76
+clear
+row 0 at 0.73 3.43 5.86 width 1.04 height 2.18 sill 1.71 frame stone above key joinery e5e1d8 shutters folding e3dfd5
+vents
+courses none
+course 1.62 0.19 d8cdbb
+course 4.24 0.21 d9cebd
+course 7.15 0.28 d9cebd
+course 9.88 0.28 d9cebd
+course 12.68 0.3 d9cebd
+cornice yes
+corners no
+dormers none
+roof flat 0.75

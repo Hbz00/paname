@@ -1,0 +1,161 @@
+# Rue d'Alencon. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Rusticated limestone corner hotel with broad windows, ornate continuous balconies and a glass entrance canopy. Tree hides the upper right.
+front 161.311 1282.321
+wall ashlar d8d1c4
+ground 4.55
+floors 4 4.85 4.15 4.75 3.45
+row * at 1.32x0.76 10.5 width 3.25 height 3.1 sill 0.42 frame moulded joinery d9d7cd shutters none balcony rail pattern scrolls
+row 1 height 3.13 sill 0.24
+row 2 height 3.11 sill 0.31 above flat balcony running pattern scrolls
+row 3 height 3.61 sill 0.37 frame stone above flat balcony none
+row 4 height 2.45 sill 0.36 balcony running pattern scrolls
+grooves
+courses none
+course 4.55 0.2 c8c0b2
+course 9.4 0.27 ccc4b6
+course 13.55 0.18 d3cabc
+course 18.3 0.28 ccc4b6
+pilaster 8.17 0.42 9.45 18.3
+pilaster 12.92 0.42 9.45 18.3
+relief cartouche at 10.5 13.36 width 0.83
+clear
+cornice yes
+shop 1.49 2.90 513531 awning 814637 kind restaurant
+door 10.46 5.52 3.57 straight 352a24 canopy
+roof mansard
+
+# Rusticated limestone return with a continuous iron balcony and brasserie below. Foliage hides the upper windows.
+front 166.427 1272.753
+wall ashlar ddd2bf
+ground 3.48
+floors 5 2.51 2.42 2.46 2.28 2.27
+row * at 0.98 width 1.02 height 1.75 sill 0.43 frame moulded joinery e6e1d8 balcony rail pattern scrolls
+row 1 height 1.53 sill 0.57 frame stone
+row 2 height 2.02 sill 0.09 balcony running
+row 3 above flat
+row 4 height 1.96 sill 0.09 balcony running
+row 5 height 1.56 sill 0.38 above flat
+grooves rows 0 1
+courses bands
+cornice yes
+course 6.05 0.18
+course 11.05 0.16
+clear
+dormers square width 1.05 count 1
+shop 0.98 1.90 392e29 awning 823e32 kind brasserie
+roof mansard
+
+# Narrow nineteenth-century stone house with staggered iron balconies. Machinery obscures the lower floors, ground partly guessed.
+front 162.892 1296.274
+wall ashlar cbc1b2
+ground 3.85
+floors 5 2.79 3.12 3.41 2.88 2.36
+row * at 2.22 5.77 width 1.36 height 2.28 sill 0.22 frame moulded joinery e9e4d8 shutters folding ddd8cc balcony rail pattern scrolls
+row 1 height 2.04 sill 0.32
+row 2 height 2.42 sill 0.08 balcony running pattern scrolls
+row 3 height 2.55 sill 0.15 balcony single only 2 pattern scrolls
+row 4 height 2.12 sill 0.12 above triangle balcony single only 1 pattern scrolls
+row 5 height 1.65 sill 0.32 frame flat
+courses thin
+cornice yes
+course 6.67 0.18 c5bbab
+course 13.36 0.2 c9bfaf
+pipe 0.18
+clear
+row 0 at 2.22 width 1.48 height 2.25 sill 0.78 frame stone joinery e4ddd0
+door 5.77 1.65 3.05 straight 49372c
+
+# Chamfered limestone restaurant corner with one central axis. Trees obscure much of the upper masonry.
+front 166.937 1275.352
+wall ashlar dac9ae
+ground 4.05
+floors 6 2.95 3.35 3.07 2.85 3.15 2.33
+row * at 2.26 width 1.32 height 2.09 sill 0.12 frame moulded above key joinery e8e3db shutters folding ddd7cc balcony rail pattern scrolls
+row 1 height 2.07 sill 0.23 frame flat above none
+row 2 height 2.15 sill 0.65 balcony running pattern scrolls
+row 3 height 2.08 sill 0.32 above flat
+row 4 height 2.09
+row 5 height 2.1 balcony single pattern scrolls
+row 6 height 1.57 frame flat above none balcony running pattern bars
+grooves rows 0 5
+courses none
+course 5.01 0.13
+course 7.85 0.2
+course 13.52 0.16
+course 19.33 0.24
+cornice yes
+clear
+dormers round width 0.66 at 2.62
+shop 1.75 3.38 49372c awning 382d27 kind restaurant
+roof mansard
+
+# Pale limestone apartment house with ornate iron balconies and a corner brasserie, ground partly guessed behind trees and café awnings.
+front 173.658 1287.642
+wall ashlar ded3be
+ground 4.25
+floors 5 2.83 2.93 2.93 2.83 2.58
+row * at 1.3 4.67 8.16 11.8 14.83 18.32 width 1.29 height 2.12 sill 0.18 frame moulded joinery e9e4da shutters folding e5dfd3 balcony rail pattern scrolls
+row 1 height 2.1 frame stone balcony rail pattern bars
+row 2 height 2.15 above flat balcony running 0.05 10.05 13.30 19.60 pattern scrolls
+row 3 height 2.08 balcony running 3.18 9.84 10.76 12.94 13.48 19.60 pattern scrolls
+row 4 height 2.02 balcony single pattern scrolls
+row 5 height 1.88 sill 0.16 frame flat above key balcony running pattern bars
+grooves rows 0 1
+courses thin
+cornice yes
+course 4.22 0.15
+course 7.16 0.2
+course 10.22 0.14
+course 16.05 0.26
+relief frieze along 0.2 19.47 15.9 width 0.28
+clear
+dormers square width 1.15 at 1.3 4.67 8.16 11.8 14.83 18.32
+shop 3.29 6.50 382826 awning 49332b surround timber kind brasserie
+shop 9.84 6.50 382826 awning 49332b surround timber kind brasserie
+shop 16.38 6.50 382826 awning 834b37 surround timber kind brasserie
+roof mansard 3.3
+
+# Short limestone return of the brasserie with two window axes, upper floors hidden by foliage and ground partly guessed.
+front 183.625 1282.670
+wall ashlar ded3be
+ground 4.25
+floors 5 2.83 2.93 2.93 2.83 2.58
+row * at 1.22 4.03 width 1.29 height 2.12 sill 0.18 frame moulded joinery e9e4da shutters folding e5dfd3 balcony rail pattern scrolls
+row 1 height 2.1 frame stone balcony rail pattern bars
+row 2 height 2.15 above flat balcony running pattern scrolls
+row 3 height 2.08 balcony running pattern scrolls
+row 4 height 2.02 balcony single pattern scrolls
+row 5 height 1.88 sill 0.16 frame flat above key balcony running pattern bars
+grooves rows 0 1
+courses thin
+cornice yes
+course 4.22 0.15
+course 7.16 0.2
+course 10.22 0.14
+course 16.05 0.26
+relief frieze along 0.15 4.98 15.9 width 0.28
+clear
+dormers square width 1.15 at 1.22 4.03
+shop 2.57 5.05 382826 awning b98b59 surround timber kind brasserie
+roof mansard 3.3
+
+# Narrow cream stone return with horizontal dark balcony rails. Street signs and foliage obscure the lower openings, ground partly guessed.
+front 186.829 1283.216
+wall ashlar e1d5c2
+ground 3.65
+floors 5 3.32 3.3 3.26 3.24 3.2
+row * at 1.12 width 1.15 height 2.18 sill 0.22 frame none joinery 514b43 balcony running pattern modern
+row 1 height 1.83 sill 0.45
+courses none
+cornice no
+corners no
+course 3.55 0.36
+course 6.72 0.44
+course 10.02 0.44
+course 13.28 0.44
+course 16.52 0.44
+clear
+dormers none
+shop 0.97 1.88 413b32 surround stone kind restaurant
+roof flat 0.4

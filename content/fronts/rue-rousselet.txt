@@ -1,0 +1,168 @@
+# Rue Rousselet. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Narrow pale brick café return seen obliquely down the lane, ground partly guessed.
+front 31.224 919.075
+wall pale e4d5b8
+ground 4.24
+floors 5 3.36 3.15 3.06 2.85 2.7
+courses bands
+cornice yes
+corners no
+row * at 1.92 width 1.42 height 2.02 sill 0.42 frame stone joinery e9e5dc shutters folding e4ded1 balcony rail pattern scrolls
+row 1 height 2.07 sill 0.37 head low above key
+row 3 height 1.88 sill 0.52
+row 4 height 1.88 sill 0.37
+row 5 height 1.75 sill 0.29 balcony single pattern scrolls
+course 7.56 0.19 b48665
+course 10.68 0.15 a2674d
+course 13.74 0.17 a2674d
+course 16.55 0.17 a2674d
+clear
+dormers square width 1.35 at 1.92
+shop 1.43 2.78 302c24 awning 777e68 kind cafe
+roof mansard 2.25
+
+# Narrow 1930s entrance with a diamond grille, rough stone piers and paired French windows. Bicycles obscure the steps.
+front 4.479 877.882
+wall plaster e8e1d4
+ground 3.65
+floors 2 2.66 2.36
+courses none
+corners no
+cornice yes
+base 0.9 cec2b0
+course 3.65 0.16 e2d9c9
+row * at 0.57 3.31 width 1.02 height 2.05 sill 0.18 frame none shutters folding e3dbcb joinery e9e2d7 balcony single pattern modern
+row 1 height 2.12 sill 0.12 balcony rail
+row 2 height 1.84 sill 0.2 balcony rail
+clear
+pilaster 0.38 0.62 0.9 3.65
+pilaster 3.54 0.62 0.9 3.65
+dormers none
+gate 1.94 2.38 2.95 straight 302a29
+roof flat 0.85
+
+# Buff plaster courtyard frontage with a tall dark iron gate and one upper window. Projecting shop obscures the right side.
+front 20.006 874.939
+wall plaster d9cbb8
+ground 5.83
+row * at 6.95 width 1.45 height 2.15 sill 0.10 joinery d8d0c1 frame none panes yes balcony rail pattern bars
+row 2 empty height 1.46 sill 0.16
+courses none
+corners no
+cornice yes
+course 5.83 0.12 b8ad9d
+course 8.55 0.12 b8ad9d
+clear
+row 0 empty
+pipe 1.96
+dormers none
+gate 5.88 5.84 4.75 straight 403936
+roof zinc
+row 1 height 1.46 sill 0.16
+
+# Cream 1930s apartment house with a projecting right bay and brown garage doors. Upper floors cropped, ground partly guessed.
+front 6.526 883.697
+wall plaster e9dfcf
+ground 4.05
+floors 6 3.25 3.12 3.02 2.95 2.85 2.75
+row * at 1.48 4.22 6.97 width 1.19 height 2.08 sill 0.48 frame flat joinery ece6da shutters folding e5ddd0 balcony rail pattern geometric
+row 1 at 1.48 4.12x0.42 5.92 width 1.08 height 2.19 sill 0.42
+row 2 height 2.24 sill 0.35
+bay 6.66 width 3.50 depth 0.65 rows 2 6 stone
+panel 0 8.45 0 4.05 plaster b7a593
+base 1.05 d6cbb9
+courses none
+course 4.05 0.16 e1d5c3
+course 7.3 0.2 e1d5c3
+corners no
+clear
+row 0 at 7.95 width 0.56 height 2.08 sill 1.05 frame none joinery 4c4038
+dormers none
+gate 2.83 4.05 3.13 straight 443a34
+door 6.42 1.46 3.13 straight 493b33
+roof flat
+
+# Old cream plaster house with a rough stone ground floor and deeply recessed barred windows. Upper left cropped.
+front 13.222 892.668
+wall plaster deccb0
+ground 4.85
+floors 3 3.30 2.65 2.25
+courses none
+corners no
+panel 0 12.94 0 4.85 ashlar c7b497
+base 0.85 cdbda6
+course 4.85 0.32 d9c8ae
+row * at 2.55 8.05 11.95 width 1.55 height 2.55 sill 0.25 frame none joinery b6a58e panes yes balcony rail pattern bars
+row 1 height 2.65 sill 0.15 balcony rail only 1 3
+row 2 height 1.93 sill 0.21
+row 3 height 1.55 sill 0.3
+clear
+row 0 at 3.55x2.95 11.95x1.8 width 1.8 height 2.55 sill 0.9 bars yes panes yes joinery 766450
+door 7.95 1.25 3.75 low 49382d
+
+# Plain old cream plaster with a small recessed door, oval light and crossed iron window guard. Upper left cropped.
+front 16.089 900.619
+wall plaster dfcfb9
+ground 4.45
+courses none
+corners no
+base 1.02 d1c2ac
+row * at 3.22 width 1.3 height 2.25 sill 0.24 head straight frame none joinery b7aa96 panes yes balcony rail pattern geometric
+row 2 height 1.42 sill 0.16
+clear
+row 0 empty
+pipe 1.58
+door 3.19 1.50 2.72 straight 66503c
+row 1 height 1.58 sill 0.18
+
+# Old plaster frontage with a rusticated left pier and a deeply recessed barred window. Upper wall cropped.
+front 17.508 904.408
+eaves 5.92
+wall plaster dfcfb9
+ground 4.55
+floors 1 4.22
+courses none
+corners no
+base 1.02 d1c2ac
+pilaster 0.55 0.86 1.02 6.65
+row * at 2.79 width 1.2 height 2.05 sill 0.73 frame none head straight joinery b7aa96 panes yes balcony none
+clear
+row 0 at 2.79 width 1.2 height 2.72 sill 1.02 head straight frame none bars yes panes yes joinery a69582
+
+# Low buff plaster wall with a broad blank panel and a rusticated stone carriage entrance.
+front 19.476 909.843
+wall plaster d8c9b6
+ground 4.94
+floors 0
+base 0.72 cbbda9
+courses none
+corners no
+cornice yes
+panel 3.94 7.42 0.72 4.93 ashlar d3bfa4
+clear
+dormers none
+gate 6.02 2.52 4.12 arch 68402c carved
+roof zinc
+
+# Old cream plaster corner house with a mostly blank upper wall and a dark timber bakery behind the terrace.
+front 22.632 918.853
+wall plaster e4dbca
+ground 4.24
+floors 4 2.64 2.38 2.29 2.13
+row * at 7.02 width 1.06 height 1.76 sill 0.48 joinery e8e0d3 frame none balcony rail pattern bars
+row 1 at 8.87 11.22x0.80 width 1.22 height 2.14 sill 0.34 shutters folding e6dece
+row 2 height 1.78 sill 0.49
+row 3 height 1.72 sill 0.47
+row 4 at 6.92 width 1.02 height 1.49 sill 0.52
+courses none
+course 4.24 0.14 d4c8b5
+cornice yes
+corners no
+clear
+row 0 at 11.28 width 0.74 height 2.24 sill 1.32 bars yes joinery 65584a
+vents
+dormers none
+shop 2.66 5.23 302823 awning 35483f kind bakery
+shop 7.91 5.23 302823 awning 35483f kind bakery
+roof zinc

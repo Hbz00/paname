@@ -1,0 +1,184 @@
+# Rue Henri Robert. Measured from open street photographs. tools/fronts/README.md explains the words.
+
+# Brick and limestone corner house with two dormers and a raised right wing, ground partly guessed behind scaffolding.
+front 1696.010 -80.436
+wall brick b47d64
+ground 4.55
+floors 3 3.44 3.66 3.59
+courses none
+corners yes
+cornice yes
+grooves rows 0 0
+row * at 3.48 7.12 9.70x0.68 12.70 16.28 width 1.32 height 2.48 sill 0.43 frame stone above key joinery e5ded1 shutters folding ddd6c9 balcony rail only 1 2 4 5 pattern scrolls
+row 2 height 2.55 sill 0.25 balcony single only 1 2 4 5 pattern scrolls
+row 3 at 10.28 12.69 16.08 width 1.05 height 1.56 sill 0.79 frame flat above none balcony none shutters folding e7dfd1
+clear
+row 0 at 12.62 width 0.95 height 2.48 sill 0.87 frame stone joinery 50483d
+course 4.48 0.22 d7c8af
+course 7.98 0.20 d5c3a8
+course 11.72 0.23 d5c3a8
+course 12.12 0.17 d7c6ac
+course 14.49 0.22 e1d3bd
+pipe 8.57
+dormers round width 1.65 at 3.48 7.12
+shop 3.72 2.33 282923 surround stone kind restaurant arch
+shop 7.22 2.51 27251f surround stone kind wine arch
+door 9.83 1.18 3.42 straight 302b25
+shop 16.57 4.61 203d34 kind books
+roof mansard 3.8
+
+# Brick and golden stone return with two principal window tiers and three curved dormer pediments. Café furniture partly obscures the base.
+front 1710.505 -73.762
+wall brick b77e6d
+ground 4.18
+floors 3 3.25 3.49 5.49
+row * at 0.96x0.72 3.11 6.75 8.86x0.76 10.87 width 1.31 height 2.35 sill 0.58 frame stone above key joinery e7e0cf balcony none
+row 1 height 2.24 sill 0.55
+row 2 height 2.54 sill 0.32 balcony rail only 2 3 5 pattern scrolls
+row 3 at 0.96x0.72 3.11 4.55x0.72 6.75 8.86x0.76 10.87 width 1.31 height 1.62 sill 1.26 frame stone above none balcony none
+corners yes
+cornice yes
+courses none
+course 4.12 0.23 dcc6a2
+course 7.49 0.24 dcc6a2
+course 11.05 0.31 dec8a6
+course 16.32 0.25 d4be9b
+pilaster 5.12 0.37 4.28 11.04
+pipe 5.41
+clear
+dormers round width 1.3 at 3.11 6.75 10.87
+shop 2.72 5.22 234762 awning 294b76 kind restaurant
+gate 6.71 2.23 3.35 round 426461
+shop 10.52 5.25 263e5d kind shoes arch
+roof mansard
+
+# Brick and limestone river frontage with three unequal axes and two prominent stone dormers. Van obscures the pavement level, ground partly guessed.
+front 1681.322 -74.046
+wall ashlar c9bfaf
+ground 4.15
+floors 2 3.82 6.35
+row * at 1.43 4.38x0.88 7.38 width 1.60 height 3.05 sill 0.58 frame stone above key joinery 999d98 panes yes balcony rail pattern bars
+row 2 height 2.80 sill 1.10
+grooves
+corners yes
+courses bands
+cornice yes
+panel 2.95 3.25 4.25 13.45 brick 996653
+panel 5.53 5.84 4.25 13.45 brick 996653
+panel 8.95 9.27 4.25 13.45 brick 996653
+course 4.15 0.22 bdb4a5
+course 8.20 0.15 c9bfac
+course 12.85 0.16 c9bfac
+relief frieze along 0.10 10.80 14.02 width 0.29
+clear
+row 0 at 1.43 width 2.60 height 2.75 sill 0.35 head round bars yes panes yes joinery 525953
+dormers round width 1.85 at 1.43 7.38
+door 4.58 0.90 3.05 straight 373b39
+shop 7.95 2.76 292824 awning 77736c kind restaurant arch
+roof mansard 4.3
+
+# Pale limestone end front with red brick chains, two large curved dormers and paired arched shops, ground partly guessed behind building materials.
+front 1690.470 -90.268
+wall ashlar dccfba
+ground 4.85
+floors 2 4.16 6.23
+courses none
+cornice yes
+corners yes
+panel 1.14 1.46 4.85 13.91 brick b77e64
+panel 4.03 4.35 4.85 13.91 brick b77e64
+panel 6.32 6.64 4.85 13.91 brick b77e64
+panel 9.31 9.63 4.85 13.91 brick b77e64
+grooves rows 0 0
+row * at 2.80 5.42x0.69 8.05 width 1.39 height 2.93 sill 0.42 frame stone above key joinery e8e2d8 shutters folding e3ded3 balcony single pattern scrolls
+row 2 height 3.02 sill 0.34 balcony rail pattern scrolls
+clear
+row 0 at 5.42 width 0.76 height 2.45 sill 0.83 frame stone bars yes joinery 38342c
+course 4.76 0.21 d7c9b2
+course 9.02 0.22 d8c9b1
+course 13.81 0.21 d9cab3
+course 14.52 0.18 d7c7ad
+relief console along 0.38 10.47 14.88 width 0.24
+dormers round width 1.72 at 2.80 8.05
+shop 2.80 2.38 34332d awning b5b5ad surround stone kind restaurant arch
+shop 8.05 2.44 282722 awning c4bfb3 surround stone kind cafe arch
+roof mansard 3.8
+
+# Two-bay brick and limestone frontage with a panelled carriage door, a barred arch and paired stone dormers.
+front 1687.697 -76.563
+wall ashlar c9bfaf
+ground 4.15
+floors 2 3.82 6.35
+row * at 1.40 5.20 width 1.52 height 2.78 sill 0.76 frame stone above key joinery 999d98 panes yes balcony rail pattern bars
+row 2 height 2.65 sill 0.75
+grooves
+corners yes
+courses bands
+cornice yes
+panel 0.00 0.18 4.30 12.65 brick 996653
+panel 2.75 3.02 4.30 12.65 brick 996653
+panel 3.60 3.87 4.30 12.65 brick 996653
+panel 6.58 6.88 4.30 12.65 brick 996653
+course 4.15 0.22 bdb4a5
+course 8.20 0.15 c9bfac
+course 12.55 0.16 c9bfac
+relief frieze along 0.15 8.50 14.00 width 0.28
+clear
+row 0 at 5.28 width 2.40 height 2.78 sill 0.65 head round frame stone above key bars yes panes yes joinery 555e5b
+base 0.48 b3aa99
+pipe 0.08
+dormers round width 1.70 at 1.40 5.28
+gate 1.45 2.25 3.45 round 777973
+roof mansard 4.3
+
+# Stone and brick frontage with two restaurant arches and a narrow entrance on the right. Ground partly guessed.
+front 1695.225 -72.004
+eaves -1.90
+wall ashlar d3cabb
+ground 4.42
+floors 4 3.77 3.57 2.67 4.25
+row * at 1.95 5.93 8.22x0.66 width 1.32 height 2.58 sill 0.16 joinery dedbd0 frame stone above key balcony rail only 1 2 pattern rings
+row 1 height 2.94 sill 0.10 balcony single only 1 2 pattern rings
+row 2 height 2.66 sill 0.12 balcony rail only 1 2 pattern rings
+row 3 width 1.06 height 1.89 sill 0.15 frame none above none balcony rail pattern bars
+row 4 width 1.04 height 2.08 sill 0.37 frame none above none balcony rail only 1 2 pattern bars
+panel 0.12 0.59 4.62 11.61 brick 9e6556
+panel 3.04 3.60 4.62 11.61 brick 9e6556
+panel 4.10 4.66 4.62 11.61 brick 9e6556
+panel 7.03 7.38 4.62 11.61 brick 9e6556
+grooves rows 0 2
+courses bands
+course 8.30 0.22
+course 11.89 0.22
+course 14.65 0.18
+cornice yes
+pipe 8.83
+clear
+dormers square width 1.23 at 1.95 5.93 7.93
+shop 1.98 2.58 191b19 surround stone kind restaurant arch
+shop 5.86 2.57 191b19 surround stone kind restaurant arch
+door 8.20 0.98 2.18 straight 39281e
+roof mansard 2.5
+
+# Narrow plastered return with a burgundy timber shop, one window per floor and a blind second-floor opening.
+front 1700.027 -69.128
+wall plaster e4dac8
+ground 4.45
+floors 4 3.57 3.32 2.84 2.91
+row * grid 1 width 1.08 height 2.12 sill 0.2 joinery ece7dd panes yes balcony rail pattern geometric
+row 1 height 1.85 sill 0.12
+row 2 window blind height 1.72 sill 0.16
+row 3 height 1.85 sill 0.16
+row 4 height 1.6 sill 0.15
+courses none
+course 4.4 0.16
+course 8.15 0.17
+course 11.62 0.17
+course 14.6 0.13
+cornice yes
+corners no
+clear
+pipe 0.12
+dormers none
+shop 1.17 2.08 643439 kind boutique
+roof zinc 2.8
