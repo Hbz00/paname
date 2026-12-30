@@ -116,8 +116,8 @@ final class TownMap {
             let signs: [(MapPin?, CGColor, String)] = [
                 (nil, Paper.white, L("Vous", "You")), (.goal, Paper.rose, L("Destination", "Destination")),
                 (.giver, Paper.people[1], L("Histoire", "Story")), (.counter, Paper.white, L("Courses", "Deliveries")),
-                (.garage, Paper.white, "Garage"), (.find, Paper.fold, L("Trouvé", "Found")),
-                (.shut, Paper.white, L("Pont fermé", "Closed bridge"))
+                (.counter, Paper.street, L("Fermé", "Closed")), (.garage, Paper.white, "Garage"),
+                (.find, Paper.fold, L("Trouvé", "Found")), (.shut, Paper.white, L("Pont fermé", "Closed bridge"))
             ]
             let centre = L("Recentrer", "Centre on me")
             let help = L(
