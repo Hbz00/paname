@@ -98,6 +98,19 @@ extension SelfTest {
             check(click(-190) == nil && click(305) == nil, "only the arrows adjust \(row)")
             check(click(205) == "left" && click(405) == "right", "both arrows adjust \(row)")
         }
+        for size in [size, CGSize(width: 900, height: 560)] {
+            let k = SettingsPage.scale(size), reset = SettingsPage.Row.reset, back = SettingsPage.Row.back
+            func click(_ y: CGFloat) -> String? {
+                page.click(CGPoint(x: size.width / 2 - 190 * k, y: size.height / 2 + y * k), size)
+            }
+            page.row = .quality
+            check(
+                click((reset.y + back.y) / 2) == nil && page.row == .quality,
+                "a click between \(reset) and \(back) does nothing at \(Int(size.width)) x \(Int(size.height))")
+            for row in [reset, back] {
+                check(click(row.y) == "return" && page.row == row, "click \(row) at \(Int(size.width)) x \(Int(size.height))")
+            }
+        }
 
         do {
             let hits: Set<String> = [SettingsPage.key(3) ?? ""]

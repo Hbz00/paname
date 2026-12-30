@@ -175,6 +175,8 @@ struct SettingsPage {
     static func scale(_ size: CGSize) -> CGFloat { min(size.width / 950, size.height / 740, 1.7) }
     mutating func click(_ point: CGPoint, _ size: CGSize) -> String? {
         let k = Self.scale(size), x = (point.x - size.width / 2) / k, y = (point.y - size.height / 2) / k
+        // A click meant for Back must not reset every setting, so nothing happens along the edge the two rows share.
+        if abs(y - (Row.reset.y + Row.back.y) / 2) <= 4 { return nil }
         guard (-225...425).contains(x), let target = Row.allCases.first(where: { abs($0.y - y) <= 15 }) else { return nil }
         let selected = target == row
         row = target
