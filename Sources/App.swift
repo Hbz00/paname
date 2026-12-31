@@ -465,8 +465,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, CAMe
     }
     var gameThread: Thread?, loop: CFRunLoop?, photo: String? = nil
     let ended = DispatchSemaphore(value: 0)
+    /// The link belongs to the game's thread. While macOS redraws the window it now and then calls on the main thread as well, even while a picture is being worked out:
+    /// then two threads changed the same game, and it crashed. Such a picture is left out
+    private let onePicture = NSLock()
     func metalDisplayLink(_ l: CAMetalDisplayLink, needsUpdate u: CAMetalDisplayLink.Update) {
+        guard onePicture.try() else { return }
+        defer { onePicture.unlock() }
         let t = u.targetPresentationTimestamp, raw = last == 0 ? 0.016 : Float(t - last)
+        if last > 0 && t <= last { return }
         last = t
         if view.quiet {
             frames.append(raw)
