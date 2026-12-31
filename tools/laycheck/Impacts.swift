@@ -130,7 +130,7 @@ import simd
             let rest = atRest > 48
             audit.check(b, tick, rest: rest)
             var load = FallLoad(), balance = FallBalance(b, limbs)
-            floor.prepare(p.pos)
+            floor.prepare()
             for v in skin.points {
                 let x = m * v.at(palette), q = V2(x.x, x.z)
                 let gap = x.y - floor.high(q)
@@ -193,7 +193,7 @@ import simd
                 Visage.eye = n.simdPosition + V3(1, 1, 2)
             }
             func measure() {
-                ground.prepare(pos)
+                ground.prepare()
                 let m = b.node.place, palette = b.rig.palette
                 for point in skin.points {
                     let p = m * point.at(palette), q = V2(p.x, p.z)

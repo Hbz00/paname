@@ -909,7 +909,7 @@ final class FallSurface {
             cap[i] = fresh ? 100 : (last[i] - m.columns.3.y + max(0, h - raw[i])) / size + riseLimit
             raw[i] = h
         }
-        floor.prepare(center)
+        floor.prepare()
         if !sliding { prepareBounds(center) }
         let level = floor.high(center)
         rough = false
@@ -1649,7 +1649,7 @@ final class FallSurface {
         // After a fast push the hips can trail the base by several treads.
         if simd_length(travel) > 0.8 {
             let mid = m * V4(g.spot(0), 1), center = V2(mid.x, mid.z)
-            floor.prepare(center)
+            floor.prepare()
             prepareBounds(center)
         }
         var room: Float = 10, lift: Float = 0

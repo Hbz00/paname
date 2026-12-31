@@ -404,7 +404,7 @@ final class Tumble {
     func step(_ dt: Float, city: City, vehicles: [Vehicle]) {
         if dt < 1e-3 || rests { return }
         let n = max(1, Int((dt / Tumble.step).rounded(.up))), h = dt / Float(n), at = V2(hip.x, hip.z)
-        floor.prepare(at)
+        floor.prepare()
         contacts.prepare(at)
         near.removeAll(keepingCapacity: true)
         for o in vehicles where o !== bike && dist(o.pos, at) < o.hl + 2.5 { near.append(Car(o)) }

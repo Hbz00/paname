@@ -68,6 +68,7 @@ extension SelfTest {
         case "exits": hexit(t)
         case "police": hpolice(t)
         case "push": hpush(t)
+        case "falls": townFalls(t)
         case "ram": hram(t)
         case "wake": hrespawn(t)
         case "senses": senses(t)

@@ -1,6 +1,6 @@
 import simd
 
-/// A patch of surveyed ground under one body. Keep the triangle order at kerbs and tile seams.
+/// The surveyed ground under one body, square metre by square metre. Keep the triangle order at kerbs and tile seams.
 final class FallGround {
     private struct Triangle {
         let a: V2, b: V2, c: V2
@@ -28,7 +28,9 @@ final class FallGround {
         }
 
         // Use the same arithmetic as Layer.level, including rounding at the kerb.
-        @inline(__always) func high(_ p: V2, raised: Bool, terrace: ((V2, Float, Ground, Int) -> Float?)?) -> Float {
+        @inline(__always) func high(
+            _ p: V2, raised: Bool, terrace: ((V2, Float, Ground, Int) -> Float?)?, covered: ((V2) -> Float?)?
+        ) -> Float {
             let offset = p - a
             func weight(_ edge: V2) -> Float {
                 if twiceArea < 1e-6 { return 0 }
@@ -36,7 +38,7 @@ final class FallGround {
             }
             let w = weight(ca), u = weight(ab)
             let raw = heights.x + heights.y * w + heights.z * u
-            let h = terrace?(p, raw, kind, area) ?? (stepped ? TownLay.tread(raw) : raw)
+            let h = (kind == .house ? covered?(p) : nil) ?? terrace?(p, raw, kind, area) ?? (stepped ? TownLay.tread(raw) : raw)
             if !raised { return h }
             let lift = h - (base.x + base.y * w + base.z * u)
             return (h - lift) + lift
@@ -50,66 +52,73 @@ final class FallGround {
             side(ab, p - a) >= -1e-3 && side(bc, p - b) >= -1e-3 && side(ca, p - c) >= -1e-3
         }
     }
+    /// one square metre
     private struct Cell {
+        var x = Int.min, z = Int.min
         var origin = V2.zero
-        var terrace: ((V2, Float, Ground, Int) -> Float?)?
-        var first = 0, split = 0, end = 0
+        var terrace: ((V2, Float, Ground, Int) -> Float?)?, covered: ((V2) -> Float?)?
+        var top: [Triangle] = [], low: [Triangle] = []
     }
-    private var triangles: [Triangle] = []
-    private var cells = [Cell](repeating: Cell(), count: 16)
-    private var base = V2(repeating: 1e9)
+    // One step asks at the new place, at the last one and on the way between them: metres apart after a hard push. So a metre is read when a point first asks for it, wherever that is,
+    // and kept until another one 16 m away needs its room
+    private static let side = 16
+    private let cells = UnsafeMutablePointer<Cell>.allocate(capacity: side * side)
     private weak var owner: Town?
+    private var surveyed = false
+    init() { cells.initialize(repeating: Cell(), count: FallGround.side * FallGround.side) }
+    deinit {
+        cells.deinitialize(count: FallGround.side * FallGround.side)
+        cells.deallocate()
+    }
 
-    func prepare(_ at: V2) {
-        guard let town = City.town, town.rim != nil else {
-            base = V2(repeating: 1e9)
-            return
-        }
-        let next = V2(at.x.rounded(), at.y.rounded()) - 2
-        if next == base && owner === town { return }
-        owner = town
-        base = next
-        triangles.removeAll(keepingCapacity: true)
-        for i in cells.indices {
-            let start = next + V2(Float(i % 4), Float(i / 4))
-            cells[i] = Cell()
-            guard let (lay, p) = town.lay(start) else { continue }
-            cells[i].terrace = lay.terrace
-            cells[i].origin = start - p
-            cells[i].first = triangles.count
-            var open = false
-            func collect(_ l: TownLay.Layer) {
-                // Each metre lies wholly in one survey cell. Keep its original tie breaks.
-                l.touch(p, p) { j in
-                    let a = l.p(j, 0), b = l.p(j, 1), c = l.p(j, 2)
-                    func outside(_ a: V2, _ b: V2) -> Bool {
-                        let d = b - a
-                        return cross2(d, p + 0.5 - a) < -0.5 * (abs(d.x) + abs(d.y)) - 0.003
-                    }
-                    if outside(a, b) || outside(b, c) || outside(c, a) { return }
-                    triangles.append(Triangle(lay, l, j, a, b, c))
-                    if l.kind[j] == .open { open = true }
+    /// before a step: is there a survey, and is it still the same?
+    func prepare() {
+        surveyed = City.town?.rim != nil
+        if owner === City.town { return }
+        owner = City.town
+        for i in 0..<FallGround.side * FallGround.side { cells[i] = Cell() }
+    }
+
+    private func read(_ x: Int, _ z: Int) -> Cell {
+        var cell = Cell()
+        (cell.x, cell.z) = (x, z)
+        let start = V2(Float(x), Float(z))
+        guard let town = City.town, let (lay, p) = town.lay(start) else { return cell }
+        cell.terrace = lay.terrace
+        if !lay.covers.isEmpty { cell.covered = lay.covered }
+        cell.origin = start - p
+        func collect(_ l: TownLay.Layer) -> [Triangle] {
+            var list: [Triangle] = []
+            // Each metre lies wholly in one survey cell. Keep its original tie breaks.
+            l.touch(p, p) { j in
+                let a = l.p(j, 0), b = l.p(j, 1), c = l.p(j, 2)
+                func outside(_ a: V2, _ b: V2) -> Bool {
+                    let d = b - a
+                    return cross2(d, p + 0.5 - a) < -0.5 * (abs(d.x) + abs(d.y)) - 0.003
                 }
+                if outside(a, b) || outside(b, c) || outside(c, a) { return }
+                list.append(Triangle(lay, l, j, a, b, c))
             }
-            collect(lay.top)
-            cells[i].split = triangles.count
-            if open { collect(lay.low) }
-            cells[i].end = triangles.count
+            return list
         }
+        cell.top = collect(lay.top)
+        if cell.top.contains(where: \.open) { cell.low = collect(lay.low) }
+        return cell
     }
 
     @inline(__always) func high(_ p: V2) -> Float {
-        let q = p - base
-        if q.x >= 0 && q.x < 4 && q.y >= 0 && q.y < 4 {
-            let index = Int(q.y) * 4 + Int(q.x)
-            let cell = cells[index], local = p - cell.origin
-            for i in cell.first..<cell.split where triangles[i].contains(local) {
-                let t = triangles[i]
-                if !t.open { return t.high(local, raised: true, terrace: cell.terrace) }
-                for j in cell.split..<cell.end where triangles[j].contains(local) {
-                    return triangles[j].high(local, raised: false, terrace: cell.terrace)
+        if surveyed {
+            let x = Int(p.x.rounded(.down)), z = Int(p.y.rounded(.down)), n = FallGround.side
+            let cell = cells + ((z & (n - 1)) * n + (x & (n - 1)))
+            if cell.pointee.x != x || cell.pointee.z != z { cell.pointee = read(x, z) }
+            let local = p - cell.pointee.origin
+            for i in cell.pointee.top.indices where cell.pointee.top[i].contains(local) {
+                let t = cell.pointee.top[i]
+                if !t.open { return t.high(local, raised: true, terrace: cell.pointee.terrace, covered: cell.pointee.covered) }
+                for j in cell.pointee.low.indices where cell.pointee.low[j].contains(local) {
+                    return cell.pointee.low[j].high(local, raised: false, terrace: cell.pointee.terrace, covered: cell.pointee.covered)
                 }
-                return t.high(local, raised: false, terrace: cell.terrace)
+                return t.high(local, raised: false, terrace: cell.pointee.terrace, covered: cell.pointee.covered)
             }
         }
         return Floor.high(p)

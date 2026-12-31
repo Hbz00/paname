@@ -169,7 +169,7 @@ enum FallCheck {
                     times[phase].append(cpu.last!)
                     var clearance = [Float](repeating: 10, count: 7)
                     let m = b.node.place, palette = b.rig.palette, base = phase * stride
-                    floor.prepare(V2(m.columns.3.x, m.columns.3.z))
+                    floor.prepare()
                     let rest = phase == 1 && !b.lays
                     audit.check(b, tick, rest: rest)
                     let final = rest && left <= Pose.rising + dt
@@ -402,6 +402,50 @@ enum FallCheck {
 }
 
 extension SelfTest {
+    /// `town falls`: whoever falls meets the ground of the survey, and a hard push costs no more than any other fall, though the body then lies metres from where it was hit
+    static func townFalls(_ t: Town) {
+        begin()
+        let floor = FallGround(), places = spots(t, 400, 77, 30).prefix(90), people = [0, 1, 8, 13, 20, 29].map { Crowd.everyone[$0] },
+            dt: Float = 1 / 60
+        floor.prepare()
+        var rng = RNG(9), off = 0, n = 0, most = 0.0, long = 0
+        for p in places {
+            for _ in 0..<2000 {
+                let q = p + V2(rng.r(-12, 12), rng.r(-12, 12))
+                if floor.high(q) != Floor.high(q) { off += 1 }
+                n += 1
+            }
+        }
+        check(off == 0, "the ground of a fall is that of the survey: \(off) of \(n) places differ")
+        Cast.shared?.prepare(people)
+        for (i, p) in places.enumerated() {
+            let fig = Figure(Look(who: people[i % people.count]))
+            guard fig.scan != nil else { return check(false, "missing scan") }
+            var pos = g.walkSpot(p), v = headingVec(Float(i)) * 14, worst = 0.0
+            for k in 0..<130 {
+                if k > 35 { v *= exp(-6 * dt) }
+                pos += v * dt
+                let y = t.stand(pos, City.ground(pos))
+                if let wall = g.city.resolve(pos, 0.3, y: y) {
+                    pos = wall.0
+                    v -= wall.1 * min(0, simd_dot(v, wall.1)) * 1.3
+                }
+                fig.node.simdPosition = v3(pos, y)
+                let start = clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID)
+                fig.apply(.fall(Float(k) * dt, left: 99, back: i % 2 == 0), dt, rate: 40)
+                worst = max(worst, Double(clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID) - start) / 1e6)
+            }
+            most = max(most, worst)
+            if worst >= 4 {
+                log(String(format: "   %.1f ms at %.0f, %.0f", worst, pos.x, pos.y))
+                long += 1
+            }
+        }
+        check(
+            long == 0,
+            String(format: "none of \(places.count) falls after a push of 50 km/h needs 4 ms for a picture: \(long) do, at most %.1f", most)
+        )
+    }
     static func fallPictures() {
         let sites: [FallCheck.Site]
         if let town = City.town, !town.invented {
