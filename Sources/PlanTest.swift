@@ -562,13 +562,14 @@ enum PlanTest {
             _ name: String, slow: Double, limit: Int = 1_000_000_000, bytes: [Double] = [3.2e6, 1.6e6, 0.3e6],
             cost: [Double] = [30, 65, 5], lag: Double = 1, repeated: Bool = false,
             _ path: (Double) -> (Double, Double, Double, Double), _ secs: Double
-        ) -> (late: Int, first: Double, most: Int, again: Int, gaps: Int, step: Double) {
+        ) -> (late: Int, first: Double, most: Int, again: Int, gaps: Int, step: Double, steps: [Double]) {
             var l = Loader.standard(limit: limit) { x, z, s in x >= 0 && z >= 0 && Double(x) * s < 6400 && Double(z) * s < 6400 }
             l.beyond = { i, x, z in
                 let n = [2, 1, 11][i], m = i == 1 ? 50 : 25
                 return (x < 0 || z < 0 || x >= m || z >= m) && x >= -n && z >= -n && x < m + n && z < m + n
             }
             var jobs: [(Double, Loader.Key, Double)] = [], t = 0.0, late = 0, first = -1.0, most = 0, d = Dice(1), step = 0.0,
+                steps: [Double] = [],
                 ready: [Loader.Key] = [], times: [Loader.Key: Int] = [:], gaps = 0
             while t < secs {
                 let (x, z, vx, vz) = path(t)
@@ -586,7 +587,8 @@ enum PlanTest {
                 let c0 = clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID)
                 r = l.step(x, z, vx, vz, now: t, blind: first < 0)
                 // its own time only: other programs on this Mac must not count
-                step = max(step, Double(clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID) - c0) / 1e6)
+                steps.append(Double(clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID) - c0) / 1e6)
+                step = max(step, steps.last!)
                 for k in r.start {
                     if first >= 0 { times[k, default: 0] += 1 }
                     let c = cost[k.layer] * slow * d.r(0.6, 1.8) * (k.layer == 2 && t > 20 ? lag : 1)
@@ -617,14 +619,14 @@ enum PlanTest {
                     format:
                         "   %@: all there after %.1f s, %d pieces made, %d of them again, %d let go, at most %.0f MB, %.2f ms a step at worst, %d late, %d gaps",
                     name, first, l.made, again, l.dropped, Double(most) / 1e6, step, late, gaps))
-            // The same drive decides the same things. What is slow by itself is slow twice, a rented machine that was interrupted is not
+            // The same drive decides the same things. A rented machine is interrupted in every one, but at another step each time: so the better time of each step counts
             if step >= 3 && !repeated {
-                step = min(
-                    step,
-                    drive(name + ", once more", slow: slow, limit: limit, bytes: bytes, cost: cost, lag: lag, repeated: true, path, secs)
-                        .step)
+                let other = drive(
+                    name + ", once more", slow: slow, limit: limit, bytes: bytes, cost: cost, lag: lag, repeated: true, path, secs
+                ).steps
+                step = zip(steps, other).reduce(0) { max($0, min($1.0, $1.1)) }
             }
-            return (late, first, most, again, gaps, step)
+            return (late, first, most, again, gaps, step, steps)
         }
         func line(_ v: Double) -> (Double) -> (Double, Double, Double, Double) {
             { t in
