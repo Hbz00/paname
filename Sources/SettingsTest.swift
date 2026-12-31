@@ -14,6 +14,7 @@ extension SelfTest {
 
         let original = Settings()
         check(Settings.read() == original && Settings.isolated, "test settings start clean")
+        onePictureTest()
         check(
             original.quality == .full && !original.fullScreen && !original.fps && original.quality.shadow == 2048
                 && Sharpness.scales.allSatisfy { original.quality.scale($0).bitPattern == $0.bitPattern },
@@ -493,5 +494,41 @@ extension SelfTest {
             sim(4)
             for q in Settings.Quality.allCases { picture("\(place)_\(q)", 2784, 1604, CGSize(width: 1280, height: 800), q, hud: false) }
         }
+    }
+}
+
+extension SelfTest {
+    /// macOS may ask for a picture on two threads at once, see `OnePicture`
+    static func onePictureTest() {
+        let gate = OnePicture()
+        check(gate.begin(10) == 0.016, "the first picture has no picture before it")
+        check(gate.begin(11) == nil, "no second picture while one is worked out")
+        gate.end()
+        check(gate.begin(10) == nil && gate.begin(9) == nil, "no picture whose moment has been shown")
+        check(gate.begin(10.5) == 0.5, "a picture left out changes nothing for the next")
+        gate.end()
+        // four threads ask as fast as they can, each for later and later pictures
+        let count = NSLock(), crowd = OnePicture()
+        var inside = 0, most = 0, done = 0, clock = 0.0
+        DispatchQueue.concurrentPerform(iterations: 4) { _ in
+            for _ in 0..<2000 {
+                count.lock()
+                clock += 1
+                let t = clock
+                count.unlock()
+                guard crowd.begin(t) != nil else { continue }
+                count.lock()
+                inside += 1
+                most = max(most, inside)
+                done += 1
+                count.unlock()
+                usleep(1)
+                count.lock()
+                inside -= 1
+                count.unlock()
+                crowd.end()
+            }
+        }
+        check(most == 1 && done > 0, "never two pictures at once: \(most) at most, \(done) of 8000 worked out")
     }
 }

@@ -245,8 +245,26 @@ final class LoadView: NSView {
     }
 }
 
+/// The display link belongs to the game's thread. While macOS redraws the window it now and then calls on the main thread as well, even while a picture is being worked out: then two
+/// threads changed the same game, and it crashed. So one picture is let in at a time, and none whose moment has been shown already
+final class OnePicture {
+    private let lock = NSLock()
+    private var last: TimeInterval = 0
+    /// seconds since the last picture, or nil if this one is to be left out. After a time, `end` has to follow on the same thread
+    func begin(_ t: TimeInterval) -> Float? {
+        guard lock.try() else { return nil }
+        if last > 0 && t <= last {
+            lock.unlock()
+            return nil
+        }
+        defer { last = t }
+        return last == 0 ? 0.016 : Float(t - last)
+    }
+    func end() { lock.unlock() }
+}
+
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, CAMetalDisplayLinkDelegate {
-    var window: NSWindow!, view: GameView!, game: Game!, last: TimeInterval = 0, slowT: Float = 0, avg: Float = 0.016, sharp = Sharpness(),
+    var window: NSWindow!, view: GameView!, game: Game!, slowT: Float = 0, avg: Float = 0.016, sharp = Sharpness(),
         level = AutoQuality(),
         link: CAMetalDisplayLink?, pad: [String: Bool] = [:], timer: Timer?
     func applicationDidFinishLaunching(_ n: Notification) {
@@ -465,15 +483,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, CAMe
     }
     var gameThread: Thread?, loop: CFRunLoop?, photo: String? = nil
     let ended = DispatchSemaphore(value: 0)
-    /// The link belongs to the game's thread. While macOS redraws the window it now and then calls on the main thread as well, even while a picture is being worked out:
-    /// then two threads changed the same game, and it crashed. Such a picture is left out
-    private let onePicture = NSLock()
+    private let onePicture = OnePicture()
     func metalDisplayLink(_ l: CAMetalDisplayLink, needsUpdate u: CAMetalDisplayLink.Update) {
-        guard onePicture.try() else { return }
-        defer { onePicture.unlock() }
-        let t = u.targetPresentationTimestamp, raw = last == 0 ? 0.016 : Float(t - last)
-        if last > 0 && t <= last { return }
-        last = t
+        guard let raw = onePicture.begin(u.targetPresentationTimestamp) else { return }
+        defer { onePicture.end() }
         if view.quiet {
             frames.append(raw)
             gpu.append(Float(game.renderer.gpuMS))
