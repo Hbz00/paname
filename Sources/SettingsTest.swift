@@ -212,6 +212,7 @@ extension SelfTest {
         check(result.code == 1 && result.summary == "1 passed, 1 failed", "failed check or early stop")
         result.unknown = true
         check(result.code == 2, "unknown scenario")
+        storageTest()
     }
 
     // JSONEncoder output from the tagged Save, SavedCar and Dent declarations and the pre-version TownProgress.

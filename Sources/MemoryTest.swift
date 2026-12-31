@@ -292,3 +292,82 @@ extension SelfTest {
             "vehicles that have left the town are gone: \(v.vehicles) of \(met["vehicle"] ?? 0) alive, \(g.vehicles.count) in town")
     }
 }
+
+extension SelfTest {
+    /// what saves memory on the road, as far as it can be tested without a chip: runs with the settings
+    static func storageTest() {
+        // ray tracing in the gap after a picture
+        let gap = Gap()
+        var ran: [Int] = []
+        gap.hand { ran.append(1) }
+        check(ran == [1], "without a picture on its way a build starts at once")
+        gap.hand { ran.append(2) }
+        check(ran == [1], "one build after the other")
+        gap.pictureLeaves()
+        gap.jobDone()
+        check(ran == [1], "no build beside a picture")
+        gap.hand { ran.append(3) }
+        gap.pictureReturns()
+        check(ran == [1, 2], "one build in the gap after a picture")
+        gap.jobDone()
+        check(ran == [1, 2, 3], "and the next as long as no picture comes")
+        gap.pictureLeaves()
+        gap.hand { ran.append(4) }
+        gap.startAnew()
+        check(ran == [1, 2, 3, 4], "no build waits for a picture that is lost")
+        gap.jobDone()
+        gap.jobDone()
+        gap.pictureReturns()
+        gap.hand { ran.append(5) }
+        check(ran.last == 5, "what comes back late does no harm")
+        // two pictures on their way, as on a busy chip: one build for each that returns
+        let busy = Gap()
+        var builds = 0
+        for _ in 0..<2 { busy.pictureLeaves() }
+        for _ in 0..<50 { busy.hand { builds += 1 } }
+        for _ in 0..<50 {
+            busy.pictureReturns()
+            busy.pictureLeaves()
+            busy.jobDone()
+        }
+        check(builds == 50, "builds get done on a busy chip as well: \(builds) of 50")
+
+        // lists that are finished
+        var grown: [V4] = []
+        grown.reserveCapacity(4096)
+        for i in 0..<100 { grown.append(V4(repeating: Float(i))) }
+        let before = grown.capacity, kept = grown
+        grown.trim()
+        check(
+            grown == kept && before >= 4096 && grown.capacity < 200,
+            "a finished list gives its spare room back: \(before) to \(grown.capacity)")
+        var none: [Int] = []
+        none.trim()
+        check(none.isEmpty, "an empty list stays empty")
+        var cells = CellLists(5), plain = [[Int32]](repeating: [], count: 5), rng = RNG(3)
+        for i in 0..<200 {
+            let c = Int(rng.next() % 4)  // the last one stays empty
+            cells.add(Int32(i), to: c)
+            plain[c].append(Int32(i))
+            if i == 120 { cells.pack() }  // somebody adds after all
+        }
+        cells.pack()
+        check((0..<5).allSatisfy { Array(cells[$0]) == plain[$0] }, "packed cells hold what was put in, also after another addition")
+
+        // a movement is stored once: every recorded turn has to come back from it
+        let frames = 9, bones = 3
+        var turns = [simd_quatf]()
+        for _ in 0..<frames * bones {
+            turns.append(simd_normalize(simd_quatf(vector: V4(rng.r(-1, 1), rng.r(-1, 1), rng.r(-1, 1), rng.r(-1, 1)))))
+        }
+        for loop in [false, true] {
+            let clip = Clip(
+                name: "test", fps: 30, frames: frames, bones: ["a", "b", "c"], rot: turns, root: [V3](repeating: .zero, count: frames),
+                loop: loop)
+            let off = (0..<frames * bones).filter {
+                abs(abs(simd_dot(clip.turn($0 / bones, $0 % bones).vector, turns[$0].vector)) - 1) > 1e-5
+            }
+            check(off.isEmpty, "every turn of a \(loop ? "repeated" : "single") movement comes back: \(off.count) of \(turns.count) differ")
+        }
+    }
+}

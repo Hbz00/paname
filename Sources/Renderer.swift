@@ -3097,9 +3097,9 @@ final class Renderer {
             spoil(lose)
             finished(p, nil)
         } else {
-            Tracer.shared.pictureLeaves()
+            Tracer.shared.gap.pictureLeaves()
             cb.addCompletedHandler { [self] c in
-                Tracer.shared.pictureReturns()
+                Tracer.shared.gap.pictureReturns()
                 finished(p, c)
             }
             if wait {
@@ -3257,7 +3257,7 @@ final class Renderer {
         proven = nil
         door.unlock()
         GPU.queue = GPU.need(dev.makeCommandQueue())
-        Tracer.shared.startAnew()
+        Tracer.shared.gap.startAnew()
         let t0 = CACurrentMediaTime()
         losses = losses.filter { t0 - $0 < 20 } + (mute ? [t0, t0] : [t0])
         let often = losses.count > 3

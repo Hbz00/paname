@@ -97,6 +97,28 @@ final class Lease {
     deinit { Pages.shared.give(self) }
 }
 
+/// A build beside a picture makes that picture longer, now and then by half. So builds wait in line for the gap after a picture: the first starts when one has come back,
+/// each other when the build before it is done. Without a picture on its way, as after a jump, nothing waits
+final class Gap {
+    private let lock = NSLock()
+    private var line: [() -> Void] = [], pictures = 0, going = 0
+    /// starts the next job if the chip has nothing else to do, or if this is the gap
+    private func start(gap: Bool = false, _ change: () -> Void) {
+        lock.lock()
+        change()
+        let job = going == 0 && (gap || pictures == 0) && !line.isEmpty ? line.removeFirst() : nil
+        if job != nil { going += 1 }
+        lock.unlock()
+        job?()
+    }
+    func hand(_ job: @escaping () -> Void) { start { line.append(job) } }
+    func jobDone() { start { going = max(going - 1, 0) } }
+    func pictureLeaves() { start { pictures += 1 } }
+    func pictureReturns() { start(gap: true) { pictures = max(pictures - 1, 0) } }
+    /// the chip was started anew: what was on its way may never come back, and nothing must wait for it
+    func startAnew() { start { (pictures, going) = (0, 0) } }
+}
+
 /// Builds what ray tracing needs for pieces of the town on a queue of its own, then packs it tightly. Nobody waits for it.
 final class Tracer {
     static let shared = Tracer()
@@ -114,26 +136,11 @@ final class Tracer {
         defer { lock.unlock() }
         return under
     }
-    // A build beside a picture makes that picture longer, now and then by half. So builds wait in line for the gap after a picture: the first starts when one has come back,
-    // each other when the build before it is done. Without a picture on its way, as after a jump, nothing waits
-    private var line: [MTLCommandBuffer] = [], pictures = 0, going = 0
+    let gap = Gap()
     private func hand(_ cb: MTLCommandBuffer) {
-        cb.addCompletedHandler { [self] _ in start { going = max(going - 1, 0) } }
-        start { line.append(cb) }
+        cb.addCompletedHandler { [gap] _ in gap.jobDone() }
+        gap.hand { cb.commit() }
     }
-    /// starts the next build if the chip has nothing else to do, or if this is the gap
-    private func start(gap: Bool = false, _ change: () -> Void) {
-        lock.lock()
-        change()
-        let cb = going == 0 && (gap || pictures == 0) && !line.isEmpty ? line.removeFirst() : nil
-        if cb != nil { going += 1 }
-        lock.unlock()
-        cb?.commit()
-    }
-    func pictureLeaves() { start { pictures += 1 } }
-    func pictureReturns() { start(gap: true) { pictures = max(pictures - 1, 0) } }
-    /// the chip was started anew: what was on its way may never come back, and nothing must wait for it
-    func startAnew() { start { (pictures, going) = (0, 0) } }
     private func turn(_ n: Int) {
         lock.lock()
         under += n
