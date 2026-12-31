@@ -5,9 +5,10 @@ import Foundation
 struct Loader {
     /// one kind of piece. reach: made when closer than this; due: must be there when closer than this; keep: let go beyond this (all metres, from the nearest point of the square)
     struct Layer {
-        // after: the layer that has to be there first; patient: only fills the skyline, so it waits for everything closer until it is due
+        // after: the layer that has to be there first; patient: only fills the skyline, so it waits for everything closer until it is due;
+        // under: the layer that hides this one wherever it shows a piece of the same square
         var name: String, size: Double, reach: Double, due: Double, keep: Double, after: Int? = nil
-        var ms = 20.0, bytes = 4e6, patient = false
+        var ms = 20.0, bytes = 4e6, patient = false, under: Int? = nil
     }
     struct Key: Hashable { var layer: Int, x: Int, z: Int }
     enum State: Equatable { case making, made, shown }
@@ -40,15 +41,31 @@ struct Loader {
     /// the order of making and of letting go: small is urgent. near: how far away it is now
     @inline(__always) func urge(_ k: Key, _ near: Double, _ p: Double) -> Double {
         let l = layers[k.layer]
+        // nobody sees yet what is hidden, so it comes after everything that is due close by
+        if covered(k) { return max(p * 0.5, 0.5) }
         return near < l.due ? p * 0.5 : (l.patient ? p + 0.5 : p)
     }
 
-    /// once a picture: what to start making now (most urgent first) and what to let go
-    mutating func step(_ x: Double, _ z: Double, _ vx: Double, _ vz: Double, now: Double) -> (start: [Key], drop: [Key]) {
+    /// does a closer piece hide this one?
+    @inline(__always) private func covered(_ k: Key) -> Bool {
+        guard let u = layers[k.layer].under else { return false }
+        return pieces[Key(layer: u, x: k.x, z: k.z)]?.state == .shown
+    }
+    /// It need not be there at all while what hides it cannot go. Memory may run short at any moment, but never takes a piece that is still due
+    private func idle(_ k: Key, _ near: Double, _ share: Double) -> Bool {
+        guard let u = layers[k.layer].under, near < layers[u].due * share else { return false }
+        return covered(k)
+    }
+
+    /// once a picture: what to start making now (most urgent first) and what to let go. blind: nobody looks before everything is `ready`, so nothing is made
+    /// only to stand in for what is due anyway
+    mutating func step(_ x: Double, _ z: Double, _ vx: Double, _ vz: Double, now: Double, blind: Bool = false) -> (
+        start: [Key], drop: [Key]
+    ) {
         var want: [(Double, Key)] = []
         lateNow = []
         for (i, l) in layers.enumerated() {
-            let r = max(l.reach * squeeze, l.due), ahead = 4.0, x0 = min(x, x + vx * ahead) - r, x1 = max(x, x + vx * ahead) + r,
+            let r = max(l.reach * squeeze, l.due + 60), ahead = 4.0, x0 = min(x, x + vx * ahead) - r, x1 = max(x, x + vx * ahead) + r,
                 z0 = min(z, z + vz * ahead) - r, z1 = max(z, z + vz * ahead) + r
             for j in Int((z0 / l.size).rounded(.down))...Int((z1 / l.size).rounded(.down)) {
                 for h in Int((x0 / l.size).rounded(.down))...Int((x1 / l.size).rounded(.down)) {
@@ -56,8 +73,11 @@ struct Loader {
                     if !there(i, h, j) { continue }
                     let near = away(k, x, z), p = pull(k, x, z, vx, vz)
                     let there = pieces[k]?.state
-                    if there != .shown && near < l.due { lateNow.append(k) }
+                    if there != .shown && near < l.due && !covered(k) { lateNow.append(k) }
                     if there == nil && (p < squeeze || p * l.reach < l.due + 60) {
+                        if idle(k, near, 0.8) || blind && l.under.map({ near < layers[$0].due && self.there($0, h, j) }) == true {
+                            continue
+                        }
                         if let a = l.after {
                             let f = layers[a].size / l.size
                             if pieces[Key(layer: a, x: Int((Double(h) / f).rounded(.down)), z: Int((Double(j) / f).rounded(.down)))]?.state
@@ -74,7 +94,8 @@ struct Loader {
         // let go: beyond their distance, and the farthest first when memory runs short
         var drop: [Key] = []
         for (k, p) in pieces where p.state == .shown || p.state == .made {
-            if away(k, x, z) > layers[k.layer].keep * max(squeeze, 0.5) && pull(k, x, z, vx, vz) > 1 { drop.append(k) }
+            let near = away(k, x, z)
+            if near > layers[k.layer].keep * max(squeeze, 0.5) ? pull(k, x, z, vx, vz) > 1 : idle(k, near, 0.6) { drop.append(k) }
         }
         drop.sort { ($0.layer, $0.x, $0.z) < ($1.layer, $1.x, $1.z) }
         for k in drop { forget(k) }
@@ -94,11 +115,17 @@ struct Loader {
         want.sort { ($0.0, $0.1.layer, $0.1.x, $0.1.z) < ($1.0, $1.1.layer, $1.1.x, $1.1.z) }
         var start: [Key] = []
         var room = bytes + pieces.values.reduce(0) { $0 + ($1.state == .making ? 1 : 0) } * 2_000_000
-        var spare: [(Double, Key)]? = nil
+        var spare: [(Double, Key)]? = nil, full = false
+        // the skyline never keeps every maker busy: something close by may be wanted at any moment
+        var distant = pieces.reduce(0) { $0 + ($1.value.state == .making && layers[$1.key.layer].patient ? 1 : 0) }
         for (p, k) in want {
             if making >= workers { break }
+            if layers[k.layer].patient && distant >= max(workers - 1, 1) { continue }
+            // It is small and lets a much larger one go, so there is always room for it
+            let relief = covered(k)
+            if full && !relief { continue }
             // no room left: whatever matters least gives way, as long as it matters less than this one
-            while room + Int(layers[k.layer].bytes) > limit {
+            while !relief && room + Int(layers[k.layer].bytes) > limit {
                 if spare == nil {
                     spare = pieces.filter { $0.value.state == .shown }.map {
                         (urge($0.key, away($0.key, x, z), pull($0.key, x, z, vx, vz)), $0.key)
@@ -111,9 +138,13 @@ struct Loader {
                 drop.append(f)
                 room -= b
             }
-            if room + Int(layers[k.layer].bytes) > limit { break }
+            if !relief && room + Int(layers[k.layer].bytes) > limit {
+                full = true
+                continue
+            }
             pieces[k] = Piece(state: .making, since: now, wanted: now)
             making += 1
+            if layers[k.layer].patient { distant += 1 }
             room += Int(layers[k.layer].bytes)
             start.append(k)
         }
@@ -149,17 +180,19 @@ struct Loader {
             return ((cz - n)...(cz + n)).contains { j in
                 ((cx - n)...(cx + n)).contains { h in
                     let k = Key(layer: i, x: h, z: j)
-                    return there(i, h, j) && away(k, x, z) < due && pieces[k]?.state != .shown
+                    return there(i, h, j) && away(k, x, z) < due && pieces[k]?.state != .shown && !covered(k)
                 }
             }
         }
     }
-    static func standard(limit: Int = 1_000_000_000, workers: Int = 3, exists: @escaping (Int, Int, Double) -> Bool) -> Loader {
+    /// limit: at 850 MB `town trip` shows 86 % of the full distance most of the time, at 1000 MB and with everything kept for the whole skyline it was 83 %
+    static func standard(limit: Int = 850_000_000, workers: Int = 3, exists: @escaping (Int, Int, Double) -> Bool) -> Loader {
         Loader(
             [
                 Layer(name: "square", size: 256, reach: 1250, due: 600, keep: 1540, ms: 25, bytes: 3e6),
-                Layer(name: "fronts", size: 128, reach: 430, due: 300, keep: 620, after: 0, ms: 60, bytes: 1.5e6),
-                Layer(name: "far", size: 256, reach: 2600, due: 1300, keep: 2900, ms: 8, bytes: 2e5, patient: true)
+                // Modelled fronts are drawn up to 190 m away. Looking ahead asks for them some 120 m sooner, so they stay that much longer
+                Layer(name: "fronts", size: 128, reach: 300, due: 210, keep: 450, after: 0, ms: 60, bytes: 1.5e6),
+                Layer(name: "far", size: 256, reach: 2600, due: 1300, keep: 2900, ms: 8, bytes: 2e5, patient: true, under: 0)
             ], limit: limit, workers: workers, exists: exists)
     }
 }

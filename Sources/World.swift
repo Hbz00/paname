@@ -21,7 +21,8 @@ struct Bld {
 
 final class World {
     var shops: [ShopFloor] = []
-    var models: [Model] = [], chunks: [Geo] = [], details: [Geo] = [], blds: [Bld] = [], bldCells: [[Int]] = [],
+    /// lit: what only light and mirrors know, never drawn itself
+    var models: [Model] = [], chunks: [Geo] = [], lit: [Geo] = [], details: [Geo] = [], blds: [Bld] = [], bldCells: [[Int]] = [],
         bldBounds: [(V3, Float)] = []
     var insts: UnsafeMutableBufferPointer<SInst> = .allocate(capacity: 1), cells: [(V3, Float, [Placed])] = []
     /// a piece of a larger town counts from its own corner. origin: that corner; shift: the corner seen from the drawing origin; first: the instance that moves its fixed geometry there; bound: everything in it
@@ -49,6 +50,8 @@ final class World {
                 lo = simd_min(lo, q.p - q.r)
                 hi = simd_max(hi, q.p + q.r)
             }
+            var a = a
+            a.trim()
             return ((lo + hi) * 0.5, simd_distance(lo, hi) * 0.5, a)
         }
         var h: [Int: [Int]] = [:]

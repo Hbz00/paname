@@ -238,6 +238,17 @@ final class Materials {
     func settle(_ n: Int) {
         autoreleasepool {
             GPU.settle()
+            if Town.source?.wholeSixth == true {
+                func pictures(_ a: GMaterial) -> Set<UInt32> { [a.alb, a.nrm, a.emi] }
+                let here = M.allCases.filter { !M.elsewhere.contains($0) }.reduce(into: Set<UInt32>([0, 1])) {
+                    $0.formUnion(pictures(table[$1.rawValue]))
+                }
+                let idle = M.elsewhere.reduce(into: Set<UInt32>()) { $0.formUnion(pictures(table[$1.rawValue])) }.subtracting(here)
+                for i in table.indices where !idle.isDisjoint(with: pictures(table[i])) {
+                    (table[i].alb, table[i].nrm, table[i].emi) = (0, 1, 0)
+                }
+                for i in idle where i >= UInt32(n) { tex[Int(i)] = tex[0] }
+            }
             let used = Set(table.flatMap { [$0.alb, $0.nrm, $0.emi] }), half = GPU.dev.supportsFamily(.apple8)
             var copies: [(Int, MTLTexture, MTLTexture)] = []
             for i in 2..<max(n, 2) {

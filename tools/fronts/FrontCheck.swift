@@ -119,13 +119,11 @@ enum FrontCheck {
                         if wanted && cached == nil { cached = PlotHouse(h, floor: Double(h.base)) }
                         let plot = cached
                         let look = plan.dressed(HouseLook(h))
+                        let steep = plot.map { TownFront.slope(h, $0, v) } ?? 0
                         let f = TownFront(
                             run: r, v: v, plan: plan, look: look, H: kit, walk: walk, seed: look.seed &+ UInt64(n & 63),
-                            low: plan.feet.min()!,
-                            steep: plot.map { TownFront.slope(h, $0, v) } ?? 0, first: main,
-                            roof: { q in
-                                plot.map { TownFront.roofHeight(q, $0, local) } ?? v.eaves
-                            },
+                            low: plan.feet.min()!, steep: steep, first: main,
+                            loft: plot.map { TownFront.loft(plan, steep, $0, local) } ?? [],
                             entry: .init(tile: 0, house: h.id, run: n, index: 0), inUse: true, lay: lay)
                         if let b = plan.observed {
                             try checkWall(f, b)

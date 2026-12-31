@@ -26,6 +26,12 @@ typealias V4 = SIMD4<Float>
     return t * t * (3 - 2 * t)
 }
 @inline(__always) func damp(_ a: Float, _ b: Float, _ rate: Float, _ dt: Float) -> Float { mix(a, b, 1 - exp(-rate * dt)) }
+extension Array {
+    /// gives back the room it took while it grew, up to half of all it holds. For lists that are finished and stay
+    mutating func trim() {
+        if capacity > count + count / 8 { self = withUnsafeBufferPointer { Array($0) } }
+    }
+}
 func wrapPi(_ a: Float) -> Float {
     var x = a.truncatingRemainder(dividingBy: 2 * .pi)
     if x > .pi { x -= 2 * .pi }

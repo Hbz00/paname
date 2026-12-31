@@ -478,8 +478,19 @@ enum SelfTest {
             }
         }
     }
+    /// Two things that a test has to be given so that its slow pictures are the game's own.
+    /// The game draws on a thread that goes before all others (`gameThread`); the main thread of a test comes even after the makers of the town.
+    /// SpriteKit asks for the main screen at every picture, and with two screens or more macOS asks the window server. The game draws in step with the screen and is answered at once;
+    /// a test draws at any moment and often waits a whole picture, so here it is asked only once
+    private static func drawLikeTheGame() {
+        pthread_set_qos_class_self_np(QOS_CLASS_USER_INTERACTIVE, 0)
+        guard let main = NSScreen.main, let method = class_getClassMethod(NSScreen.self, #selector(getter: NSScreen.main)) else { return }
+        let answer: @convention(block) (AnyObject) -> NSScreen = { _ in main }
+        method_setImplementation(method, imp_implementationWithBlock(answer))
+    }
     static func run(_ a: [String]) {
         guard a.count >= 2 else { stop("expected --test <folder> <scenario>", unknown: true) }
+        drawLikeTheGame()
         let simple = [
             "settings", "layouts", "leaving", "steps", "groups", "lamps", "meters", "arrest", "chase", "looks",
             "heal", "perf", "tour", "fx", "sound", "moods", "heads", "ringroad", "worlds", "export", "precision", "sharp",

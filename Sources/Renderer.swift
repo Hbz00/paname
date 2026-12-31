@@ -684,9 +684,9 @@ final class Renderer {
             ("surfaces and pictures, scans among them", mats.tex.reduce(0) { $0 + $1.allocatedSize }),
             ("shapes of people, vehicles, trees and all repeated parts", sum(arenas)),
             ("ray tracing for those", blasList.reduce(0) { $0 + $1.size }), ("pages of the town", Pages.shared.held),
-            ("ray tracing for the town", pieces.reduce(0) { $0 + $1.chunks.reduce(0) { $0 + ($1.blas?.size ?? 0) } }),
+            ("ray tracing for the town", pieces.reduce(0) { $0 + ($1.chunks + $1.lit).reduce(0) { $0 + ($1.blas?.size ?? 0) } }),
             ("pictures in the making, for this window size", t.values.reduce(0) { $0 + $1.allocatedSize }),
-            ("shadow maps", shadowMap.allocatedSize),
+            ("shadow maps", shadowMap.allocatedSize), ("shadows of what stands still", stillMap.allocatedSize),
             ("bent panels", dentCache.buffer.allocatedSize),
             ("lists written anew for every picture", sum(instB + dynB + dentB + boneB + lightB + gridB + partB + recB + tlasB))
         ]
@@ -2287,13 +2287,15 @@ final class Renderer {
         if traceOn {
             for (wi, w) in all.enumerated() {
                 let e = eye - w.shift
-                if let q = w.bound, simd_distance(q.0, e) - q.1 > 420 { continue }
+                if let q = w.bound, simd_distance(q.0, e) - q.1 > LightPiece.reach { continue }
                 var T = matrix_identity_float4x4
                 T.columns.3 = V4(w.shift, 1)
-                for g in w.chunks {
-                    if let b = g.blas, simd_distance(g.center, e) - g.radius < 420 {
-                        tInst.append((b, T, g, V4(1, 1, 1, 0), 0, 0, 0))
-                        if wi > 0 { pieceBlas.append(b) }
+                for list in [w.chunks, w.lit] {
+                    for g in list {
+                        if let b = g.blas, simd_distance(g.center, e) - g.radius < LightPiece.reach {
+                            tInst.append((b, T, g, V4(1, 1, 1, 0), 0, 0, 0))
+                            if wi > 0 { pieceBlas.append(b) }
+                        }
                     }
                 }
                 for (cc, cr, list) in w.cells where simd_distance(cc, e) - cr < 130 {
@@ -3095,7 +3097,11 @@ final class Renderer {
             spoil(lose)
             finished(p, nil)
         } else {
-            cb.addCompletedHandler { [self] c in finished(p, c) }
+            Tracer.shared.pictureLeaves()
+            cb.addCompletedHandler { [self] c in
+                Tracer.shared.pictureReturns()
+                finished(p, c)
+            }
             if wait {
                 guard GPU.submit(cb).wait(timeout: .now() + 30) == .success else { GPU.stop("picture readback timed out") }
                 door.lock()
@@ -3251,6 +3257,7 @@ final class Renderer {
         proven = nil
         door.unlock()
         GPU.queue = GPU.need(dev.makeCommandQueue())
+        Tracer.shared.startAnew()
         let t0 = CACurrentMediaTime()
         losses = losses.filter { t0 - $0 < 20 } + (mute ? [t0, t0] : [t0])
         let often = losses.count > 3
@@ -3348,12 +3355,13 @@ final class Renderer {
         door.unlock()
         p.sem.signal()
     }
-    /// waits until no picture is on its way through the graphics chip any more, half a second at most
-    func drain() {
+    /// waits until no picture is on its way through the graphics chip any more, half a second at most. False: one still is
+    @discardableResult func drain() -> Bool {
         let s = sem
         var n = 0
         for _ in 0..<2 where s.wait(timeout: .now() + 0.25) == .success { n += 1 }
         for _ in 0..<n { s.signal() }
+        return n == 2
     }
     /// renders off screen and writes a picture; several frames let the temporal filters settle
     func save(_ sc: Scene, time: Float, hud: SKScene?, to path: String, frames: Int, dt: Float = 1 / 60) {

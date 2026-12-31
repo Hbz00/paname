@@ -215,7 +215,7 @@ final class Mesh {
     }
 
     /// upload. `fars` (one per building) are drawn only from a distance but are always visible to ray tracing
-    func geo(fars: [Mesh] = [], _ ranges: inout [Range<Int>], skin: [UInt8]? = nil, lent: Bool = false) -> Geo? {
+    func geo(fars: [Mesh] = [], _ ranges: inout [Range<Int>], skin: [UInt8]? = nil, lent: Bool = false, over: (Geo, Int)? = nil) -> Geo? {
         if v.isEmpty && fars.allSatisfy({ $0.v.isEmpty }) { return nil }
         // counted first, so that everything is written once, straight to where it stays
         func kind(_ t: M, _ far: Bool) -> Int { far ? 1 : (M.cutouts.contains(t) ? 2 : (M.blends.contains(t) ? 3 : 0)) }
@@ -227,7 +227,7 @@ final class Mesh {
             if k > 0 { rs.append(a + n[0]..<n[1] + n[0]) }
         }
         ranges = rs
-        let made = Geo(all.reduce(0) { $0 + $1.v.count }, (n[0], n[1], n[2], n[3]), skin: skin, lent: lent) { p, i in
+        let made = Geo(all.reduce(0) { $0 + $1.v.count }, (n[0], n[1], n[2], n[3]), skin: skin, lent: lent, over: over) { p, i in
             var base = 0, at = [0, n[0], n[0] + n[1], n[0] + n[1] + n[2]], mat: [UInt8] = []
             for (k, m) in all.enumerated() {
                 let N = m.v.count
@@ -264,9 +264,33 @@ final class Mesh {
         }
         return (v.indices.map { Geo.pack(v[$0], Int(mat[$0])) }, o, c, b)
     }
-    func geo(skin: [UInt8]? = nil, lent: Bool = false) -> Geo? {
+    /// the same picture from fewer corners: those that are alike to the last bit become one. For paint, where two in five are
+    func welded() -> Geo? {
+        if v.isEmpty { return nil }
+        var (all, o, c, b) = raw(), known: [SIMD4<UInt64>: UInt32] = [:], to = [UInt32](repeating: 0, count: all.count), kept: [PV] = []
+        known.reserveCapacity(all.count)
+        all.withUnsafeBytes {
+            let bits = $0.bindMemory(to: (UInt64, UInt64, UInt64, UInt64).self)
+            for (i, q) in bits.enumerated() {
+                let k = SIMD4(q.0, q.1, q.2, q.3)
+                if let j = known[k] {
+                    to[i] = j
+                } else {
+                    to[i] = UInt32(kept.count)
+                    known[k] = to[i]
+                    kept.append(all[i])
+                }
+            }
+        }
+        for i in o.indices { o[i] = to[Int(o[i])] }
+        for i in c.indices { c[i] = to[Int(c[i])] }
+        for i in b.indices { b[i] = to[Int(b[i])] }
+        all = []
+        return Geo(kept, o, c, b, lent: true)
+    }
+    func geo(skin: [UInt8]? = nil, lent: Bool = false, over: (Geo, Int)? = nil) -> Geo? {
         var r: [Range<Int>] = []
-        return geo(fars: [], &r, skin: skin, lent: lent)
+        return geo(fars: [], &r, skin: skin, lent: lent, over: over)
     }
     func append(_ m: Mesh, _ t: simd_float4x4 = matrix_identity_float4x4) {
         let base = UInt32(v.count),

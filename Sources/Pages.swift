@@ -5,8 +5,9 @@ import Foundation
 /// whoever holds leases keeps them until no picture on its way uses them any more. A page without parts is returned to the system.
 final class Pages {
     static let shared = Pages()
-    /// from `large` on, a part gets a page of its own, which goes back to the system together with it
-    static let size = 16 << 20, large = 3 << 20
+    /// From `large` on, a part gets a page of its own, which goes back to the system together with it. On a long drive parts that share pages leave holes in them:
+    /// 120 MB when only those over 3 MB had their own, 15 MB like this
+    static let size = 4 << 20, large = 256 << 10
     private final class Page {
         let buf: MTLBuffer
         var holes: [(at: Int, n: Int)]
@@ -113,6 +114,26 @@ final class Tracer {
         defer { lock.unlock() }
         return under
     }
+    // A build beside a picture makes that picture longer, now and then by half. So builds wait in line for the gap after a picture: the first starts when one has come back,
+    // each other when the build before it is done. Without a picture on its way, as after a jump, nothing waits
+    private var line: [MTLCommandBuffer] = [], pictures = 0, going = 0
+    private func hand(_ cb: MTLCommandBuffer) {
+        cb.addCompletedHandler { [self] _ in start { going = max(going - 1, 0) } }
+        start { line.append(cb) }
+    }
+    /// starts the next build if the chip has nothing else to do, or if this is the gap
+    private func start(gap: Bool = false, _ change: () -> Void) {
+        lock.lock()
+        change()
+        let cb = going == 0 && (gap || pictures == 0) && !line.isEmpty ? line.removeFirst() : nil
+        if cb != nil { going += 1 }
+        lock.unlock()
+        cb?.commit()
+    }
+    func pictureLeaves() { start { pictures += 1 } }
+    func pictureReturns() { start(gap: true) { pictures = max(pictures - 1, 0) } }
+    /// the chip was started anew: what was on its way may never come back, and nothing must wait for it
+    func startAnew() { start { (pictures, going) = (0, 0) } }
     private func turn(_ n: Int) {
         lock.lock()
         under += n
@@ -176,8 +197,8 @@ final class Tracer {
                 turn(-1)
                 done(q.error == nil ? small : made)
             }
-            c2.commit()
+            hand(c2)
         }
-        cb.commit()
+        hand(cb)
     }
 }

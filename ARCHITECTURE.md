@@ -36,7 +36,7 @@ Start with [App.swift](Sources/App.swift), [Game.swift](Sources/Game.swift) and 
 | `Math`, `Mesh`, `Craft`, `Simpler` | Vector and polygon helpers, mesh construction, shaped parts and simpler geometry for distance. |
 | `Materials`, `Textures`, `Scans`, `ScanFormat`, `ScanMend` | The surface table, generated textures, optional packed assets, their file format and texture repairs. |
 | `Sky`, `Night`, `Horizon`, `SunLine` | Sky and clouds, lamps, buildings hidden by nearer roofs and potential shadow casters. |
-| `Pages`, `Heap`, `Memory`, `Lost` | GPU storage and ray tracing structures, process memory, load measurements and recovery from lost graphics work. |
+| `Pages`, `Heap`, `Memory`, `Lost` | GPU storage and ray tracing structures, process memory, load measurements and recovery from lost graphics work. `Tracer`, in the same file, builds ray tracing for new pieces in the gap after a picture, since a build beside a picture slows it. |
 
 The arm64 app targets macOS 14 for `CAMetalDisplayLink` and Metal 3.1. It checks for Apple family 7 or later, tier 2 argument
 buffers for the texture IDs and geometry addresses, and `supportsRaytracing`. The intersectors run in compute kernels. Apple
@@ -110,8 +110,23 @@ Town mode starts with `--town`, `PANAME_TOWN=1` or a town build. Follow [Town.sw
 1. `Town` looks for `PANAME_PLAN` or a bundled `town.plan`. If it can open the plan, `TownMend` repairs it. For development without a plan, `TestTown` makes an invented layout and passes it through the same plan format. A missing or unreadable release plan stops loading with an alert.
 2. `PlanFile` defines 256 metre squares. `Flat` works in whole millimetres. `TownGraph` holds the street network and finds routes. Surveyed ground is prepared in `TownLay` so drawing and ground queries can use the same triangles.
 3. `Game.tick` passes position and velocity to `Town.step`. `Loader.step` decides what to start and drop. It looks ahead along the direction of travel and accounts for memory. It has no drawing code or worker threads.
-4. `Town.make` sends work to a queue. `TownTile` defines the base tile, collision ground and closer pieces for fronts and yards. `TownFar` makes a cheaper view. Workers put results in an inbox.
-5. `Town.step` drains the inbox. `show` installs pieces that are still wanted. `letGo` removes old ones. The renderer gets an updated list of worlds. Old pieces stay alive for a few more pictures while the GPU may still read them.
+4. `Town.make` sends work to a queue. `TownTile` defines the base tile, collision ground and closer pieces for fronts, yards, paint and light. `TownFar` makes a cheaper view. Workers put results in an inbox.
+5. `Town.step` drains the inbox. `show` installs pieces that are still wanted. `letGo` removes old ones. The renderer gets an updated list of worlds. Old pieces stay alive for a few more pictures while the GPU may still read them. `arrive` draws nothing until the new place is there, so it lets the old one go first.
+
+Each layer goes as far as it is seen. `reach` is where loading starts, `due` where the piece must be there and `keep` where it goes again, in metres from the nearest point of its square. `keep` lies some 150 m beyond `reach`, because looking ahead asks for pieces up to 120 m early and a car that turns round would otherwise load them twice.
+
+| Layer | What it holds | Seen or used to | Reach, due, keep |
+| --- | --- | --- | --- |
+| square | Ground, roofs, painted fronts, collision, things that stand about | the skyline | 1250, 600, 1540 |
+| fronts | Modelled doors, windows and balconies | 190 m | 300, 210, 450 |
+| far | Plain bodies for squares that are not there. Left out below 480 m, where a square always hides it | the skyline | 2600, 1300, 2900 |
+| yards | Yard walls and what stands before them | 110 m | 180, 120, 330 |
+| paint | Road paint, wear and litter | 240 m | 310, 250, 460 |
+| light | Ray tracing structures of a square | 420 m from the ball round it | 540, 480, 690 |
+
+If you draw something farther away, move its three distances too. When all pieces together exceed the limit in `Loader.standard`, every distance shrinks, but none below `due`. `zsh tools/plan.sh loader` drives through a made-up town and checks for late pieces, gaps in the skyline and pieces made twice.
+
+`Pages` gives every part over 256 KB a buffer of its own, which goes back to the system with it. Roofs and yard walls keep one set of corners for the picture and for light (`Geo(over:)`). `M.elsewhere` lists the surfaces that only the small map has. Their pictures are left out in Paris, and `town memory` fails if a shape there needs one.
 
 The two Paris plans both use layout 1. `PlanFile.wholeSixth` selects the larger survey by world name. `Game.earlierLayouts` lists the older saves it accepts. `Game.Save` decodes unversioned records as version 0 and writes version 1. `Game.place` previews the same choice as `Game.load` without moving files. `Welcome` applies defaults to missing progress fields. `TownMend.outlines` checks the ordered rings used by the numbered corners in `Monument`.
 
@@ -261,10 +276,26 @@ The wrapper requires both a successful exit and a fresh, nonempty JPEG.
 | [TownTurns](Sources/TownTurns.swift) | Builds the street collision index from the survey. `town turns` checks the cached lanes and curves at half-metre intervals without pictures. |
 | Town checks and traffic traces | `TownTest`, `TownCheck`, `TownPlay`, `TownHunt`, `TownFaults`, `TownPlaces`, `TownTrace` |
 | Image faults and shadows | `GlitchTest`, `GlitchFilm`, `GlitchPlay`, `GlitchSweep`, `GlitchTwins`, `SunCheck` |
-| Memory on the road | Needs 8 GB, 16 GB recommended; a fast drive takes about 5 GB. `town trip` in `TownPlay` drives through the whole district and reports the highest reading, 4,886 MB on an M3 Pro. `town churn` jumps between sites. `town memory` in `TownCheck` measures one view. Loading the whole district at once is a separate experiment. |
+| Memory on the road | Needs 8 GB, 16 GB recommended; a fast drive takes about 5 GB. `town trip` in `TownPlay` drives through the whole district in real time. It says when memory rises, the highest reading, what is left once the car has stopped and what a jump back takes. Version 0.1.22 reached 4,886 MB on an M3 Pro. `town churn` jumps between sites. `town memory` in `TownCheck` measures one view. Loading the whole district at once is a separate experiment. See [Reading the memory](#reading-the-memory). |
 | Timing, memory and graphics recovery | `Measure`, `FastTest`, `PaceTest`, `MemoryTest`, `ScalerTest`, `LostTest`. `TownHeavy` (`town heavy`) looks for the crossings with most to draw. |
 | Filming the game | `TownTrailer` (`town trailer:<file>`) writes pictures and sound of the shots listed in a text file. |
 | Audio | `SoundTest` and `SoundLab` (`--sound .out/sound`), `StreetSound` (`--test .out/street street` or `PANAME_SOUNDS=off .out/Small.app/Contents/MacOS/Paname --test .out/radio sound` for the radio on the small map), [offline tests](tools/sound) for mixing, scenes, packs and tables. |
+
+### Reading the memory
+
+Compare two builds by the game's own memory, on the same Mac, one run after the other. The full reading also holds what the graphics driver keeps while pictures are drawn, and that moves by itself.
+
+- Any program that traces rays pays a fixed part, however small it is: 860 MB on an M4 Max. It goes a few seconds after the last picture. No setting of the pipelines changes it.
+- The driver also keeps room for the corners in view. That part only grows, so one busy picture raises it for the rest of the run. The chestnuts on Place Dauphine do it on the way from Pont Neuf to Place Saint-Michel. Passers-by and traffic shift it by up to 400 MB between two runs of the same program.
+- The town itself stays level on a drive, since `Loader` holds it to its limit.
+
+`footprint -v -p <pid>` lists the blocks from outside. The driver's own are 8 MB and 128 KB each.
+
+### Reading slow pictures
+
+`town drive` gives two figures for a picture: the time by the clock, and the processor's own work. What the clock shows beyond the work is waiting, for the chip, for macOS or for other programs. Close those before measuring, and mind that macOS searches the photo library on the same chip at night. Run two builds in turns, at least twice each: the number of slow pictures changes from run to run.
+
+`SelfTest.drawLikeTheGame` gives a test the priority of the game's drawing thread, and lets SpriteKit ask for the main screen only once. Without it the makers of the town go before the drawing, and a Mac with two screens waits for the window server.
 
 ### Scenario exit checks
 

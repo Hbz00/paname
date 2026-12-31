@@ -96,7 +96,7 @@ struct StreetPlates {
                     TownFront(
                         run: plan.run, v: levels, plan: plan, look: plan.dressed(look), H: houses, walk: walk,
                         seed: look.seed &+ UInt64(n & 63),
-                        low: min(plan.feet.min()!, Float(low) / 100), steep: 0, first: main, roof: { _ in 0 },
+                        low: min(plan.feet.min()!, Float(low) / 100), steep: 0, first: main, loft: [],
                         entry: Key(tile: key, house: h.id, run: n, index: 0), inUse: (h.more?.flags ?? 0) & PlanMore.closed == 0, lay: lay))
             }
         }

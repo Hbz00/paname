@@ -3,7 +3,14 @@ import simd
 /// Walls that never were meant to be looked at: the backs of houses round their yards, and bare sides that stand over a lower neighbour. Old render in patches, soot, flues, pipes and a few small windows where somebody needed one.
 /// From afar such a wall is a flat sheet in the square it stands in; near by this lies over it, a finger's breadth in front, together with the fronts of the quarter.
 struct SideWall {
-    var look: HouseLook, a: V2, b: V2, o: V2, y0: Float, up: Float, eaves: Float, ya: Float, yb: Float, yard: Bool, seen = false,
+    /// what all walls of a house share
+    final class House {
+        let look: HouseLook
+        init(_ l: HouseLook) { look = l }
+    }
+    let house: House
+    var look: HouseLook { house.look }
+    var a: V2, b: V2, o: V2, y0: Float, up: Float, eaves: Float, ya: Float, yb: Float, yard: Bool, seen = false,
         stacks: [HouseLook.Stack] = [], room: Float = 0  // room: how many metres of free ground lie before it
     func build(_ m: Mesh, _ e: Mesh) {
         let a = a + o * 0.012, b = b + o * 0.012

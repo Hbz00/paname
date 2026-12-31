@@ -560,15 +560,15 @@ enum PlanTest {
     static func loader() {
         func drive(
             _ name: String, slow: Double, limit: Int = 1_000_000_000, bytes: [Double] = [3.2e6, 1.6e6, 0.3e6],
-            cost: [Double] = [30, 65, 5], _ path: (Double) -> (Double, Double, Double, Double), _ secs: Double
-        ) -> (late: Int, first: Double, most: Int, drops: Int, made: Int, step: Double) {
+            cost: [Double] = [30, 65, 5], lag: Double = 1, _ path: (Double) -> (Double, Double, Double, Double), _ secs: Double
+        ) -> (late: Int, first: Double, most: Int, again: Int, gaps: Int, step: Double) {
             var l = Loader.standard(limit: limit) { x, z, s in x >= 0 && z >= 0 && Double(x) * s < 6400 && Double(z) * s < 6400 }
             l.beyond = { i, x, z in
                 let n = [2, 1, 11][i], m = i == 1 ? 50 : 25
                 return (x < 0 || z < 0 || x >= m || z >= m) && x >= -n && z >= -n && x < m + n && z < m + n
             }
             var jobs: [(Double, Loader.Key, Double)] = [], t = 0.0, late = 0, first = -1.0, most = 0, d = Dice(1), step = 0.0,
-                ready: [Loader.Key] = []
+                ready: [Loader.Key] = [], times: [Loader.Key: Int] = [:], gaps = 0
             while t < secs {
                 let (x, z, vx, vz) = path(t)
                 if first < 0 && l.ready(x, z) { first = t }
@@ -583,23 +583,40 @@ enum PlanTest {
                 }
                 var r: (start: [Loader.Key], drop: [Loader.Key]) = ([], [])
                 let c0 = clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID)
-                r = l.step(x, z, vx, vz, now: t)
+                r = l.step(x, z, vx, vz, now: t, blind: first < 0)
                 // its own time only: other programs on this Mac must not count
                 step = max(step, Double(clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID) - c0) / 1e6)
                 for k in r.start {
-                    let c = cost[k.layer] * slow * d.r(0.6, 1.8)
+                    if first >= 0 { times[k, default: 0] += 1 }
+                    let c = cost[k.layer] * slow * d.r(0.6, 1.8) * (k.layer == 2 && t > 20 ? lag : 1)
                     jobs.append((t + c / 1000, k, c))
                 }
                 ready.removeAll { r.drop.contains($0) }
                 if first >= 0 { late += l.lateNow.filter { l.away($0, x, z) < 250 }.count }
                 most = max(most, l.bytes)
+                // a little inside of where the skyline is due, every square is there from close by or from afar
+                if first >= 0 && Int(t * 60) % 6 == 0 {
+                    let n = Int(l.layers[2].due / 256) + 1, i = Int(x / 256), j = Int(z / 256)
+                    for q in (j - n)...(j + n) {
+                        for p in (i - n)...(i + n) {
+                            let near = Loader.Key(layer: 0, x: p, z: q), far = Loader.Key(layer: 2, x: p, z: q)
+                            if l.there(2, p, q) && l.away(far, x, z) < l.layers[2].due - 50 && l.pieces[near]?.state != .shown
+                                && l.pieces[far]?.state != .shown
+                            {
+                                gaps += 1
+                            }
+                        }
+                    }
+                }
                 t += 1.0 / 60
             }
+            let again = times.values.filter { $0 > 1 }.count
             print(
                 String(
-                    format: "   %@: all there after %.1f s, %d pieces made, %d let go, at most %.0f MB, %.2f ms a step at worst, %d late",
-                    name, first, l.made, l.dropped, Double(most) / 1e6, step, late))
-            return (late, first, most, l.dropped, l.made, step)
+                    format:
+                        "   %@: all there after %.1f s, %d pieces made, %d of them again, %d let go, at most %.0f MB, %.2f ms a step at worst, %d late, %d gaps",
+                    name, first, l.made, again, l.dropped, Double(most) / 1e6, step, late, gaps))
+            return (late, first, most, again, gaps, step)
         }
         func line(_ v: Double) -> (Double) -> (Double, Double, Double, Double) {
             { t in
@@ -622,10 +639,27 @@ enum PlanTest {
                 let u = sin(t * 0.8) * 30
                 return (2560 + u, 2560 + u, 24 * cos(t * 0.8), 24 * cos(t * 0.8))
             }, 120)
-        check(c.late == 0 && c.drops == 0, "nothing made twice at a border")
+        check(c.late == 0 && c.again == 0, "nothing made twice at a border")
+        // beyond the wall there are far squares with no near one that could ever hide them
+        let corner = drive("arriving in a corner of the town", slow: 1, { _ in (20, 20, 0, 0) }, 6)
+        check(corner.first > 0 && corner.gaps == 0, "everything gets there at the edge of the town as well")
         let e = drive("heavy pieces, 600 MB allowed", slow: 2, limit: 600_000_000, bytes: [7e6, 5e6, 0.3e6], line(55.6), 105)
         check(e.most < 620_000_000 && e.late == 0, "stays inside its memory: \(e.most / 1_000_000) MB of 600, \(e.late) late")
-        check(max(a.step, b.step, c.step, e.step) < 3, "deciding is quick")
+        // from the twentieth second on, what lies behind a square takes half a second to come back, as on a Mac that is busy
+        let tight = drive(
+            "there and back, 400 MB allowed, slow skyline", slow: 4, limit: 400_000_000, lag: 25,
+            { t in
+                let g = max(0, t - 8) * 0.037
+                return (3200 + sin(g) * 1500, 3200, t > 8 ? 55.5 * cos(g) : 0, 0)
+            }, 188)
+        check(
+            [a, b, c, e, tight].allSatisfy { $0.gaps == 0 }, "no gap in the skyline: \([a, b, c, e, tight].map(\.gaps))")
+        check(tight.most < 420_000_000 && tight.late == 0, "nor anything late when memory is short: \(tight.most / 1_000_000) MB of 400")
+        // pushed along without a speed, so nothing looks ahead; memory so short that every distance is down to what is due
+        let pushed = drive(
+            "pushed at 100 km/h, 300 MB allowed", slow: 1, limit: 300_000_000, { t in (300 + max(0, t - 8) * 28, 3000, 0, 0) }, 100)
+        check(pushed.late == 0, "a piece is asked for before it is due, however short memory is: \(pushed.late) late")
+        check(max(a.step, b.step, c.step, e.step, tight.step, pushed.step) < 3, "deciding is quick")
     }
 
     /// the scenery beyond the wall: every square there comes from the town, lies on ground that goes on from the border, and is laid out without faults; nobody gets out

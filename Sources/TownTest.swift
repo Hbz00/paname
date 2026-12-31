@@ -41,7 +41,9 @@ extension SelfTest {
         }
 
         struct Drive {
-            var work: [Double] = [], step: [Double] = [], draw: [Double] = [], gpu: [Double] = [], causes: [String: (Int, Double)] = [:],
+            // busy: what the processor really did for a picture; `work` is by the clock and grows when other programs want the computer
+            var work: [Double] = [], busy: [Double] = [], step: [Double] = [], draw: [Double] = [], gpu: [Double] = [],
+                causes: [String: (Int, Double)] = [:],
                 notes: [String] = [], mem0 = 0.0, mem1 = 0.0, metres: Float = 0
             func over(_ ms: Double) -> Int { zip(work, gpu).filter { max($0, $1) > ms }.count }
         }
@@ -127,12 +129,14 @@ extension SelfTest {
                 g.yaw += wrapPi(headingOf(dir) - g.yaw) * 0.12
                 g.sinceMouse = 9
                 g.slowest = ""
+                let cpu = clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID)
                 let a = CACurrentMediaTime()
                 g.tick(1 / 60)
                 me.pos = p
                 let b = CACurrentMediaTime()
                 r.render(g.scene, time: g.time, dt: 1 / 60, hud: g.hud, target: tx, wait: false)
                 let c = CACurrentMediaTime()
+                o.busy.append(Double(clock_gettime_nsec_np(CLOCK_THREAD_CPUTIME_ID) - cpu) / 1e6)
                 clock += 1.0 / 60
                 o.step.append((b - a) * 1000)
                 o.draw.append((c - b) * 1000)
@@ -193,6 +197,11 @@ extension SelfTest {
                     "   game step: middle %.1f, 99%% %.1f, longest %.1f ms; preparing: middle %.1f, 99%% %.1f, longest %.1f ms; chip: middle %.1f, 99%% %.1f, longest %.1f ms",
                 q(o.step, 0.5), q(o.step, 0.99), o.step.max() ?? 0, q(o.draw, 0.5), q(o.draw, 0.99), o.draw.max() ?? 0, q(o.gpu, 0.5),
                 q(o.gpu, 0.99), o.gpu.max() ?? 0))
+        log(
+            String(
+                format:
+                    "   the processor's own work for a picture: middle %.1f, 99%% %.1f, longest %.1f ms; what the clock shows beyond that is waiting",
+                q(o.busy, 0.5), q(o.busy, 0.99), o.busy.max() ?? 0))
         if own {
             log(
                 "   sharpness the game chose, pictures at each step: "

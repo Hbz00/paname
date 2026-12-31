@@ -17,6 +17,9 @@ enum M: Int, CaseIterable {
     case clipped, gravel, palmate, chestnutBark
     case paleBrick  // cream coloured brick: red brick painted pale would turn its mortar green
     static let count = Town.wanted ? (TownGarden.available ? M.allCases.count : M.clipped.rawValue) : M.bars.rawValue
+    /// What only the small map has: its own pavements and quays, and the goods of shops one can walk into. Paris leaves their pictures out.
+    /// Whoever brings one of them to Paris takes it off this list; `town memory` tells if it was forgotten
+    static let elsewhere: Set<M> = [.pave, .sidewalk, .quay, .wares, .prints, .crust, .food]
     /// what measured walls are made of
     static let masonry = Set([M.plain, .ashlar, .plaster, .brick, .paleBrick].map(\.rawValue))
     static let cutouts: Set<M> = [.leaf, .rail, .stain, .stencil, .foliage, .blade, .bars, .clipped, .palmate],
@@ -271,7 +274,7 @@ final class Geo {
             }
             if b < 34 { least[b] = min(least[b], simd_dot(dir[t], mean[b])) }
         }
-        return (0..<35).compactMap { k in
+        var out: [Side] = (0..<35).compactMap { k in
             let a = from[k], b = from[k + 1]
             if a == b { return nil }
             let q = r.lowerBound + a * 3..<r.lowerBound + b * 3
@@ -280,6 +283,8 @@ final class Geo {
                 r: q, axis: mean[k], sin: max(1 - least[k] * least[k], 0).squareRoot() + 0.002, cos: least[k], low: low[k], lo: box[k].0,
                 hi: box[k].1)
         }
+        out.trim()
+        return out
     }
     var tris: Int { (opaque.count + cut.count + blend.count) / 3 }
     private(set) var short = false  // its corners are few enough to be numbered with two bytes instead of four
@@ -503,10 +508,15 @@ final class Geo {
         }
     }
     private var lease: (Lease, Lease)?
-    /// `n` corners and the four index lists (solid, far faces, cut-outs, see-through), written by `fill` straight into the store
+    /// the piece whose corners these are, when it only has triangles of its own
+    private var owner: Geo?
+    /// what it takes in the pages of the town, without corners that belong to another
+    var bytes: Int { (owner == nil ? vn * 32 : 0) + (opaque.count + extra.count + cut.count + blend.count) * step }
+    /// `n` corners and the four index lists (solid, far faces, cut-outs, see-through), written by `fill` straight into the store.
+    /// over: the same corners lie in that lent piece already, from this one on, and are shared with it
     init(
         _ n: Int, _ c: (o: Int, e: Int, c: Int, b: Int), skin sk: [UInt8]? = nil, apart: Bool = false, lent: Bool = false,
-        _ fill: (UnsafeMutablePointer<PV>, Indices) -> Void
+        over: (Geo, Int)? = nil, _ fill: (UnsafeMutablePointer<PV>, Indices) -> Void
     ) {
         gid = lent ? 0 : Geo.nextID()
         version = gid
@@ -514,10 +524,17 @@ final class Geo {
         short = n < 65535
         let t = c.o + c.e + c.c + c.b
         if lent {
-            let a = Pages.shared.take(n * 32), b = Pages.shared.take(max(t * (short ? 2 : 4), 4))
-            lease = (a, b)
-            (vb, vo) = (a.buf, a.at)
+            let b = Pages.shared.take(max(t * (short ? 2 : 4), 4))
             (ib, io) = (b.buf, b.at)
+            if let (g, first) = over {
+                owner = g
+                lease = (b, b)
+                (vb, vo) = (g.vb, g.vo + first * 32)
+            } else {
+                let a = Pages.shared.take(n * 32)
+                lease = (a, b)
+                (vb, vo) = (a.buf, a.at)
+            }
         } else {
             let room = apart ? GPU.alone : GPU.room
             (vb, vo) = room(n * 32)

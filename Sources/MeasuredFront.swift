@@ -216,6 +216,10 @@ extension TownFront {
     }
 }
 extension TownFront {
+    /// How high the roof is over every axis of windows, a step behind the wall: all that dormers need to know, so that no front keeps the roof of its house
+    static func loft(_ plan: FrontPlan, _ steep: Int, _ b: PlotHouse, _ L: (MM) -> V2) -> [Float] {
+        steep == 0 ? [] : plan.axes.map { roofHeight(plan.run.at($0, steep == 1 ? -1.2 : -2.2), b, L) }
+    }
     static func roofHeight(_ p: V2, _ b: PlotHouse, _ L: (MM) -> V2) -> Float {
         var y = Float(b.eaves) / 100
         for q in b.roof {

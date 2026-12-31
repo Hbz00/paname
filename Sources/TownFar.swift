@@ -467,7 +467,7 @@ final class FarPiece {
             g.casts = 0
             world.chunks = [g]
             world.bound = (g.center, g.radius)
-            bytes = g.vn * 32 + g.blend.upperBound * g.step
+            bytes = g.bytes
         }
     }
     /// asphalt from afar

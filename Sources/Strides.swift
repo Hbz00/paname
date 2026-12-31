@@ -156,7 +156,7 @@ final class Strides {
             lock.lock()
             defer { lock.unlock() }
             var n = 0
-            for c in cache.values { n += c.rot.count + c.keys.count + c.root.count }
+            for c in cache.values { n += c.keys.count + c.root.count }
             return (cache.count, Double(n * 16) / 1e6)
         }
         /// The performer looked at the floor and the fit rounded the upper back: standing at ease the head was 18 degrees down. Everything sits up by the same angles, so that the ways of walking differ as much as before. Degrees forward for lower back, chest, neck and head, female then male.

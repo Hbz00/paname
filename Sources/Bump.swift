@@ -153,6 +153,19 @@ final class Nearby {
             default: add([c.a, c.b], c.r)
             }
         }
+        /// nothing more will be added
+        func pack() {
+            shapes.trim()
+            pts.trim()
+            out.trim()
+            seen.trim()
+            span.trim()
+            cells = cells.mapValues {
+                var l = $0
+                l.trim()
+                return l
+            }
+        }
         /// calls `f` with every shape within R of p, each once
         @inline(__always) func near(_ p: V2, _ R: Float, _ f: (Int, Shape) -> Void) {
             look &+= 1
@@ -508,6 +521,7 @@ final class Nearby {
                         S.span.append(V2(h - 0.2, h + 1.15))
                     }
                 }
+                S.pack()
                 return S
             }
         }

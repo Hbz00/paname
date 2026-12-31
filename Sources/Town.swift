@@ -47,7 +47,8 @@ final class Town {
     // heights of the whole town, one number every 16 m
     private var heights: [Float] = [], hx = 0, hz = 0, hn = 0, hm = 0
     private(set) var loader: Loader, tiles: [Int: TilePiece] = [:]
-    private var fronts: [Loader.Key: FrontPiece] = [:], yards: [Loader.Key: YardPiece] = [:], fars: [Int: FarPiece] = [:]
+    private var fronts: [Loader.Key: FrontPiece] = [:], yards: [Loader.Key: YardPiece] = [:], fars: [Int: FarPiece] = [:],
+        paints: [Loader.Key: PaintPiece] = [:], lights: [Loader.Key: LightPiece] = [:]
     private let pool = DispatchQueue(label: "town", qos: .userInitiated, attributes: .concurrent), lock = NSLock()
     private var inbox: [(key: Loader.Key, piece: AnyObject, ms: Double, bytes: Int)] = [], grave: [(Int, AnyObject)] = [], picture = 0,
         changed = false, first = 0
@@ -84,7 +85,13 @@ final class Town {
             let k = Int(size / s)
             return index[PlanFile.key(Int((Double(x) / Double(k)).rounded(.down)), Int((Double(z) / Double(k)).rounded(.down)))] != nil
         }
-        loader.layers.append(.init(name: "yards", size: 128, reach: 230, due: 150, keep: 310, after: 0, ms: 10, bytes: 5e5))
+        // Numbered as in `YardPiece`, `PaintPiece` and `LightPiece`. Each is due a little beyond where it is last seen: yards 110 m, paint 240 m,
+        // and rays reach 420 m, but a tile counts for them by the ball round it, which stands out some 57 m
+        loader.layers += [
+            .init(name: "yards", size: 128, reach: 180, due: 120, keep: 330, after: 0, ms: 10, bytes: 5e5),
+            .init(name: "paint", size: 256, reach: 310, due: 250, keep: 460, after: 0, ms: 15, bytes: 1.5e6),
+            .init(name: "light", size: 256, reach: 540, due: 480, keep: 690, after: 0, ms: 5, bytes: 1.7e6)
+        ]
         let at = file.places
         hx = at.map(\.0).min()! * 16
         hz = at.map(\.1).min()! * 16
@@ -778,6 +785,19 @@ final class Town {
         )
     }
 
+    /// what a square of a real town must know beyond itself
+    private func hints(_ x: Int, _ z: Int) -> TownHints? {
+        if rim == nil { return nil }
+        return TownHints(
+            way: { [graph] q in
+                graph.nearest(q, reach: 1).map {
+                    let e = graph.edges[$0.0]
+                    return norm(graph.p[Int(e.b)] - graph.p[Int(e.a)])
+                }
+            }, skip: skip, stops: stops, look: look, bays: bays[PlanFile.key(x, z)] ?? [], paved: paved, bank: bank,
+            extended: rim?.outline != nil)
+    }
+
     // MARK: loading
     private func make(_ k: Loader.Key) {
         let t0 = CACurrentMediaTime()
@@ -796,18 +816,7 @@ final class Town {
                     let from = (k.x - Int(off.x / 256), k.z - Int(off.y / 256))
                     let p = TilePiece(
                         t, kit!, posts: extra, lanes: self.lanes(from.0, from.1), lay: self.lays[PlanFile.key(k.x, k.z)],
-                        bridges: self.bridges, wall: self.edge.sides(k.x, k.z),
-                        hints: self.rim == nil
-                            ? nil
-                            : TownHints(
-                                way: { q in
-                                    g.nearest(q, reach: 1).map {
-                                        let e = g.edges[$0.0]
-                                        return norm(g.p[Int(e.b)] - g.p[Int(e.a)])
-                                    }
-                                }, skip: self.skip, stops: self.stops, look: self.look, bays: self.bays[PlanFile.key(k.x, k.z)] ?? [],
-                                paved: self.paved, bank: self.bank,
-                                extended: self.rim?.outline != nil)
+                        bridges: self.bridges, wall: self.edge.sides(k.x, k.z), hints: self.hints(k.x, k.z)
                     ) { q in
                         guard let n = g.nearest(q - off, reach: 2) else { return (0, 2) }
                         let e = g.edges[n.0]
@@ -818,17 +827,7 @@ final class Town {
                         p.bytes += p.paths!.bytes
                     }
                     p.solids = Solids.rise(p.world, ground: p.ground)()
-                    let solid = p.world.chunks.filter { !$0.opaque.isEmpty || !$0.extra.isEmpty }
-                    if solid.isEmpty { return hand(p, p.bytes) }
-                    Tracer.shared.build(solid) { b in
-                        if let b = b {
-                            for (g, s) in zip(solid, b) {
-                                p.traced.append((g, s))
-                                p.bytes += s.size
-                            }
-                        }
-                        hand(p, p.bytes)
-                    }
+                    hand(p, p.bytes)
                 }
             }
         case 1:
@@ -853,6 +852,28 @@ final class Town {
                     hand(p, p.bytes)
                 }
             }
+        case PaintPiece.layer:
+            guard let t = tiles[PlanFile.key(k.x, k.z)] else { return hand(self, 0) }
+            pool.async { [kit] in
+                autoreleasepool {
+                    guard let (plan, off) = self.land(k.x, k.z) else { return hand(self, 0) }
+                    let p = PaintPiece(
+                        plan, t, kit!, lanes: self.lanes(k.x - Int(off.x / 256), k.z - Int(off.y / 256)), bridges: self.bridges,
+                        hints: self.hints(k.x, k.z))
+                    hand(p, p.bytes)
+                }
+            }
+        case LightPiece.layer:
+            guard let t = tiles[PlanFile.key(k.x, k.z)], !t.solid.isEmpty else { return hand(self, 0) }
+            pool.async {
+                autoreleasepool {
+                    Tracer.shared.build(t.solid) { built in
+                        let p = LightPiece(built ?? [])
+                        // the chip has read the corners only now: until then the square must not give them back
+                        withExtendedLifetime(t) { hand(p, p.bytes) }
+                    }
+                }
+            }
         default:
             pool.async {
                 autoreleasepool {
@@ -867,8 +888,6 @@ final class Town {
         swapped += 1
         if k.layer < 2 { revision += 1 }
         if let t = p as? TilePiece {
-            for (g, s) in t.traced { g.blas = s }
-            t.traced = []
             tiles[PlanFile.key(k.x, k.z)] = t
             changed = true
             sag.3 += 1
@@ -892,6 +911,13 @@ final class Town {
         } else if let y = p as? YardPiece, let t = tiles[PlanFile.key(y.tile.0, y.tile.1)] {
             yards[k] = y
             t.world.details += y.detail
+        } else if let p = p as? PaintPiece, let t = tiles[PlanFile.key(k.x, k.z)] {
+            paints[k] = p
+            t.world.details.insert(contentsOf: p.detail, at: 0)
+        } else if let l = p as? LightPiece, let t = tiles[PlanFile.key(k.x, k.z)] {
+            lights[k] = l
+            // a square that was made again in the meantime has the same shapes in the same order
+            for (g, s) in zip(t.solid, l.built) { g.blas = s }
         } else if let f = p as? FarPiece {
             fars[PlanFile.key(k.x, k.z)] = f
             changed = true
@@ -913,6 +939,13 @@ final class Town {
                         grave.append((Int(renderer?.frame ?? 0), p))
                         loader.lost(y)
                     }
+                }
+                for layer in [PaintPiece.layer, LightPiece.layer] {
+                    let q = Loader.Key(layer: layer, x: k.x, z: k.z)
+                    if let p: AnyObject = paints.removeValue(forKey: q) ?? lights.removeValue(forKey: q) {
+                        grave.append((Int(renderer?.frame ?? 0), p))
+                    }
+                    loader.lost(q)
                 }
                 grave.append((Int(renderer?.frame ?? 0), t))
                 changed = true
@@ -940,6 +973,17 @@ final class Town {
                 }
                 grave.append((Int(renderer?.frame ?? 0), p))
             }
+        } else if k.layer == PaintPiece.layer {
+            if let p = paints.removeValue(forKey: k) {
+                let removed = Set(p.detail.map(ObjectIdentifier.init))
+                tiles[PlanFile.key(k.x, k.z)]?.world.details.removeAll { removed.contains(ObjectIdentifier($0)) }
+                grave.append((Int(renderer?.frame ?? 0), p))
+            }
+        } else if k.layer == LightPiece.layer {
+            if let p = lights.removeValue(forKey: k) {
+                for g in tiles[PlanFile.key(k.x, k.z)]?.solid ?? [] { g.blas = nil }
+                grave.append((Int(renderer?.frame ?? 0), p))
+            }
         } else if let f = fars.removeValue(forKey: PlanFile.key(k.x, k.z)) {
             grave.append((Int(renderer?.frame ?? 0), f))
             changed = true
@@ -958,6 +1002,14 @@ final class Town {
         }
     }
     private var lastDrawn = -1, drawnAt = 0.0
+    /// the chip has finished every picture, and no other one begins before `arrive` is done
+    private var idle = false
+    private func bury() {
+        let old = grave
+        grave = []
+        // Large meshes may own thousands of allocations.
+        pool.async { withExtendedLifetime(old) {} }
+    }
     /// once a picture. Shows at most a few finished pieces and asks for new ones; never waits for anything
     func step(_ p: V2, _ v: V2, all: Bool = false) {
         let t0 = CACurrentMediaTime()
@@ -968,7 +1020,7 @@ final class Town {
             drawnAt = t0
         }
         // no picture for five seconds, as when the window is hidden: the chip has long finished, and waiting would only fill the memory
-        let still = t0 - drawnAt > 5
+        let still = t0 - drawnAt > 5 || idle
         // counted in pictures really drawn: the chip may still be reading what was dropped; after a jump a few at a time
         while let g = grave.first, drawn - g.0 > 4 || still {
             grave.removeFirst()
@@ -995,7 +1047,7 @@ final class Town {
         let t1 = CACurrentMediaTime()
         slowestSwap = max(slowestSwap, (t1 - t0) * 1000)
         if all || picture % 3 == 0 {
-            let (start, drop) = loader.step(Double(p.x), Double(p.y), Double(v.x), Double(v.y), now: t0)
+            let (start, drop) = loader.step(Double(p.x), Double(p.y), Double(v.x), Double(v.y), now: t0, blind: all)
             for k in drop { letGo(k) }
             for k in start { make(k) }
             if !all {
@@ -1050,9 +1102,17 @@ final class Town {
     @discardableResult func arrive(_ p: V2, whole: Bool = false, share: Double = 1) -> Double {
         let t0 = CACurrentMediaTime()
         loader.workers = 8
-        defer { loader.workers = 3 }
+        defer {
+            loader.workers = 3
+            idle = false
+        }
         while CACurrentMediaTime() - t0 < 60 {
             step(p, V2(0, 0), all: true)
+            // Nothing is drawn until the new place is there. What was let go need not wait for more pictures, only for the last ones
+            if !idle && !grave.isEmpty && renderer?.drain() != false {
+                idle = true
+                bury()
+            }
             if loader.ready(Double(p.x), Double(p.y), share: share) && (!whole || loader.making == 0) { break }
             usleep(1500)
         }
@@ -1068,12 +1128,15 @@ final class Town {
         squareMS = []
         frontMS = []
     }
+    /// how much of the full distance the town is shown to: less when memory runs short
+    var view: Double { loader.squeeze }
+    /// bytes of the ray tracing structures of all squares that are there
+    var tracing: Double { Double(lights.values.reduce(0) { $0 + $1.bytes }) }
     var summary: String {
         let g = tiles.values.reduce(0) { $0 + $1.bytes }
         return String(
             format: "%d squares (%.0f MB), %d fronts, %d yards, %d far squares; pages %.0f MB held, %.0f MB used, tracing %.0f MB",
             tiles.count, Double(g) / 1e6, fronts.count, yards.count, fars.count, Double(Pages.shared.held) / 1e6,
-            Double(Pages.shared.used) / 1e6,
-            Double(tiles.values.reduce(0) { $0 + $1.world.chunks.reduce(0) { $0 + ($1.blas?.size ?? 0) } }) / 1e6)
+            Double(Pages.shared.used) / 1e6, tracing / 1e6)
     }
 }

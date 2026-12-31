@@ -327,7 +327,7 @@ extension SelfTest {
                     let again = TownFront(
                         run: plan.run, v: v, plan: plan, look: plan.dressed(look), H: kit, walk: walk, seed: look.seed &+ UInt64(n & 63),
                         low: min(plan.feet.min()!, Float(low) / 100), steep: f.steep,
-                        first: first, roof: f.roof, entry: id, inUse: (h.more?.flags ?? 0) & PlanMore.closed == 0, lay: lay)
+                        first: first, loft: f.loft, entry: id, inUse: (h.more?.flags ?? 0) & PlanMore.closed == 0, lay: lay)
                     var s = TownFront.Parts()
                     again.built(K, Mesh(), Mesh(), &s)
                     if !reloaded.insert(id).inserted || again.fittings(s.lamps) != seen[id] { changed += 1 }

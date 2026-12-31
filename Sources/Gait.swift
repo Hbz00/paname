@@ -385,13 +385,13 @@ final class Gait {
         lands = ways.map { w in Gait.ahead(g, w.clip, (0..<2 * w.laps).map { ($0 % 2, w.at(w.down.x + Float($0) / 2) * w.clip.length) }) }
     }
     private static func ahead(_ g: Rig, _ c: Clip, _ at: [(Int, Float)]) -> [Float] {
-        let n = c.bones.count, ix = Dictionary(c.bones.enumerated().map { ($1, $0) }, uniquingKeysWith: { a, _ in a }),
+        let ix = Dictionary(c.bones.enumerated().map { ($1, $0) }, uniquingKeysWith: { a, _ in a }),
             feet = ["L", "R"].map { g.index("Bip01 \($0) Foot") ?? 0 }
         func z(_ foot: Int, _ f: Int) -> Float {
             var i = foot, p = g.t[i]
             while g.parent[i] >= 0 {
                 i = g.parent[i]
-                let q = ix[g.bones[i].name].map { c.rot[f * n + $0] } ?? g.r[i]
+                let q = ix[g.bones[i].name].map { c.turn(f, $0) } ?? g.r[i]
                 p = q.act(p)
                 if g.parent[i] >= 0 { p += g.t[i] }
             }

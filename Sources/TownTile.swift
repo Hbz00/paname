@@ -2,6 +2,29 @@ import Metal
 import simd
 import Foundation
 
+/// Short lists of numbers for the cells of a grid. While they grow every cell has its own; `pack` lays them end to end, since a town of them is two hundred thousand small blocks.
+struct CellLists {
+    private var open: [[Int32]], from: [Int32] = [], all: [Int32] = []
+    init(_ n: Int) { open = Array(repeating: [], count: n) }
+    mutating func add(_ i: Int32, to c: Int) {
+        if open.isEmpty { open = (0..<from.count - 1).map { Array(self[$0]) } }
+        open[c].append(i)
+    }
+    mutating func pack() {
+        if open.isEmpty { return }
+        from = [0]
+        from.reserveCapacity(open.count + 1)
+        all = []
+        all.reserveCapacity(open.reduce(0) { $0 + $1.count })
+        for l in open {
+            all += l
+            from.append(Int32(all.count))
+        }
+        open = []
+    }
+    @inline(__always) subscript(_ c: Int) -> ArraySlice<Int32> { open.isEmpty ? all[Int(from[c])..<Int(from[c + 1])] : open[c][...] }
+}
+
 /// What one bumps into on one square. Coordinates are metres from its north-west corner; what lies underfoot is in `lay`.
 final class TileGround {
     struct Wall {
@@ -12,20 +35,27 @@ final class TileGround {
     }
     let lay: TownLay
     private(set) var walls: [Wall] = [], posts: [(p: V2, r: Float, low: Bool)] = []
-    private var wallCells: [[Int32]] = [], postCells: [[Int32]] = []
+    private var wallCells = CellLists(wn * wn), postCells = CellLists(wn * wn)
     static let wn = 32, wc: Float = 8
     init(_ l: TownLay) {
         lay = l
-        wallCells = Array(repeating: [], count: TileGround.wn * TileGround.wn)
-        postCells = wallCells
+    }
+    /// nothing more will stand here
+    func pack() {
+        wallCells.pack()
+        postCells.pack()
+        edges.pack()
+        walls.trim()
+        posts.trim()
+        steps.trim()
     }
     private struct Step { let a: V2, b: V2, n: V2, up: V2, y: V2 }
-    private var steps: [Step] = [], edges = [[Int32]](repeating: [], count: wn * wn)
+    private var steps: [Step] = [], edges = CellLists(wn * wn)
     func riser(_ a: V2, _ b: V2, _ u: Float, _ v: Float, _ h: Float, _ k: Float, _ n: V2? = nil) {
         if max(u, v) < 0.001 || dist(a, b) < 0.001 { return }
         let i = Int32(steps.count)
         steps.append(Step(a: a, b: b, n: n ?? perp(norm(b - a)), up: V2(u, v), y: V2(h, k)))
-        over(simd_min(a, b) - 0.6, simd_max(a, b) + 0.6) { edges[$0].append(i) }
+        over(simd_min(a, b) - 0.6, simd_max(a, b) + 0.6) { edges.add(i, to: $0) }
     }
     func wheel(_ p: V2, _ h: Float, _ q: inout Under) {
         let i = min(max(Int(p.x / TileGround.wc), 0), TileGround.wn - 1), j = min(max(Int(p.y / TileGround.wc), 0), TileGround.wn - 1)
@@ -63,7 +93,7 @@ final class TileGround {
     func wall(_ a: V2, _ b: V2, _ top: Float, lo: Float = -100, low: Bool = false) {
         let i = Int32(walls.count)
         walls.append(Wall(a: a, b: b, top: top, lo: lo, low: low))
-        over(simd_min(a, b) - 3.5, simd_max(a, b) + 3.5) { wallCells[$0].append(i) }
+        over(simd_min(a, b) - 3.5, simd_max(a, b) + 3.5) { wallCells.add(i, to: $0) }
     }
     /// a fence or a low wall: one is pushed back to the side one came from
     func line(_ a: V2, _ b: V2, _ top: Float, lo: Float = -100, low: Bool = false) {
@@ -74,7 +104,7 @@ final class TileGround {
             if let j = lay.top.find(p), lay.top.under[j] { lo = lay.top.level(lay.top.y, j, p) - 0.25 }
         }
         walls.append(Wall(a: a, b: b, top: top, lo: lo, low: low, thin: true))
-        over(simd_min(a, b) - 3.5, simd_max(a, b) + 3.5) { wallCells[$0].append(i) }
+        over(simd_min(a, b) - 3.5, simd_max(a, b) + 3.5) { wallCells.add(i, to: $0) }
     }
     func hedge(_ a: V2, _ b: V2, _ top: Float) {
         line(a, b, top)
@@ -83,7 +113,7 @@ final class TileGround {
     func post(_ p: V2, _ r: Float, low: Bool = false) {
         let i = Int32(posts.count)
         posts.append((p, r, low))
-        over(p - r - 2, p + r + 2) { postCells[$0].append(i) }
+        over(p - r - 2, p + r + 2) { postCells.add(i, to: $0) }
     }
     /// push a circle out of walls and posts; hits add up in p and n. y: how high it stands, where that matters; without it the street is meant.
     /// Whoever got into a house comes out through the wall he is behind; on free ground a wall only holds back what touches it from its own side
@@ -98,7 +128,8 @@ final class TileGround {
         return push(&p, r, &n, y, deep, wallCells[c], postCells[c])
     }
 
-    func push(_ p: inout V2, _ r: Float, _ n: inout V2, _ y: Float?, _ deep: Bool, _ wallIDs: [Int32], _ postIDs: [Int32]) -> Bool {
+    func push<L: Sequence>(_ p: inout V2, _ r: Float, _ n: inout V2, _ y: Float?, _ deep: Bool, _ wallIDs: L, _ postIDs: L) -> Bool
+    where L.Element == Int32 {
         var hit = false, home: Bool? = nil
         for k in wallIDs {
             let w = walls[Int(k)]
@@ -192,16 +223,8 @@ final class TilePiece {
     let x: Int, z: Int, origin: V3, world = World(), ground: TileGround
     // per quarter of the tile: numbers of the fronts, the same as in world.blds
     var fronts: [[Int]] = [[], [], [], []], plans: [TownFront] = [], sides: [[SideWall]] = [[], [], [], []]
-    /// pieces that are drawn but not known to ray tracing: they join the others when the square is shown and its tracing is done
-    private var late: [Geo] = []
-    var traced: [(Geo, MTLAccelerationStructure)] = [] {
-        didSet {
-            if traced.isEmpty {
-                world.chunks += late
-                late = []
-            }
-        }
-    }
+    /// what ray tracing knows of it, as soon as its `LightPiece` is there
+    private(set) var solid: [Geo] = []
     var sag: Float = 0, bytes = 0, ms: [Double] = []
     // for tests: what the grounds are made of
     static var count = false, made: [String: Int] = [:]
@@ -243,7 +266,7 @@ final class TilePiece {
         let base = Mesh(),
             floor = TownFloor(
                 lay, base, ground, lanes, bridges, V2(origin.x, origin.z), bank: hints?.bank, areas: t.areas, garden: C.garden),
-            road = floor.road, walk = floor.walk, paint = floor.paint
+            road = floor.road, walk = floor.walk
         if !lay.measured && hints == nil {
             TownEdge.build(
                 wall, base, ground, y: { p in H(MM(lo.x + Int((p.x * 1000).rounded()), lo.y + Int((p.y * 1000).rounded()))) },
@@ -251,15 +274,7 @@ final class TilePiece {
         }
         var was: [Int] = []
         TilePiece.tally("floor", base, &was)
-        if let h = hints {
-            floor.painted(t, h)
-            floor.bays(h.bays)
-        }
-        var pw: [Int] = []
-        TilePiece.tally("marks", paint, &pw)
         let pave = TownPave(floor, C.things == nil ? [] : floor.edges, ids: t.areas.map(\.id), paved: hints?.paved ?? [])
-        if C.things != nil { pave.litter(t) }
-        TilePiece.tally("wear", paint, &pw)
         lap()
         // houses
         // roofs and yard walls lie in parcels of 64 m, so that only what is in view goes to the chip. The second mesh of a parcel is what light and mirrors know of its fronts
@@ -277,7 +292,8 @@ final class TilePiece {
             let great = Monument.of(h0), h = great?.plain(h0) ?? h0,
                 low = Double(h.rings.reduce(1e9) { min($0, $1.reduce(1e9) { min($0, PlanTile.height(t.heights, lo, $1)) }) }),
                 b = PlotHouse(h, floor: low)
-            let look = HouseLook(h), tone = look.tone, up = Float(h.base) / 100 + 0.16, eaves = Float(b.eaves) / 100
+            let look = HouseLook(h), house = SideWall.House(look), tone = look.tone, up = Float(h.base) / 100 + 0.16,
+                eaves = Float(b.eaves) / 100
             let c0 = L(h0.rings[0][0]), ck = Int(clampf(c0.y / 64, 0, 3)) * 4 + Int(clampf(c0.x / 64, 0, 3))
             if parcels[ck] == nil { parcels[ck] = (Mesh(), Mesh()) }
             let (base, seen) = parcels[ck]!, qk = (c0.x < 128 ? 0 : 1) + (c0.y < 128 ? 0 : 2)
@@ -333,7 +349,7 @@ final class TilePiece {
                 // over a low part of itself a public building has windows
                 let W = dist(A, B), pit = look.family == .civic && w.side == .party && W > 3 && eaves - y0 > 3.4
                 let up = pit ? y0 : up
-                var q = SideWall(look: look, a: A, b: B, o: o, y0: y0, up: up, eaves: eaves, ya: a1, yb: b1, yard: w.side == .yard || pit)
+                var q = SideWall(house: house, a: A, b: B, o: o, y0: y0, up: up, eaves: eaves, ya: a1, yb: b1, yard: w.side == .yard || pit)
                 if q.yard && eaves - up > (pit ? 3.4 : 5) && W > 1.4 {
                     let n = max(1, (W / 2.75).rounded()), fl = max(1, ((eaves - up) / 3.1).rounded()), u0 = Float(h.id & 3) / 4
                     base.wall(A, B, y0, y0, up, up, out: o, .plaster, look.rear * 0.9)
@@ -389,14 +405,13 @@ final class TilePiece {
             }
             // street fronts
             TownFront.layouts(h, L, V2(origin.x, origin.z), foot, near) { n, plan, v, wk, main in
-                let r = plan.run
-                let
-                    steep = TownFront.slope(h, b, v),
-                    fr = TownFront(
-                        run: r, v: v, plan: plan, look: plan.dressed(look), H: C.houses, walk: wk, seed: look.seed &+ UInt64(n & 63),
-                        low: min(plan.feet.min()!, Float(low) / 100), steep: steep, first: main, roof: roofY,
-                        entry: .init(tile: PlanFile.key(t.x, t.z), house: h.id, run: n, index: 0),
-                        inUse: (h.more?.flags ?? 0) & PlanMore.closed == 0, lay: lay)
+                let r = plan.run, steep = TownFront.slope(h, b, v)
+                let fr = TownFront(
+                    run: r, v: v, plan: plan, look: plan.dressed(look), H: C.houses, walk: wk, seed: look.seed &+ UInt64(n & 63),
+                    low: min(plan.feet.min()!, Float(low) / 100), steep: steep, first: main,
+                    loft: TownFront.loft(plan, steep, b, L),
+                    entry: .init(tile: PlanFile.key(t.x, t.z), house: h.id, run: n, index: 0),
+                    inUse: (h.more?.flags ?? 0) & PlanMore.closed == 0, lay: lay)
                 let m = Mesh()
                 fr.drawn(m)
                 if m.isEmpty { return }
@@ -555,18 +570,35 @@ final class TilePiece {
             }
         }
         // fronts with their windows are only looked at; light and mirrors know the plain ones in the parcels
-        var none: [Range<Int>] = [], shown: [Range<Int>] = [], lean: [Range<Int>] = []
+        var none: [Range<Int>] = [], shown: [Range<Int>] = [], lean: [Range<Int>] = [], roofs: [Geo] = []
         world.origin = origin
         world.models = C.world.models
-        if let g = Mesh.only(fars, &shown, lean: &lean) {
-            world.chunks.append(g)
+        // as many fronts to a chunk as two bytes can number the corners of
+        var pile: [Mesh] = [], corners = 0, home: [Int] = []
+        func stack() {
+            var a: [Range<Int>] = [], b = a
+            if let g = Mesh.only(pile, &a, lean: &b) { world.chunks.append(g) }
+            shown += a
+            lean += b
+            pile = []
+            corners = 0
+        }
+        for m in fars {
+            if corners + m.v.count >= 65535 { stack() }
+            home.append(world.chunks.count)
+            pile.append(m)
+            corners += m.v.count
+        }
+        stack()
+        if !world.chunks.isEmpty {
             for (i, q) in blds.enumerated() {
                 let f = q.0, k = (q.1.x < 128 ? 0 : 1) + (q.1.z < 128 ? 0 : 2)
                 fronts[k].append(world.blds.count)
                 let c = f.chord
                 world.blds.append(
                     Bld(
-                        center: q.1, radius: q.2, chunk: 0, far: shown[i], runs: [], a: c.0, b: c.1, top: f.v.eaves, hi: f.v.eaves + 4,
+                        center: q.1, radius: q.2, chunk: home[i], far: shown[i], runs: [], a: c.0, b: c.1, top: f.v.eaves,
+                        hi: f.v.eaves + 4,
                         open: f.plan.observed?.row(0).window == .arcade, lean: lean[i]))
                 plans.append(f)
             }
@@ -582,8 +614,8 @@ final class TilePiece {
             }
             TilePiece.gate.unlock()
         }
-        if let g = base.geo(fars: ps.flatMap { [$0.0, $0.1] }, &none, lent: true) { world.chunks.append(g) }
-        late = ps.compactMap { $0.0.geo(lent: true) }
+        let earth = base.geo(lent: true)
+        if let g = earth { world.chunks.append(g) }
         if let g = road.geo(lent: true) {
             g.casts = 0
             world.chunks.append(g)
@@ -592,37 +624,43 @@ final class TilePiece {
             g.casts = 1
             world.chunks.append(g)
         }
-        if let g = paint.geo(lent: true) {
-            g.casts = 0
-            g.grid(32)
-            world.details = [g]
+        // roofs and yard walls are drawn parcel by parcel from the corners that light and mirrors read
+        if let g = Mesh().geo(fars: ps.map(\.0) + ps.map(\.1), &none, lent: true) {
+            world.lit = [g]
+            // The skyline hides a chunk as a whole. The ground shows between the houses, so it counts as high as they are and goes by its cells
+            if let q = earth { q.hi = max(q.hi, g.hi) }
+            var first = 0
+            for (m, _) in ps {
+                if let q = m.geo(lent: true, over: (g, first)) { roofs.append(q) }
+                first += m.v.count
+            }
         }
-        if let g = floor.thin.geo(lent: true) {
-            g.casts = 0
-            g.upTo = 90
-            g.grid(32)
-            world.details.append(g)
-        }
-        for g in world.chunks + late {
+        solid = (world.chunks + world.lit).filter { !$0.opaque.isEmpty || !$0.extra.isEmpty }
+        world.chunks += roofs
+        for g in world.chunks {
             g.grid(25)
             g.simple?.grid(25)
         }
         senses = TownSenses(placed, C, ground, mouths: t.items.filter { $0.kind == .mouth && $0.level == 0 }.map { TownMend.m($0.p) })
         world.finish([], placed)
         var a = V3(0, 0, 0), b = V3(256, 0, 256)
-        for g in world.chunks {
+        let all = world.chunks + world.lit
+        for g in all {
             a = simd_min(a, g.center - g.radius)
             b = simd_max(b, g.center + g.radius)
         }
-        for g in world.chunks {
+        for g in all {
             a.x = min(a.x, g.center.x - g.radius)
             b.y = max(b.y, g.hi + 4)
         }
         world.bound = ((a + b) * 0.5, simd_distance(a, b) * 0.5)
-        bytes =
-            (world.chunks + late).reduce(0) {
-                $0 + $1.vn * 32 + ($1.opaque.count + $1.extra.count + $1.cut.count + $1.blend.count) * $1.step
-            } + placed.count * 96
+        bytes = all.reduce(0) { $0 + $1.bytes } + placed.count * 96
+        ground.pack()
+        plans.trim()
+        for k in 0..<4 {
+            fronts[k].trim()
+            sides[k].trim()
+        }
         lap()
     }
 }
@@ -650,6 +688,47 @@ struct TownHints {
         extended = false
 }  // paved: pavements that are slabs all round their block
 
+/// What is painted on the ground of one tile, how it is worn and what lies about on it. Nobody sees that from afar, so it does not stay with the tile over the whole skyline.
+final class PaintPiece {
+    static let layer = 4
+    private(set) var detail: [Geo] = [], bytes = 0
+    /// t: the tile as it was built, with its things still where the plan has them
+    init(_ t: PlanTile, _ p: TilePiece, _ C: TownKit, lanes: [Lane], bridges: [TownBridge], hints: TownHints?) {
+        // the ground is drawn once more for the edges of its pavements; only the paint is kept
+        let lay = p.ground.lay,
+            floor = TownFloor(
+                lay, Mesh(), TileGround(lay), lanes, bridges, V2(p.origin.x, p.origin.z), bank: hints?.bank, areas: t.areas,
+                garden: C.garden)
+        if let h = hints {
+            floor.painted(t, h)
+            floor.bays(h.bays)
+        }
+        var was: [Int] = []
+        TilePiece.tally("marks", floor.paint, &was)
+        let pave = TownPave(floor, C.things == nil ? [] : floor.edges, ids: t.areas.map(\.id), paved: hints?.paved ?? [])
+        if C.things != nil { pave.litter(t) }
+        TilePiece.tally("wear", floor.paint, &was)
+        for (m, far) in [(floor.paint, Float(240)), (floor.thin, 90)] {
+            guard let g = m.welded() else { continue }
+            g.casts = 0
+            g.upTo = far
+            g.grid(32)
+            detail.append(g)
+        }
+        bytes = detail.reduce(0) { $0 + $1.bytes }
+    }
+}
+
+/// What rays need of one tile. They go no further than `reach` from the eye, so tiles beyond that do without.
+final class LightPiece {
+    static let layer = 5, reach: Float = 420
+    let built: [MTLAccelerationStructure], bytes: Int
+    init(_ b: [MTLAccelerationStructure]) {
+        built = b
+        bytes = b.reduce(0) { $0 + $1.size }
+    }
+}
+
 /// What yards and bare side walls of one quarter of a tile show close by. It is drawn only near the player and is therefore a layer of its own that reaches less far than the fronts.
 final class YardPiece {
     static let layer = 3, reach: Float = 110
@@ -676,7 +755,7 @@ final class YardPiece {
             g.upTo = far
             detail.append(g)
         }
-        bytes = detail.reduce(0) { $0 + $1.vn * 32 + $1.blend.upperBound * $1.step }
+        bytes = detail.reduce(0) { $0 + $1.bytes }
     }
 }
 
@@ -717,7 +796,7 @@ final class FrontPiece {
             g.upTo = far
             detail.append(g)
         }
-        bytes = all.count * 64 + detail.reduce(0) { $0 + $1.vn * 32 + $1.blend.upperBound * $1.step }
+        bytes = all.count * 64 + detail.reduce(0) { $0 + $1.bytes }
     }
     deinit { insts.deallocate() }
 }

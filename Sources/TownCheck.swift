@@ -624,6 +624,17 @@ extension SelfTest {
                 format: "   %5.0f MB  the program's own memory (people, map, streets, what malloc keeps): %.0f MB of it in use",
                 f - chip / 1e6 - work, Double(m.size_in_use) / 1e6))
         log(s0 + "; " + t.summary)
+        // a surface whose pictures Paris leaves out would show up white
+        var seen = Set<Int>()
+        func look(_ q: Geo) {
+            let v = (q.vb.contents() + q.vo).assumingMemoryBound(to: PV.self)
+            for i in 0..<q.vn { seen.insert(Int(v[i].aux & 255)) }
+        }
+        for w in r.pieces { for q in w.chunks + w.lit + w.details { look(q) } }
+        let models = Set(r.pieces.flatMap { w in w.cells.flatMap { $0.2.map(\.model) } + w.blds.flatMap { $0.runs.map(\.model) } })
+        for i in models { r.world.models[i].lods.forEach(look) }
+        let bare = M.elsewhere.filter { seen.contains($0.rawValue) }
+        check(!t.file.wholeSixth || bare.isEmpty, "no shape in Paris has a surface that is left out there (see M.elsewhere): \(bare)")
         let whole = r.pieces
         for w in ["everything", "without the town", "in a small window"] {
             r.pieces = w == "without the town" ? [] : whole
@@ -637,7 +648,7 @@ extension SelfTest {
             String(
                 format: "the town itself: %.0f MB of pages and %.0f MB of tracing; all of the game: %.0f MB",
                 Double(Pages.shared.held) / 1e6,
-                Double(t.tiles.values.reduce(0) { $0 + $1.world.chunks.reduce(0) { $0 + ($1.blas?.size ?? 0) } }) / 1e6, f))
+                t.tracing / 1e6, f))
     }
 
     private static let parts = [

@@ -33,7 +33,6 @@ final class TownMap {
         key.zPosition = 1
         hud.bigRoute.set(Array(repeating: .zero, count: 200), 1)
         hud.bigRoute.set([], 1)
-        worker.async { [self] in drawing = MapDrawing(t) }
     }
 
     private var activePins = false
@@ -72,7 +71,10 @@ final class TownMap {
         busy = true
         worker.async { [self] in
             autoreleasepool {
-                let (image, labels) = drawing!.draw(wanted)
+                // 11 MB of outlines, so not before the map is opened for the first time
+                let outlines = drawing ?? MapDrawing(town)
+                drawing = outlines
+                let (image, labels) = outlines.draw(wanted)
                 let texture = SKTexture(cgImage: image)
                 let picture = Picture(frame: wanted, texture: texture, labels: labels)
                 let finish = { [self] in

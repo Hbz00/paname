@@ -4,9 +4,10 @@ import Foundation
 /// A street front of a house of the large town: first as drawn surfaces for the distance, later its own wall with real openings and the repeated parts of Town.HouseKit in them.
 /// Both are made from the same plan (FrontPlan) and the same dice, so a front looks the same every time it is made and whoever makes it.
 struct TownFront {
-    // walk: width of the pavement; low: ground under its lowest corner; steep: 1 dormers of a mansard, 2 of a pitched roof; first: the main front of its house
+    // walk: width of the pavement; low: ground under its lowest corner; steep: 1 dormers of a mansard, 2 of a pitched roof; first: the main front of its house;
+    // loft: see the function of that name
     let run: FrontRun, v: HouseLevels, plan: FrontPlan, look: HouseLook, H: Town.HouseKit, walk: Float, seed: UInt64, low: Float,
-        steep: Int, first: Bool, roof: (V2) -> Float, entry: Entrance, inUse: Bool, lay: TownLay
+        steep: Int, first: Bool, loft: [Float], entry: Entrance, inUse: Bool, lay: TownLay
     var W: Float { run.W }
     struct Parts {
         var painted = false
@@ -128,7 +129,7 @@ struct TownFront {
         var out: [(s: Float, back: Float, y: Float)] = [], last: Float = -9
         for (k, x) in plan.axes.enumerated()
         where (k + from) % every == 0 && !(mid.map { abs(x - $0.s) < $0.half + 1.4 } ?? false) && x > 0.85 && W - x > 0.85
-            && x - last > 1.75 && roof(run.at(x, steep == 1 ? -1.2 : -2.2)) - v.eaves > (steep == 1 ? 2.0 : 1.2)
+            && x - last > 1.75 && loft[k] - v.eaves > (steep == 1 ? 2.0 : 1.2)
         {
             if let b = plan.observed, b.caps.contains(where: { abs(W - x - $0.x) < $0.width / 2 + 1 }) { continue }
             last = x

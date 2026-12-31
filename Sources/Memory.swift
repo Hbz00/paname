@@ -12,6 +12,24 @@ enum Memory {
         }
         return (Double(i.phys_footprint) / 1e6, Double(i.ledger_phys_footprint_peak) / 1e6)
     }
+    /// What fills the program at one moment, in MB. The driver of the chip keeps memory of its own while pictures are drawn: a fixed part that every program
+    /// pays that traces rays, and one for the corners in view that only grows. It differs from Mac to Mac and from run to run, so `own` is what two builds are compared by
+    struct Fill {
+        var foot = 0.0, chip = 0.0, pages = 0.0, used = 0.0, tracing = 0.0, heap = 0.0
+        /// what the game has asked for itself, on the chip and in the program
+        var own: Double { chip + heap }
+        var text: String {
+            String(
+                format: "%.0f MB, of it the game's own %.0f: chip %.0f (town %.0f, %.0f used; its tracing %.0f), program %.0f", foot, own,
+                chip,
+                pages, used, tracing, heap)
+        }
+    }
+    static func fill() -> Fill {
+        Fill(
+            foot: foot().now, chip: Double(GPU.dev.currentAllocatedSize) / 1e6, pages: Double(Pages.shared.held) / 1e6,
+            used: Double(Pages.shared.used) / 1e6, tracing: (City.town?.tracing ?? 0) / 1e6, heap: Double(mstats().bytes_total) / 1e6)
+    }
     static func mem(_ s: String) {
         if !on { return }
         let f = foot(), h = mstats(), (used, count) = GPU.space

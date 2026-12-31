@@ -156,5 +156,7 @@ struct FallSkin {
                 }
             }
         }
+        head.trim()
+        for j in detail.indices { detail[j].trim() }
     }
 }

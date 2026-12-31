@@ -314,7 +314,7 @@ extension M {
 /// A recorded movement: one rotation per bone per frame, and where the root was.
 final class Clip {
     // base: where the hips are on average, seen from somebody who walks beside them; stands: how high the hips of whoever was recorded are when they stand
-    let name: String, fps: Float, frames: Int, bones: [String], rot: [simd_quatf], root: [V3], loop: Bool, length: Float, travel: V3,
+    let name: String, fps: Float, frames: Int, bones: [String], root: [V3], loop: Bool, length: Float, travel: V3,
         base: V3, stands: Float, keys: [V4]
     /// how much higher the hips are in each picture than they were recorded; the feet of the recording were meant for the lower ones
     var raised: [Float] = []
@@ -323,7 +323,6 @@ final class Clip {
         self.fps = fps
         self.frames = frames
         self.bones = bones
-        self.rot = rot
         self.loop = loop
         stands = name.hasPrefix("m_") ? 0.8952 : 0.9194
         length = Float(max(frames - 1, 1)) / fps
@@ -342,6 +341,8 @@ final class Clip {
         travel = V3(d.x, 0, d.z)
         (self.root, base) = Clip.even(root, travel, loop && frames > 12 && simd_length(travel) * fps > 0.5 * Float(frames))
     }
+    /// how a bone was turned at one recorded moment; `keys` has one more moment in front
+    func turn(_ f: Int, _ bone: Int) -> simd_quatf { simd_quatf(vector: keys[(f + 1) * bones.count + bone]) }
     /// people in front of a camera speed up and slow down a little within the piece that was cut out as one stride; repeated, that looks like a limp. The swing with every step stays, the one with every second step goes
     static func even(_ r: [V3], _ travel: V3, _ walks: Bool) -> ([V3], V3) {
         guard walks else { return (r, r.first ?? .zero) }

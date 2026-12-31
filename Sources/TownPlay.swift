@@ -1370,15 +1370,29 @@ extension SelfTest {
     // MARK: what a picture costs
     /// the player stands at a place and looks round; three rounds over all places in turn, so that a disturbance spoils one round only. speed:<width>:<height>[:part of a place's name: only there, and longer]
     /// From one busy place to the next at 30 m/s without a jump, so the town comes and goes as it does for a player in a fast car.
+    /// Says when memory rises, how high it gets on the road, what is still in use once the car has stopped, and what a jump back takes on top
     static func trip(_ t: Town, _ w: TownPlaces) {
         begin()
         g.player.hp = 1e6
         g.fixedRain = 0
         let tx = target(2784, 1604)
         r.resize(2784, 1604, sharp)
-        var at = w.speed[0].1, frame = 0
+        var at = w.speed[0].1, frame = 0, work: [Double] = [], most = Memory.Fill(), own = 0.0, place = "", view: [Double] = []
         put(g.walkSpot(at), 0)
         t.arrive(at)
+        func stand(_ pictures: Int) {
+            for _ in 0..<pictures {
+                autoreleasepool {
+                    g.tick(1 / 60)
+                    r.render(g.scene, time: g.time, dt: 1 / 60, hud: g.hud, target: tx, wait: true)
+                }
+            }
+        }
+        stand(90)
+        var mark = Memory.fill()
+        log("trip: at the start " + mark.text)
+        t.forget()
+        let set = CACurrentMediaTime()
         for stop in w.speed.dropFirst().map(\.1) {
             let h = headingOf(stop - at)
             while dist(at, stop) > 1 {
@@ -1391,21 +1405,40 @@ extension SelfTest {
                     if frame % 2 == 0 { r.render(g.scene, time: g.time, dt: 1 / 30, hud: g.hud, target: tx, wait: true) }
                 }
                 frame += 1
+                let took = CACurrentMediaTime() - began
+                work.append(took * 1000)
+                if frame % 6 == 0 {
+                    let f = Memory.fill(), here = String(format: "%.0f s, at %.0f, %.0f", CACurrentMediaTime() - set, at.x, at.y)
+                    if f.foot > mark.foot + 100 {
+                        log("trip: risen after \(here) to " + f.text)
+                        mark = f
+                    }
+                    if f.foot > most.foot { (most, place) = (f, here) }
+                    own = max(own, f.own)
+                    view.append(t.view * 100)
+                }
                 // never faster than a player, or the town could not follow
-                let left = 1 / 60 - (CACurrentMediaTime() - began)
-                if left > 0 { usleep(UInt32(left * 1e6)) }
+                if took < 1 / 60 { usleep(UInt32((1 / 60 - took) * 1e6)) }
             }
         }
-        let road = Memory.foot().peak
+        let late = (t.lateSquares, t.lateFronts)
+        view.sort()
+        log("trip: highest on the road after \(place): " + most.text)
+        log(
+            String(
+                format:
+                    "trip: %d of %d steps over 16.7 ms, %d over 25 ms, longest %.0f ms; %.0f %% of the view in the middle, at least %.0f",
+                work.filter { $0 > 16.7 }.count, work.count, work.filter { $0 > 25 }.count, work.max()!, view[view.count / 2], view[0]))
+        stand(300)
+        log("trip: 300 pictures after the car has stopped " + Memory.fill().text)
         // and back in one jump, as after an arrest
         put(g.walkSpot(w.speed[0].1), 0)
         t.arrive(g.player.pos)
         sim(1)
         let m = Memory.foot()
-        log(
-            String(
-                format: "trip: %d pictures, memory %.0f MB (most %.0f on the road, %.0f with the jump); ", frame / 2, m.now, road,
-                m.peak) + t.summary)
+        log(String(format: "trip: after the jump back %.0f MB (most %.0f in all); ", m.now, m.peak) + t.summary)
+        check(late == (0, 0), "nothing came late: squares in \(late.0) looks, fronts in \(late.1)")
+        check(own < 4000, String(format: "the game's own memory stays below 4000 MB on the road (%.0f)", own))
         check(m.peak < 6500, String(format: "a drive through the whole district stays below 6500 MB (%.0f)", m.peak))
     }
     static func speed(_ t: Town, _ all: TownPlaces, _ P: [String]) {

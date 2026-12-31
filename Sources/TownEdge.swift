@@ -42,8 +42,9 @@ struct TownEdge {
     func has(_ x: Int, _ z: Int) -> Bool { inside.contains(PlanFile.key(x, z)) }
     /// does a kind of piece also stand at this place beyond the wall?
     func scenery(_ layer: Int, _ x: Int, _ z: Int) -> Bool {
-        let h = layer & 1 == 1 ? (x >> 1, z >> 1) : (x, z)
-        return (out[PlanFile.key(h.0, h.1)] ?? 99) <= rows[layer == 3 ? 1 : layer]
+        // fronts and yards go by quarters of a square; what belongs to a square, its paint and its light, is wherever the square is
+        let quarter = layer == 1 || layer == 3, h = quarter ? (x >> 1, z >> 1) : (x, z)
+        return (out[PlanFile.key(h.0, h.1)] ?? 99) <= rows[quarter ? 1 : (layer == 2 ? 2 : 0)]
     }
     /// which square of the town stands there: the one a whole town further on, or any other where the town has a gap
     func source(_ x: Int, _ z: Int) -> (Int, Int) {
